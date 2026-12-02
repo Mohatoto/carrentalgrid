@@ -1,0 +1,48 @@
+name: Fill pages missing from the mirror
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/fill-missing.yml']
+permissions:
+  contents: write
+jobs:
+  fill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - name: Crawl every internal link on the live site and add files the repo lacks
+        run: |
+          set -e
+          UA="Mozilla/5.0 (compatible; carrentalgrid-mirror/1.0; +https://carrentalgrid.com)"
+          mkdir -p /tmp/c && cd /tmp/c
+          wget -q -e robots=off --user-agent="$UA" --recursive --level=inf --page-requisites \
+            --domains=carrentalgrid.com --no-host-directories --force-directories --directory-prefix=crawl \
+            --reject-regex='/(api|go|img)/|\?' --tries=3 --wait=0.1 https://carrentalgrid.com/ || true
+          # also walk every link from repo pages (covers pages only linked from article bodies)
+          grep -rhoE 'href="/[^"#?]*"' "$GITHUB_WORKSPACE/site" --include=*.html | sed -E 's/href="([^"]*)"/\1/' | grep -vE '^/(api|go|img)/' | sort -u > links.txt
+          : > status.txt
+          while read p; do
+            code=$(curl -s -o /dev/null -w '%{http_code}' -A "$UA" "https://carrentalgrid.com$p")
+            echo "$code $p" >> status.txt
+            if [ "$code" = 200 ]; then
+              f="crawl$p"; case "$p" in */) f="${f}index.html";; esac
+              [ -f "$f" ] || { mkdir -p "$(dirname "$f")"; curl -sfA "$UA" "https://carrentalgrid.com$p" -o "$f" || true; }
+            fi
+          done < links.txt
+          grep -v '^200 ' status.txt | sort | uniq -c | sort -rn | head -100 || true
+          added=0
+          cd crawl
+          while IFS= read -r f; do
+            [ -e "$GITHUB_WORKSPACE/site/$f" ] && continue
+            mkdir -p "$GITHUB_WORKSPACE/site/$(dirname "$f")"; cp "$f" "$GITHUB_WORKSPACE/site/$f"; echo "ADD $f"; added=$((added+1))
+          done < <(find . -type f | sed 's#^\./##')
+          echo "added=$added"
+          cp /tmp/c/status.txt "$GITHUB_WORKSPACE/.github/link-status.txt"
+      - name: Commit
+        run: |
+          git config user.name "carrentalgrid-mirror"
+          git config user.email "actions@github.com"
+          git add site .github/link-status.txt
+          git commit -m "Add live pages missing from the sitemap-based mirror" || echo "nothing to commit"
+          git push
