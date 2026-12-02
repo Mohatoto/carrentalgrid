@@ -1,0 +1,22 @@
+# CarRentalGrid articles plan
+
+Site: https://carrentalgrid.com (English, worldwide car-rental comparison, DiscoverCars affiliate).
+Articles are static pages under `site/guides/<slug>/index.html` (copy an existing guide's exact HTML), then update `site/blog/index.html`, `site/guides/index.html`, `site/sitemaps/guides.xml`, `site/llms.txt` and `site/feed.xml`.
+Hero/og images must use an existing key of the `ALLOW` map in `worker/worker.js` (or a new key added in a separate, reviewed Worker change).
+
+## Coverage on 2026-12-02 (do not duplicate)
+
+Country guides: France, Greece, Italy (+ ZTL), Morocco, Portugal, Spain, USA (new).
+Topic guides: IDP, tolls, deposits, insurance, excess insurance, debit card / no credit card, under 25, over 70, one-way, cross-border, road trips, month-long, business, EV, children, first time, abroad, airport, pick-up/return/inspection checklists, cancellation, fuel, mileage, scams, hidden fees, disputes, damage, accident, breakdown, speeding tickets, late return, extend, cheap rentals, best time to book.
+
+## Plan
+
+- [x] **Renting a car in the USA as a foreign visitor** (`/guides/renting-a-car-in-the-usa/`, published in PR on 2026-12-02).
+  Evidence: the US is a covered destination (21 city guides, 20 airports on `/car-rental/united-states/`) but had no visitor guide; the observed results for "renting a car in the USA as a foreigner" show a mixed SERP of an official page (USA.gov visitors-driving), rental-company help pages (Enterprise, Sixt, Alamo) and OTA guides (Booking.com), i.e. a high-intent informational query close to booking. Search volume: not_measured (no keyword tool this run).
+- [ ] **Renting a car in Iceland** — gravel/F-roads, gravel and sand-and-ash protection, wind damage to doors, 4x4 rules on F-roads. Strong pre-booking intent. Needs a new image key (none in ALLOW fits Iceland).
+- [ ] **Renting a car in Croatia** — cross-border to Bosnia (Neum corridor), ferries to islands, green card. Fits the Europe cluster; image: none in ALLOW, needs a key.
+- [ ] **Renting a car in the UK as a foreigner** — driving on the left, congestion charge/ULEZ, DVLA rules for visiting licences. Image: none UK-specific in ALLOW.
+- [ ] **Renting a car in Ireland** — insurance rules, credit-card CDW acceptance, left-hand driving, M50 barrier-free toll. Check overlap with the insurance guide before writing.
+- [ ] **Renting a car in Norway** — tolls (AutoPASS), ferries, winter tyres, EV share. Images available: `oceanroad` (Atlantic Road), `snowcar`.
+
+Skipped as duplicates: "Do I need an IDP in Japan" (covered inside the IDP guide), "US toll passes" (covered by `/guides/rental-car-tolls/`).

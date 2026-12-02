@@ -5,9 +5,17 @@
   <link href="https://carrentalgrid.com/feed.xml" rel="self"/>
   <link href="https://carrentalgrid.com/guides/"/>
   <id>https://carrentalgrid.com/feed.xml</id>
-  <updated>2026-11-29T00:00:00Z</updated>
+  <updated>2026-12-02T00:00:00Z</updated>
   <author><name>CarRentalGrid</name></author>
   <icon>https://carrentalgrid.com/brand/icon-192.png</icon>
+  <entry>
+    <title>Renting a car in the USA as a foreign visitor: what you need</title>
+    <link href="https://carrentalgrid.com/guides/renting-a-car-in-the-usa/"/>
+    <id>https://carrentalgrid.com/guides/renting-a-car-in-the-usa/</id>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <summary>What foreign visitors need to rent a car in the USA: licence and IDP rules, minimum age and young-driver fees, credit cards, liability cover and road rules.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/monumentroad-1920.jpg"/>
+  </entry>
   <entry>
     <title>Car rental for young drivers</title>
     <link href="https://carrentalgrid.com/rental-options/young-driver/"/>
