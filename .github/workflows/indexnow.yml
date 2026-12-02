@@ -1,0 +1,23 @@
+name: IndexNow submit
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/indexnow.yml']
+jobs:
+  submit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Submit every sitemap URL to IndexNow
+        run: |
+          KEY=0269eacd875e088fe2d034caa6788d30
+          sleep 240   # let the Workers Build deploy first
+          curl -sf https://carrentalgrid.com/$KEY.txt | grep -q $KEY
+          grep -rhoE '<loc>https://carrentalgrid.com/[^<]*</loc>' site/sitemaps site/sitemap*.xml | sed -E 's#</?loc>##g' | grep -v '\.xml$' | sort -u > urls.txt
+          wc -l urls.txt
+          python3 - <<'PY'
+          import json
+          u=[l.strip() for l in open('urls.txt') if l.strip()]
+          json.dump({"host":"carrentalgrid.com","key":"0269eacd875e088fe2d034caa6788d30","keyLocation":"https://carrentalgrid.com/0269eacd875e088fe2d034caa6788d30.txt","urlList":u[:10000]},open('body.json','w'))
+          PY
+          curl -s -o /dev/null -w 'indexnow HTTP %{http_code}\n' -H 'Content-Type: application/json; charset=utf-8' --data @body.json https://api.indexnow.org/indexnow
