@@ -14,3 +14,6 @@ This repo was created on 2026-12-02 so the site can be edited and get new articl
 - `site/data/seed.json` is read by the Worker (price sampler seed).
 - `config/_headers` and `config/_redirects` are the live headers/redirect rules; the deploy copies them into `site/` at upload time.
 - Articles: add a page under `site/guides/<slug>/index.html` (copy an existing guide page's exact structure), then update `site/blog/index.html`, the sitemap in `site/sitemaps/`, `site/llms.txt` and `site/feed.xml`.
+
+## IndexNow
+- Key `0269eacd875e088fe2d034caa6788d30`, served at `https://carrentalgrid.com/0269eacd875e088fe2d034caa6788d30.txt` (file `site/0269eacd875e088fe2d034caa6788d30.txt`). After publishing or changing pages, send the URLs (GET `https://api.indexnow.org/indexnow?url=<encoded URL>&key=0269eacd875e088fe2d034caa6788d30`). Use this key for carrentalgrid.com only.
