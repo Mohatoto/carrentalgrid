@@ -1,0 +1,1155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>CarRentalGrid guides</title>
+  <subtitle>Car rental guides, insurance explainers and comparisons.</subtitle>
+  <link href="https://carrentalgrid.com/feed.xml" rel="self"/>
+  <link href="https://carrentalgrid.com/guides/"/>
+  <id>https://carrentalgrid.com/feed.xml</id>
+  <updated>2026-11-29T00:00:00Z</updated>
+  <author><name>CarRentalGrid</name></author>
+  <icon>https://carrentalgrid.com/brand/icon-192.png</icon>
+  <entry>
+    <title>Car rental for young drivers</title>
+    <link href="https://carrentalgrid.com/rental-options/young-driver/"/>
+    <id>https://carrentalgrid.com/rental-options/young-driver/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Car rental for drivers aged 21 to 24: live prices for a young driver, how young-driver fees work and what to check.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/wheelhand-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Car rental with winter tyres</title>
+    <link href="https://carrentalgrid.com/rental-options/winter-tires/"/>
+    <id>https://carrentalgrid.com/rental-options/winter-tires/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Renting a car with winter tyres or snow chains: when they are required, how suppliers charge for them and what to check.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/snowcar-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Weekly car rental</title>
+    <link href="https://carrentalgrid.com/rental-options/weekly/"/>
+    <id>https://carrentalgrid.com/rental-options/weekly/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Compare weekly car rental from rental companies at the airport: 7-day totals, mileage and what changes on a week-long rental.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/tripplan-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Weekend car rental</title>
+    <link href="https://carrentalgrid.com/rental-options/weekend/"/>
+    <id>https://carrentalgrid.com/rental-options/weekend/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Compare weekend car rental from rental companies at the airport, and the return-time rules that decide the price.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/stelviotop-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Unlimited mileage car rental</title>
+    <link href="https://carrentalgrid.com/rental-options/unlimited-mileage/"/>
+    <id>https://carrentalgrid.com/rental-options/unlimited-mileage/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Compare car rental offers with unlimited mileage from rental companies at the airport. When a mileage cap costs you, and what else to check.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/sunriseroad-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Short-term car rental</title>
+    <link href="https://carrentalgrid.com/rental-options/short-term/"/>
+    <id>https://carrentalgrid.com/rental-options/short-term/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Short-term car rental for a day or a few days: how daily pricing works, minimum rental periods and what to check on short hires.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/carsmall-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Car rental for senior drivers</title>
+    <link href="https://carrentalgrid.com/rental-options/senior-driver/"/>
+    <id>https://carrentalgrid.com/rental-options/senior-driver/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Car rental for drivers over 70: upper age limits, senior-driver fees and live prices searched with a 72-year-old driver.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/mercedescabin-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Same-day car rental</title>
+    <link href="https://carrentalgrid.com/rental-options/same-day/"/>
+    <id>https://carrentalgrid.com/rental-options/same-day/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Rent a car for today: how same-day bookings work, what availability looks like and how to make pick-up quick.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/rentalcounters-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Car rental for a road trip</title>
+    <link href="https://carrentalgrid.com/rental-options/road-trip/"/>
+    <id>https://carrentalgrid.com/rental-options/road-trip/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Car rental for road trips: unlimited mileage, one-way and border rules, and budgeting fuel and tolls, with live prices.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/monumentroad-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>One-way car rental</title>
+    <link href="https://carrentalgrid.com/rental-options/one-way/"/>
+    <id>https://carrentalgrid.com/rental-options/one-way/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>One-way car rental: how drop-off fees work, what to check and how to compare. Our search currently covers same-location rentals.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/motorwaysign-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>No-deposit car rental</title>
+    <link href="https://carrentalgrid.com/rental-options/no-deposit/"/>
+    <id>https://carrentalgrid.com/rental-options/no-deposit/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Compare car rental offers where the supplier states no deposit. How no-deposit rentals work and what to check before you book.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/creditcard-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Car rental without a credit card</title>
+    <link href="https://carrentalgrid.com/rental-options/no-credit-card/"/>
+    <id>https://carrentalgrid.com/rental-options/no-credit-card/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Renting a car with a debit card: how deposits work, which offers to look for and what to check with the rental company first.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/phonehand-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Monthly car rental</title>
+    <link href="https://carrentalgrid.com/rental-options/monthly/"/>
+    <id>https://carrentalgrid.com/rental-options/monthly/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Compare monthly car rental from rental companies at the airport: 30-day prices, mileage and what to check on a long rental.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/carparklevel-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Meet-and-greet car rental</title>
+    <link href="https://carrentalgrid.com/rental-options/meet-and-greet/"/>
+    <id>https://carrentalgrid.com/rental-options/meet-and-greet/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>What meet-and-greet car rental means: a supplier meets you in arrivals instead of at a desk. How it works and what to check.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/arrivalshall-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Low-deposit car rental</title>
+    <link href="https://carrentalgrid.com/rental-options/low-deposit/"/>
+    <id>https://carrentalgrid.com/rental-options/low-deposit/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Compare car rental offers sorted by the deposit the rental company holds, lowest first, from rental companies at the airport.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/leatherwallet-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Long-term car rental</title>
+    <link href="https://carrentalgrid.com/rental-options/long-term/"/>
+    <id>https://carrentalgrid.com/rental-options/long-term/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Compare long-term car rental of up to 90 days from rental companies at the airport, and what changes on a long rental.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/carestate-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Last-minute car rental</title>
+    <link href="https://carrentalgrid.com/rental-options/last-minute/"/>
+    <id>https://carrentalgrid.com/rental-options/last-minute/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Last-minute car rental: live offers for pick-up tomorrow from rental companies at the airport, and what to check when booking late.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/departureszrh-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Rental car delivered to your hotel</title>
+    <link href="https://carrentalgrid.com/rental-options/hotel-delivery/"/>
+    <id>https://carrentalgrid.com/rental-options/hotel-delivery/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Rental car delivery to a hotel: who offers it, the fees involved and how to arrange it. Our search covers airport and city desks.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/citystreet-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Full-to-full fuel car rental</title>
+    <link href="https://carrentalgrid.com/rental-options/full-to-full-fuel/"/>
+    <id>https://carrentalgrid.com/rental-options/full-to-full-fuel/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Compare car rental offers with a full-to-full fuel policy from rental companies at the airport, and why it is usually the fairest.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/fuelpumps-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Car rental with free cancellation</title>
+    <link href="https://carrentalgrid.com/rental-options/free-cancellation/"/>
+    <id>https://carrentalgrid.com/rental-options/free-cancellation/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Compare car rental offers with free cancellation from rental companies at the airport, and the cut-off times to check.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/laptophands-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Family car rental</title>
+    <link href="https://carrentalgrid.com/rental-options/family/"/>
+    <id>https://carrentalgrid.com/rental-options/family/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Car rental for families: choosing the size, booking child seats and the luggage space to check, with live prices.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/carmpv-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Car rental with a debit card</title>
+    <link href="https://carrentalgrid.com/rental-options/debit-card/"/>
+    <id>https://carrentalgrid.com/rental-options/debit-card/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Renting a car with a debit card: why many desks want a credit card, which offers are most likely to accept debit cards and what to check.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/creditcard-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Cross-border car rental</title>
+    <link href="https://carrentalgrid.com/rental-options/cross-border/"/>
+    <id>https://carrentalgrid.com/rental-options/cross-border/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Taking a rental car across a border: permission, fees, insurance and the countries rental companies often exclude.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/ferrydeck-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Car rental with a child seat</title>
+    <link href="https://carrentalgrid.com/rental-options/child-seat/"/>
+    <id>https://carrentalgrid.com/rental-options/child-seat/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Renting a car with a child seat or booster: how to add one, what it costs, and what to check for your child&#x27;s age and size.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/childseat-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Cheap car rental</title>
+    <link href="https://carrentalgrid.com/rental-options/cheap-car-rental/"/>
+    <id>https://carrentalgrid.com/rental-options/cheap-car-rental/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Find genuinely cheap car rental: compare rental companies at the airport sorted by total price, and check the extras that change the bill.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/careconomy-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Car rental with cash payment</title>
+    <link href="https://carrentalgrid.com/rental-options/cash-payment/"/>
+    <id>https://carrentalgrid.com/rental-options/cash-payment/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Can you rent a car and pay in cash? How cash payment and deposits work, which suppliers allow it and what to check first.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/wallet-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Business car rental</title>
+    <link href="https://carrentalgrid.com/rental-options/business/"/>
+    <id>https://carrentalgrid.com/rental-options/business/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Car rental for business trips: automatic and premium cars, invoices, additional drivers and the terms to check.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/deskbooks-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Airport car rental with a desk in the terminal</title>
+    <link href="https://carrentalgrid.com/rental-options/airport-pickup/"/>
+    <id>https://carrentalgrid.com/rental-options/airport-pickup/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Compare car rental offers with the desk in the airport terminal, and how terminal, shuttle and meet-and-greet pick-ups differ.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/agpairport-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Adding a second driver to a rental car</title>
+    <link href="https://carrentalgrid.com/rental-options/additional-driver/"/>
+    <id>https://carrentalgrid.com/rental-options/additional-driver/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Adding a second driver to a rental car: fees, who counts as a driver, and why an unlisted driver can void the insurance.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/mercedeswheel-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Tyre and glass protection</title>
+    <link href="https://carrentalgrid.com/insurance/tire-and-glass-protection/"/>
+    <id>https://carrentalgrid.com/insurance/tire-and-glass-protection/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>What tyre and glass protection covers on a rental car, and why standard damage waivers often exclude tyres, windscreens and the underside.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/alloywheel-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Third-party liability insurance</title>
+    <link href="https://carrentalgrid.com/insurance/third-party-liability/"/>
+    <id>https://carrentalgrid.com/insurance/third-party-liability/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Third-party liability on a rental car: the legally required cover for damage or injury to others, and the limits to check.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/towtruck-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Theft protection (TP)</title>
+    <link href="https://carrentalgrid.com/insurance/theft-protection/"/>
+    <id>https://carrentalgrid.com/insurance/theft-protection/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Theft protection on a rental car: what it covers, the theft excess, and the conditions such as keys and locking.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/carkeys-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Super collision damage waiver (SCDW)</title>
+    <link href="https://carrentalgrid.com/insurance/super-collision-damage-waiver/"/>
+    <id>https://carrentalgrid.com/insurance/super-collision-damage-waiver/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Super CDW explained: how it reduces the rental car excess and deposit, what it costs and what it still excludes.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/headlight-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Roadside assistance cover</title>
+    <link href="https://carrentalgrid.com/insurance/roadside-assistance/"/>
+    <id>https://carrentalgrid.com/insurance/roadside-assistance/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Roadside assistance on a rental car: what basic breakdown cover includes, and what extra cover adds for keys, fuel and tyres.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/breakdown-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Rental car excess explained</title>
+    <link href="https://carrentalgrid.com/insurance/rental-car-excess/"/>
+    <id>https://carrentalgrid.com/insurance/rental-car-excess/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>The rental car excess explained: how much you are liable for, how it links to the deposit, and the three ways to reduce it.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/signing-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Personal accident insurance (PAI)</title>
+    <link href="https://carrentalgrid.com/insurance/personal-accident-insurance/"/>
+    <id>https://carrentalgrid.com/insurance/personal-accident-insurance/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Personal accident insurance on a rental car: what PAI covers, and how it overlaps with travel and health insurance.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/contract-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Full coverage rental car insurance</title>
+    <link href="https://carrentalgrid.com/insurance/full-coverage/"/>
+    <id>https://carrentalgrid.com/insurance/full-coverage/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>What full coverage means on a rental car, how packages differ between suppliers and third-party policies, and what to check.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/dashhighway-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Excess reimbursement insurance</title>
+    <link href="https://carrentalgrid.com/insurance/excess-reimbursement/"/>
+    <id>https://carrentalgrid.com/insurance/excess-reimbursement/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>How excess reimbursement insurance works on a rental car: you pay the supplier&#x27;s excess, then claim it back from the insurer.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/neatdesk-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Credit card rental car insurance</title>
+    <link href="https://carrentalgrid.com/insurance/credit-card-rental-insurance/"/>
+    <id>https://carrentalgrid.com/insurance/credit-card-rental-insurance/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Rental car insurance through a credit card: what card cover usually includes, common exclusions and what to check with your card issuer.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/creditcard-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Collision damage waiver (CDW)</title>
+    <link href="https://carrentalgrid.com/insurance/collision-damage-waiver/"/>
+    <id>https://carrentalgrid.com/insurance/collision-damage-waiver/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Collision damage waiver explained: what CDW covers on a rental car, the excess, common exclusions and how to reduce your liability.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/headlightrain-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>ZTL zones in Italy with a rental car: how to avoid a fine</title>
+    <link href="https://carrentalgrid.com/guides/ztl-zones-italy-rental-car/"/>
+    <id>https://carrentalgrid.com/guides/ztl-zones-italy-rental-car/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>What a ZTL is, how cameras fine rental cars in Italy, how long the fine takes to arrive, rental admin fees, hotel access and how to pay or appeal.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/ztlsign-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>What to do if your rental car breaks down</title>
+    <link href="https://carrentalgrid.com/guides/what-to-do-if-your-rental-car-breaks-down/"/>
+    <id>https://carrentalgrid.com/guides/what-to-do-if-your-rental-car-breaks-down/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>What to do if a rental car breaks down: safety, calling the supplier&#x27;s assistance line, and who pays for what.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/breakdown-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>What to do after a rental car accident</title>
+    <link href="https://carrentalgrid.com/guides/what-to-do-after-a-rental-car-accident/"/>
+    <id>https://carrentalgrid.com/guides/what-to-do-after-a-rental-car-accident/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>What to do after an accident in a rental car: safety, the police, the accident report, photos and contacting the rental company.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/towtruck-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>What happens if you return a rental car late</title>
+    <link href="https://carrentalgrid.com/guides/what-happens-if-you-return-a-rental-car-late/"/>
+    <id>https://carrentalgrid.com/guides/what-happens-if-you-return-a-rental-car-late/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Returning a rental car late: grace periods, extra-day charges, late fees and how to avoid them.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/eveningdrive-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>What happens if you get a speeding ticket in a rental car</title>
+    <link href="https://carrentalgrid.com/guides/what-happens-if-you-get-a-speeding-ticket/"/>
+    <id>https://carrentalgrid.com/guides/what-happens-if-you-get-a-speeding-ticket/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Speeding and parking tickets in a rental car: how fines reach you, admin fees and what to do.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/trafficcam-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>What happens if you damage a rental car</title>
+    <link href="https://carrentalgrid.com/guides/what-happens-if-you-damage-a-rental-car/"/>
+    <id>https://carrentalgrid.com/guides/what-happens-if-you-damage-a-rental-car/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>What happens if you damage a rental car: reporting, the excess, deposits, insurance claims and disputes.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/bumperdamage-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Planning a road trip in a rental car</title>
+    <link href="https://carrentalgrid.com/guides/road-trips/"/>
+    <id>https://carrentalgrid.com/guides/road-trips/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Plan a road trip in a rental car: choosing the car, mileage and border rules, fuel and tolls, and budgeting the whole trip.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/monumentroad-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Renting an electric car</title>
+    <link href="https://carrentalgrid.com/guides/renting-an-electric-car/"/>
+    <id>https://carrentalgrid.com/guides/renting-an-electric-car/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Renting an electric car: range, charging cards and apps, return charge level and how to plan a trip.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/chargingbays-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Renting a car with children</title>
+    <link href="https://carrentalgrid.com/guides/renting-a-car-with-children/"/>
+    <id>https://carrentalgrid.com/guides/renting-a-car-with-children/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Renting a car with children: child seats, space, which car class to choose and what to check before you book.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/childseat-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Renting a car under 25</title>
+    <link href="https://carrentalgrid.com/guides/renting-a-car-under-25/"/>
+    <id>https://carrentalgrid.com/guides/renting-a-car-under-25/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Renting a car under 25: minimum ages, young driver fees, which car classes are allowed and how to compare offers fairly.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/wheelhand-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Renting a car over 70</title>
+    <link href="https://carrentalgrid.com/guides/renting-a-car-over-70/"/>
+    <id>https://carrentalgrid.com/guides/renting-a-car-over-70/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Renting a car over 70: maximum ages, senior driver fees and the documents some suppliers ask for.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/mercedescabin-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Renting a car in Spain: IDP, fines, tolls and what to know</title>
+    <link href="https://carrentalgrid.com/guides/renting-a-car-in-spain/"/>
+    <id>https://carrentalgrid.com/guides/renting-a-car-in-spain/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Do you need an IDP to rent a car in Spain? Licence rules for US and UK drivers, on-the-spot fines, low emission zones, tolls and pick-up tips.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/ronda-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Renting a car in Portugal: tolls, licence rules and what to know</title>
+    <link href="https://carrentalgrid.com/guides/renting-a-car-in-portugal/"/>
+    <id>https://carrentalgrid.com/guides/renting-a-car-in-portugal/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>How electronic tolls work in a Portuguese rental car, the Via Verde device every rental carries, licence rules for UK and US drivers, and pick-up checks.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/querenca-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Renting a car in Morocco: licence, safety and driving advice</title>
+    <link href="https://carrentalgrid.com/guides/renting-a-car-in-morocco/"/>
+    <id>https://carrentalgrid.com/guides/renting-a-car-in-morocco/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Is renting a car in Morocco safe? Licence and IDP rules, police stops, night and mountain driving, the rainy season and what to do after an accident.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/dades-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Renting a car in Italy: requirements, ZTL zones and what to know</title>
+    <link href="https://carrentalgrid.com/guides/renting-a-car-in-italy/"/>
+    <id>https://carrentalgrid.com/guides/renting-a-car-in-italy/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>What you need to rent a car in Italy as a US, UK or non-EU driver: licence and IDP rules, ZTL zones, fines by post and what to check at pick-up.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/valdorcia-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Renting a car in Greece: IDP law, islands and road safety</title>
+    <link href="https://carrentalgrid.com/guides/renting-a-car-in-greece/"/>
+    <id>https://carrentalgrid.com/guides/renting-a-car-in-greece/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Greek law requires many visitors to carry an IDP. Licence rules for US and UK drivers, fines, quad and moped insurance, and island road tips.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/peloponnese-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Renting a car in France: tolls, Crit&#x27;Air zones and road rules</title>
+    <link href="https://carrentalgrid.com/guides/renting-a-car-in-france/"/>
+    <id>https://carrentalgrid.com/guides/renting-a-car-in-france/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Renting a car in France: paying péage tolls with foreign cards, Crit&#x27;Air stickers and low emission zones, priority to the right, and IDP rules.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/peagesign-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Renting a car for the first time</title>
+    <link href="https://carrentalgrid.com/guides/renting-a-car-for-the-first-time/"/>
+    <id>https://carrentalgrid.com/guides/renting-a-car-for-the-first-time/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Renting a car for the first time: what you need, how booking and pick-up work, and the checks that avoid surprises.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/carboot-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Renting a car for business</title>
+    <link href="https://carrentalgrid.com/guides/renting-a-car-for-business/"/>
+    <id>https://carrentalgrid.com/guides/renting-a-car-for-business/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Renting a car for business travel: invoices, company cards, additional drivers and insurance to check.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/deskbooks-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Renting a car for a month</title>
+    <link href="https://carrentalgrid.com/guides/renting-a-car-for-a-month/"/>
+    <id>https://carrentalgrid.com/guides/renting-a-car-for-a-month/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Renting a car for a month: monthly rates, mileage limits, servicing and what to check on long rentals.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/carparklevel-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Driving a rental car abroad</title>
+    <link href="https://carrentalgrid.com/guides/renting-a-car-abroad/"/>
+    <id>https://carrentalgrid.com/guides/renting-a-car-abroad/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Driving a rental car abroad: documents to carry, rules to check before you go, and where to find each country&#x27;s official guidance.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/eusign-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Rental car tolls: toll passes, fees and how to avoid overpaying</title>
+    <link href="https://carrentalgrid.com/guides/rental-car-tolls/"/>
+    <id>https://carrentalgrid.com/guides/rental-car-tolls/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>How rental companies charge for tolls in the US and Europe, what toll-pass fees look like, when the pass is worth it, and how to avoid admin fees.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/tollplaza-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>One-way car rental guide</title>
+    <link href="https://carrentalgrid.com/guides/one-way-car-rental-guide/"/>
+    <id>https://carrentalgrid.com/guides/one-way-car-rental-guide/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>One-way car rental: how drop-off fees work, routes to check, and planning a rental that ends somewhere else.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/sunriseroad-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Is rental car excess insurance worth it? Desk cover vs standalone</title>
+    <link href="https://carrentalgrid.com/guides/is-rental-car-excess-insurance-worth-it/"/>
+    <id>https://carrentalgrid.com/guides/is-rental-car-excess-insurance-worth-it/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Should you buy extra insurance on a rental car? How the excess works, desk cover vs standalone excess insurance, and when each makes sense.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/signing-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Do you need an International Driving Permit to rent a car?</title>
+    <link href="https://carrentalgrid.com/guides/international-driving-permit-car-rental/"/>
+    <id>https://carrentalgrid.com/guides/international-driving-permit-car-rental/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>When you need an IDP to rent a car abroad: rules for US and UK drivers in Italy, Spain, France, Portugal, Greece, Morocco and Japan.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/border-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>How to rent a car without a credit card</title>
+    <link href="https://carrentalgrid.com/guides/how-to-rent-without-a-credit-card/"/>
+    <id>https://carrentalgrid.com/guides/how-to-rent-without-a-credit-card/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>How to rent a car without a credit card: debit card offers, deposit rules, extra cover and documents to bring.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/wallet-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>How to rent a car with a debit card</title>
+    <link href="https://carrentalgrid.com/guides/how-to-rent-with-a-debit-card/"/>
+    <id>https://carrentalgrid.com/guides/how-to-rent-with-a-debit-card/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>How to rent a car with a debit card: which offers accept debit cards, how the deposit is taken, and what to check.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/phonephoto-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>How to book a rental car</title>
+    <link href="https://carrentalgrid.com/guides/how-to-rent-a-car/"/>
+    <id>https://carrentalgrid.com/guides/how-to-rent-a-car/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>A step-by-step checklist for booking a rental car: comparing offers, reading the terms and avoiding the extras that change the price.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/rentalcounters-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>How to inspect a rental car</title>
+    <link href="https://carrentalgrid.com/guides/how-to-inspect-a-rental-car/"/>
+    <id>https://carrentalgrid.com/guides/how-to-inspect-a-rental-car/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>How to inspect a rental car at pick-up: bodywork, wheels, glass, interior, fuel and the photos to take.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/wingmirror-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>How to get your rental car deposit back</title>
+    <link href="https://carrentalgrid.com/guides/how-to-get-your-deposit-back/"/>
+    <id>https://carrentalgrid.com/guides/how-to-get-your-deposit-back/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>How to get your car rental deposit back quickly: return checks, receipts, and what to do if it is not released.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/creditcard-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>How to find cheap car rentals</title>
+    <link href="https://carrentalgrid.com/guides/how-to-find-cheap-car-rentals/"/>
+    <id>https://carrentalgrid.com/guides/how-to-find-cheap-car-rentals/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>How to find a cheap car rental without surprises: compare totals, the right class, fuel and deposit terms, and timing.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/careconomy-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>How to extend a car rental</title>
+    <link href="https://carrentalgrid.com/guides/how-to-extend-a-car-rental/"/>
+    <id>https://carrentalgrid.com/guides/how-to-extend-a-car-rental/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>How to extend a car rental: who to contact, how pricing changes and what happens if you keep the car without asking.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/planner-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>How to dispute car rental charges</title>
+    <link href="https://carrentalgrid.com/guides/how-to-dispute-car-rental-charges/"/>
+    <id>https://carrentalgrid.com/guides/how-to-dispute-car-rental-charges/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>How to dispute unexpected car rental charges: the evidence to gather, who to contact first and how to escalate.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/desknotes-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>How to cancel a car rental</title>
+    <link href="https://carrentalgrid.com/guides/how-to-cancel-a-car-rental/"/>
+    <id>https://carrentalgrid.com/guides/how-to-cancel-a-car-rental/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>How to cancel a car rental: who to contact, free cancellation windows and what refunds to expect.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/laptophands-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>How to avoid hidden car rental fees</title>
+    <link href="https://carrentalgrid.com/guides/how-to-avoid-hidden-car-rental-fees/"/>
+    <id>https://carrentalgrid.com/guides/how-to-avoid-hidden-car-rental-fees/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Practical rental car tips: photograph the car, understand the fuel policy, return on time and avoid the most common extra charges.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/contract-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>How to avoid car rental scams</title>
+    <link href="https://carrentalgrid.com/guides/how-to-avoid-car-rental-scams/"/>
+    <id>https://carrentalgrid.com/guides/how-to-avoid-car-rental-scams/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>How to avoid car rental scams and bad practice: fake sites, pressure selling, damage claims and how to protect yourself.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/neatdesk-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Rental car insurance explained</title>
+    <link href="https://carrentalgrid.com/guides/how-car-rental-insurance-works/"/>
+    <id>https://carrentalgrid.com/guides/how-car-rental-insurance-works/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Rental car insurance in plain words: what CDW and theft cover include, what the excess is, and how full cover options differ.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/contract-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Rental car deposits explained</title>
+    <link href="https://carrentalgrid.com/guides/how-car-rental-deposits-work/"/>
+    <id>https://carrentalgrid.com/guides/how-car-rental-deposits-work/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>How rental car deposits work: why they are held, which card they need, how long the block lasts and how to avoid surprises at the desk.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/euros-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Cross-border car rental guide</title>
+    <link href="https://carrentalgrid.com/guides/cross-border-car-rental/"/>
+    <id>https://carrentalgrid.com/guides/cross-border-car-rental/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Cross-border car rental: getting permission, fees, insurance and documents for driving a rental car into another country.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/stelvio-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Choosing the right rental car</title>
+    <link href="https://carrentalgrid.com/guides/choosing-the-right-rental-car/"/>
+    <id>https://carrentalgrid.com/guides/choosing-the-right-rental-car/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>How to choose the right rental car class: passengers, luggage, gearbox, fuel and the roads you will drive.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/carsuv-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Car rental return checklist</title>
+    <link href="https://carrentalgrid.com/guides/car-rental-return-checklist/"/>
+    <id>https://carrentalgrid.com/guides/car-rental-return-checklist/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>A car rental return checklist: fuel, time, photos and the receipt that protect you from later charges.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/parkingaerial-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Car rental pick-up checklist</title>
+    <link href="https://carrentalgrid.com/guides/car-rental-pickup-checklist/"/>
+    <id>https://carrentalgrid.com/guides/car-rental-pickup-checklist/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>A car rental pick-up checklist: documents to bring, what to check on the car and the agreement, and the photos to take.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/carpark-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Car rental mileage policies explained</title>
+    <link href="https://carrentalgrid.com/guides/car-rental-mileage-policies/"/>
+    <id>https://carrentalgrid.com/guides/car-rental-mileage-policies/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Car rental mileage policies: unlimited mileage, daily and total allowances, and how per-kilometre charges add up.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/odometer-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Car rental fuel policies explained</title>
+    <link href="https://carrentalgrid.com/guides/car-rental-fuel-policies/"/>
+    <id>https://carrentalgrid.com/guides/car-rental-fuel-policies/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Car rental fuel policies explained: full to full, full to empty, same to same and prepaid fuel, and which to choose.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/fuelpumps-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Car rental cancellation policies explained</title>
+    <link href="https://carrentalgrid.com/guides/car-rental-cancellation-policies/"/>
+    <id>https://carrentalgrid.com/guides/car-rental-cancellation-policies/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Car rental cancellation policies: free cancellation windows, non-refundable rates and no-show rules.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/calendar-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Best time to book a rental car</title>
+    <link href="https://carrentalgrid.com/guides/best-time-to-book-a-rental-car/"/>
+    <id>https://carrentalgrid.com/guides/best-time-to-book-a-rental-car/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>When to book a rental car: how demand, season and lead time affect price and choice, and how free cancellation helps.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/departures-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Picking up a rental car at the airport</title>
+    <link href="https://carrentalgrid.com/guides/airport-car-rental-guide/"/>
+    <id>https://carrentalgrid.com/guides/airport-car-rental-guide/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>How airport car rental pick-up works: desks in the terminal, shuttle buses and meet-and-greet, and what to check before you land.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/rentalreturn-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Young driver fee</title>
+    <link href="https://carrentalgrid.com/glossary/young-driver-fee/"/>
+    <id>https://carrentalgrid.com/glossary/young-driver-fee/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>What a young driver fee is, who pays it and how it is charged on a car rental.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/wheelhand-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Vehicle class (ACRISS code)</title>
+    <link href="https://carrentalgrid.com/glossary/vehicle-class/"/>
+    <id>https://carrentalgrid.com/glossary/vehicle-class/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>What a vehicle class or ACRISS (SIPP) code is on a car rental, and how to read its four letters.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/carestate-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Unlimited mileage</title>
+    <link href="https://carrentalgrid.com/glossary/unlimited-mileage/"/>
+    <id>https://carrentalgrid.com/glossary/unlimited-mileage/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>What unlimited mileage means on a car rental, and the limits that can still apply.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/odometer-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Theft protection (TP) meaning</title>
+    <link href="https://carrentalgrid.com/glossary/theft-protection/"/>
+    <id>https://carrentalgrid.com/glossary/theft-protection/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>What theft protection means on a car rental: cover for the car being stolen, the excess that still applies and what is excluded.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/carkeys-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Security deposit</title>
+    <link href="https://carrentalgrid.com/glossary/security-deposit/"/>
+    <id>https://carrentalgrid.com/glossary/security-deposit/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>What a car rental security deposit is, why it is held on a card, and when the block is released.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/euros-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>SCDW (super collision damage waiver)</title>
+    <link href="https://carrentalgrid.com/glossary/scdw/"/>
+    <id>https://carrentalgrid.com/glossary/scdw/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>What SCDW means: the super collision damage waiver that reduces the rental car excess, often to zero, and what it still excludes.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/bumperdamage-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Pre-authorization (card hold)</title>
+    <link href="https://carrentalgrid.com/glossary/pre-authorization/"/>
+    <id>https://carrentalgrid.com/glossary/pre-authorization/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>What a pre-authorization is on a car rental: the hold on your card for the deposit, how it differs from a charge, and when it is released.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/phonehand-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>One-way fee</title>
+    <link href="https://carrentalgrid.com/glossary/one-way-fee/"/>
+    <id>https://carrentalgrid.com/glossary/one-way-fee/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>What a one-way fee is on a car rental: the charge for returning the car to a different location.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/motorwaysign-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>No-show in car rental: what it means</title>
+    <link href="https://carrentalgrid.com/glossary/no-show/"/>
+    <id>https://carrentalgrid.com/glossary/no-show/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>What a no-show is on a car rental, what happens to a prepaid booking, and how to avoid it when your flight is late.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/agpairport-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Full to full</title>
+    <link href="https://carrentalgrid.com/glossary/full-to-full/"/>
+    <id>https://carrentalgrid.com/glossary/full-to-full/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>What a full-to-full fuel policy means on a car rental and why it is usually the fairest option.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/fuel-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Excess (rental car deductible)</title>
+    <link href="https://carrentalgrid.com/glossary/excess/"/>
+    <id>https://carrentalgrid.com/glossary/excess/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>What the excess on a rental car is: the most you pay if the car is damaged or stolen, and how it relates to the deposit.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/contract-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Damage waiver (LDW)</title>
+    <link href="https://carrentalgrid.com/glossary/damage-waiver/"/>
+    <id>https://carrentalgrid.com/glossary/damage-waiver/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>What a damage waiver or loss damage waiver (LDW) is on a car rental, and how it differs from insurance.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/damage-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>CDW (collision damage waiver)</title>
+    <link href="https://carrentalgrid.com/glossary/cdw/"/>
+    <id>https://carrentalgrid.com/glossary/cdw/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>What CDW means on a car rental: the collision damage waiver, what it covers, what it excludes and how the excess works.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/headlightrain-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Additional driver</title>
+    <link href="https://carrentalgrid.com/glossary/additional-driver/"/>
+    <id>https://carrentalgrid.com/glossary/additional-driver/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>What an additional driver is on a car rental agreement and why every driver must be listed.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/mercedeswheel-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>ACRISS code (car rental code)</title>
+    <link href="https://carrentalgrid.com/glossary/acriss-code/"/>
+    <id>https://carrentalgrid.com/glossary/acriss-code/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>What the four-letter ACRISS code on a rental car means: category, body type, transmission and fuel or air conditioning.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/whitecar-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Weekly vs monthly car rental</title>
+    <link href="https://carrentalgrid.com/compare/weekly-vs-monthly-car-rental/"/>
+    <id>https://carrentalgrid.com/compare/weekly-vs-monthly-car-rental/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Weekly or monthly car rental: how daily rates fall with length, and when one long rental beats several short ones.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/travelkit-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>SUV vs sedan rental cars</title>
+    <link href="https://carrentalgrid.com/compare/suv-vs-sedan/"/>
+    <id>https://carrentalgrid.com/compare/suv-vs-sedan/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>SUV or sedan (saloon) rental car: luggage, comfort, fuel use and price, and which suits your trip.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/carsedan-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Local vs international car rental companies</title>
+    <link href="https://carrentalgrid.com/compare/local-vs-international-rental-companies/"/>
+    <id>https://carrentalgrid.com/compare/local-vs-international-rental-companies/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Local or international car rental company? How price, deposits, fleet, desk location and service compare.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/agpairport-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Hybrid vs electric rental car</title>
+    <link href="https://carrentalgrid.com/compare/hybrid-vs-electric/"/>
+    <id>https://carrentalgrid.com/compare/hybrid-vs-electric/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Hybrid or electric rental car? How range, charging, return rules and cost compare, and which suits your trip.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/carhybrid-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Full coverage vs basic rental insurance</title>
+    <link href="https://carrentalgrid.com/compare/full-coverage-vs-basic-insurance/"/>
+    <id>https://carrentalgrid.com/compare/full-coverage-vs-basic-insurance/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Full coverage or basic rental insurance: the excess, deposit and peace of mind, and how to choose.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/dashhighway-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Electric vs petrol rental cars</title>
+    <link href="https://carrentalgrid.com/compare/electric-vs-petrol/"/>
+    <id>https://carrentalgrid.com/compare/electric-vs-petrol/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Electric or petrol rental car: running costs, charging, range and return rules, and which suits your trip.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/evplug-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Economy vs compact rental cars</title>
+    <link href="https://carrentalgrid.com/compare/economy-vs-compact/"/>
+    <id>https://carrentalgrid.com/compare/economy-vs-compact/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Economy or compact rental car: space, luggage, comfort and price, and which suits your trip.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/careconomy-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Credit card vs debit card for car rental</title>
+    <link href="https://carrentalgrid.com/compare/credit-card-vs-debit-card/"/>
+    <id>https://carrentalgrid.com/compare/credit-card-vs-debit-card/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Paying for a rental car by credit or debit card: deposits, acceptance at the desk and insurance, and what to check.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/creditcard-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Car rental vs Uber and ride-hailing</title>
+    <link href="https://carrentalgrid.com/compare/car-rental-vs-uber/"/>
+    <id>https://carrentalgrid.com/compare/car-rental-vs-uber/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Rent a car or use Uber and other ride-hailing apps? How cost, flexibility and parking compare for a trip.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/taxi-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Car rental vs taxi</title>
+    <link href="https://carrentalgrid.com/compare/car-rental-vs-taxi/"/>
+    <id>https://carrentalgrid.com/compare/car-rental-vs-taxi/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Rental car or taxis and ride-hailing: how to compare costs for your trip, including parking, fuel and insurance.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/taxi-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Car rental vs public transport</title>
+    <link href="https://carrentalgrid.com/compare/car-rental-vs-public-transport/"/>
+    <id>https://carrentalgrid.com/compare/car-rental-vs-public-transport/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Rental car or trains and buses: flexibility, cost and time, and how to decide for your trip.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/tram-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Automatic vs manual rental cars</title>
+    <link href="https://carrentalgrid.com/compare/automatic-vs-manual/"/>
+    <id>https://carrentalgrid.com/compare/automatic-vs-manual/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Automatic or manual rental car: availability, price differences in Europe and the US, and which to choose for your trip.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/gearmanual-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Airport vs downtown car rental</title>
+    <link href="https://carrentalgrid.com/compare/airport-vs-downtown-car-rental/"/>
+    <id>https://carrentalgrid.com/compare/airport-vs-downtown-car-rental/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Renting at the airport or in town: price differences, airport fees, opening hours and convenience.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/rentalreturn-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>SUV rental</title>
+    <link href="https://carrentalgrid.com/car-types/suv/"/>
+    <id>https://carrentalgrid.com/car-types/suv/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Compare SUV and crossover rentals from rental companies at the airport. When an SUV is worth it, and what to check before you book.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/carsuv-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Standard car rental</title>
+    <link href="https://carrentalgrid.com/car-types/standard/"/>
+    <id>https://carrentalgrid.com/car-types/standard/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Compare standard-size rental cars from rental companies at the airport: larger saloons and estates for families and long trips.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/carsedan-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Sports car rental</title>
+    <link href="https://carrentalgrid.com/car-types/sports/"/>
+    <id>https://carrentalgrid.com/car-types/sports/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Compare sports car rentals where the companies at the airport offer them. Age limits, deposits and what to check before you book.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/carsports-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Sedan car rental</title>
+    <link href="https://carrentalgrid.com/car-types/sedan/"/>
+    <id>https://carrentalgrid.com/car-types/sedan/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Compare sedan (saloon) rental cars from rental companies at the airport: separate boot, quiet on the motorway, and how they compare with hatchbacks.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/carsedan-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Premium car rental</title>
+    <link href="https://carrentalgrid.com/car-types/premium/"/>
+    <id>https://carrentalgrid.com/car-types/premium/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Compare premium rental cars from rental companies at the airport: German saloons and SUVs, with the deposit and age rules to check.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/carpremium-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Pick-up truck rental</title>
+    <link href="https://carrentalgrid.com/car-types/pickup-truck/"/>
+    <id>https://carrentalgrid.com/car-types/pickup-truck/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Compare pick-up truck rentals where the companies at the airport offer them, mainly in North America, and what to check.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/carpickup-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Passenger van rental</title>
+    <link href="https://carrentalgrid.com/car-types/passenger-van/"/>
+    <id>https://carrentalgrid.com/car-types/passenger-van/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Compare passenger vans and 9-seat minibuses from rental companies at the airport. Licence, luggage and what to check.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/carvan-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Minivan rental</title>
+    <link href="https://carrentalgrid.com/car-types/minivan/"/>
+    <id>https://carrentalgrid.com/car-types/minivan/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Compare minivan (MPV) rentals from rental companies at the airport: seats, sliding doors and luggage space for families.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/carmpv-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Mini car rental</title>
+    <link href="https://carrentalgrid.com/car-types/mini/"/>
+    <id>https://carrentalgrid.com/car-types/mini/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Compare mini rental cars such as the Fiat 500, Toyota Aygo and Hyundai i10 from rental companies at the airport, and what fits inside.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/carsmall-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Manual car rental</title>
+    <link href="https://carrentalgrid.com/car-types/manual/"/>
+    <id>https://carrentalgrid.com/car-types/manual/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Compare manual rental cars from rental companies at the airport. Usually the cheapest and most available option in Europe.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/gearmanual-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Luxury car rental</title>
+    <link href="https://carrentalgrid.com/car-types/luxury/"/>
+    <id>https://carrentalgrid.com/car-types/luxury/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Compare luxury rental cars from rental companies at the airport. Large deposits, age limits and what to check before you book.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/carluxury-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Intermediate car rental</title>
+    <link href="https://carrentalgrid.com/car-types/intermediate/"/>
+    <id>https://carrentalgrid.com/car-types/intermediate/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Compare intermediate (mid-size) rental cars from rental companies at the airport: space, luggage and when it beats a compact.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/cargolf-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Hybrid car rental</title>
+    <link href="https://carrentalgrid.com/car-types/hybrid/"/>
+    <id>https://carrentalgrid.com/car-types/hybrid/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Compare hybrid rental cars from rental companies at the airport. Fuel use, gearbox and what to check before you book.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/carhybrid-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Full-size car rental</title>
+    <link href="https://carrentalgrid.com/car-types/full-size/"/>
+    <id>https://carrentalgrid.com/car-types/full-size/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Compare full-size rental cars from rental companies at the airport. What full-size means in Europe and the US, and what to check.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/whitebmw-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Estate car rental</title>
+    <link href="https://carrentalgrid.com/car-types/estate/"/>
+    <id>https://carrentalgrid.com/car-types/estate/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Compare estate (station wagon) rental cars from rental companies at the airport: the most luggage space you can get without a van.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/carestate-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Electric car rental</title>
+    <link href="https://carrentalgrid.com/car-types/electric/"/>
+    <id>https://carrentalgrid.com/car-types/electric/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Compare electric rental cars where the rental companies offer them. Charging, range and what to check before you book an EV.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/evplug-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Economy car rental</title>
+    <link href="https://carrentalgrid.com/car-types/economy/"/>
+    <id>https://carrentalgrid.com/car-types/economy/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Compare economy rental cars such as the VW Polo and Renault Clio from rental companies at the airport. What fits, who they suit and what to check.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/careconomy-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Diesel car rental</title>
+    <link href="https://carrentalgrid.com/car-types/diesel/"/>
+    <id>https://carrentalgrid.com/car-types/diesel/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Compare diesel rental cars from rental companies at the airport. When diesel saves money, and the fuelling mistake to avoid.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/fuel-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Crossover car rental</title>
+    <link href="https://carrentalgrid.com/car-types/crossover/"/>
+    <id>https://carrentalgrid.com/car-types/crossover/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Compare crossover rental cars, the small SUVs built on car platforms, from rental companies at the airport: raised seating without the size of a full SUV.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/carcrossover-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Convertible car rental</title>
+    <link href="https://carrentalgrid.com/car-types/convertible/"/>
+    <id>https://carrentalgrid.com/car-types/convertible/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Compare convertible rentals from rental companies at the airport. Luggage, seats and what to check before you book a cabriolet.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/carconvertible-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Compact car rental</title>
+    <link href="https://carrentalgrid.com/car-types/compact/"/>
+    <id>https://carrentalgrid.com/car-types/compact/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Compare compact rental cars from rental companies at the airport. Space, luggage and what to check before you book a Golf-size car.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/cargolf-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Compact SUV rental</title>
+    <link href="https://carrentalgrid.com/car-types/compact-suv/"/>
+    <id>https://carrentalgrid.com/car-types/compact-suv/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Compare compact SUVs and small crossovers such as the SEAT Arona, Peugeot 2008 and VW T-Roc from rental companies at the airport.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/carcrossover-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Cargo van rental</title>
+    <link href="https://carrentalgrid.com/car-types/cargo-van/"/>
+    <id>https://carrentalgrid.com/car-types/cargo-van/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Compare cargo van rentals from the companies at the airport and in town: load space, licence category and what to check before moving goods.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/carcargo-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>Automatic car rental</title>
+    <link href="https://carrentalgrid.com/car-types/automatic/"/>
+    <id>https://carrentalgrid.com/car-types/automatic/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Compare automatic rental cars from rental companies at the airport. Why automatics sell out first in Europe, and what to check.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/gearauto-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>9-seater minibus rental</title>
+    <link href="https://carrentalgrid.com/car-types/9-seater/"/>
+    <id>https://carrentalgrid.com/car-types/9-seater/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Compare 9-seat minibus rentals from rental companies at the airport. Licence, luggage and what to check before you book.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/carvan-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>8-seater car rental</title>
+    <link href="https://carrentalgrid.com/car-types/8-seater/"/>
+    <id>https://carrentalgrid.com/car-types/8-seater/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Compare 8-seat rentals from rental companies at the airport: large minivans and passenger vans, with luggage and licence notes.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/carvan-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>7-seater car rental</title>
+    <link href="https://carrentalgrid.com/car-types/7-seater/"/>
+    <id>https://carrentalgrid.com/car-types/7-seater/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Compare 7-seat rental cars from rental companies at the airport. Luggage with all seats in use, and what to check before you book.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/carseven-1920.jpg"/>
+  </entry>
+  <entry>
+    <title>4x4 car rental</title>
+    <link href="https://carrentalgrid.com/car-types/4x4/"/>
+    <id>https://carrentalgrid.com/car-types/4x4/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Compare 4x4 and all-wheel-drive rental cars from rental companies at the airport, and what rental terms still exclude.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/carpickup-1920.jpg"/>
+  </entry>
+</feed>

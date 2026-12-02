@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /api/
+Disallow: /go/
+Disallow: /search/
+Disallow: /data/
+
+Sitemap: https://carrentalgrid.com/sitemap-index.xml
