@@ -1,0 +1,59 @@
+name: Mirror live site
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/mirror.yml']
+permissions:
+  contents: write
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download every page in the sitemaps and their assets
+        run: |
+          set -e
+          mkdir -p /tmp/m && cd /tmp/m
+          UA="Mozilla/5.0 (compatible; carrentalgrid-mirror/1.0; +https://carrentalgrid.com)"
+          curl -sfA "$UA" https://carrentalgrid.com/robots.txt -o robots.txt || true
+          : > urls.txt
+          fetch_sm() { curl -sfA "$UA" "$1" | grep -oE '<loc>[^<]+</loc>' | sed -E 's#</?loc>##g'; }
+          for sm in $(grep -iE '^sitemap:' robots.txt | awk '{print $2}') https://carrentalgrid.com/sitemap.xml https://carrentalgrid.com/sitemap-index.xml; do
+            for u in $(fetch_sm "$sm" || true); do
+              case "$u" in *.xml) fetch_sm "$u" >> urls.txt || true ;; *) echo "$u" >> urls.txt ;; esac
+              echo "$u" | grep -q '\.xml$' && echo "$u" >> sitemaps.txt || true
+            done
+            echo "$sm" >> sitemaps.txt
+          done
+          echo https://carrentalgrid.com/ >> urls.txt
+          sort -u urls.txt -o urls.txt; wc -l urls.txt
+          wget -q -e robots=off --user-agent="$UA" --page-requisites --span-hosts --domains=carrentalgrid.com \
+            --no-host-directories --directory-prefix=site --force-directories --tries=3 --wait=0.2 \
+            -i urls.txt || true
+          # sitemaps, robots, llms, feeds, icons, manifest, 404
+          for p in robots.txt sitemap.xml sitemap-index.xml llms.txt llms-full.txt rss.xml feed.xml favicon.ico favicon.svg site.webmanifest manifest.webmanifest apple-touch-icon.png 404.html; do
+            curl -sfA "$UA" "https://carrentalgrid.com/$p" -o "site/$p" || rm -f "site/$p"
+          done
+          for sm in $(sort -u sitemaps.txt); do f="site/${sm#https://carrentalgrid.com/}"; mkdir -p "$(dirname "$f")"; curl -sfA "$UA" "$sm" -o "$f" || true; done
+          # assets referenced from CSS (fonts, images)
+          for css in $(find site -name '*.css'); do
+            grep -oE 'url\([^)]+\)' "$css" | sed -E "s/url\(['\"]?([^'\")]+)['\"]?\)/\1/" | grep -E '^/' | sort -u | while read a; do
+              [ -f "site$a" ] || { mkdir -p "$(dirname "site$a")"; curl -sfA "$UA" "https://carrentalgrid.com$a" -o "site$a" || true; }
+            done
+          done
+          # images referenced in srcset / og:image
+          grep -rhoE '(srcset|content|href)="[^"]+"' site --include=*.html | grep -oE '/[A-Za-z0-9_./%-]+\.(jpg|jpeg|png|webp|avif|svg|ico|woff2?)' | sort -u | while read a; do
+            [ -f "site$a" ] || { mkdir -p "$(dirname "site$a")"; curl -sfA "$UA" "https://carrentalgrid.com$a" -o "site$a" || true; }
+          done
+          # wget saves "/path/" as path/index.html already; report
+          find site -type f | wc -l; du -sh site
+          cp urls.txt site/.mirror-urls.txt
+          rm -rf "$GITHUB_WORKSPACE/site" && mv site "$GITHUB_WORKSPACE/site"
+      - name: Commit
+        run: |
+          git config user.name "carrentalgrid-mirror"
+          git config user.email "actions@github.com"
+          git add site
+          git commit -m "Mirror of the live carrentalgrid.com site ($(date -u +%F))" || echo "nothing to commit"
+          git push
