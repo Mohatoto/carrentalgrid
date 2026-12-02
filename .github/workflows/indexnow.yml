@@ -11,7 +11,9 @@ jobs:
       - name: Submit every sitemap URL to IndexNow
         run: |
           KEY=0269eacd875e088fe2d034caa6788d30
-          sleep 240   # let the Workers Build deploy first
+          sleep 5
+          curl -sI https://carrentalgrid.com/$KEY.txt | head -12
+          curl -s https://carrentalgrid.com/$KEY.txt | od -c | head -3
           curl -sf https://carrentalgrid.com/$KEY.txt | grep -q $KEY
           grep -rhoE '<loc>https://carrentalgrid.com/[^<]*</loc>' site/sitemaps site/sitemap*.xml | sed -E 's#</?loc>##g' | grep -v '\.xml$' | sort -u > urls.txt
           wc -l urls.txt
@@ -20,4 +22,4 @@ jobs:
           u=[l.strip() for l in open('urls.txt') if l.strip()]
           json.dump({"host":"carrentalgrid.com","key":"0269eacd875e088fe2d034caa6788d30","keyLocation":"https://carrentalgrid.com/0269eacd875e088fe2d034caa6788d30.txt","urlList":u[:10000]},open('body.json','w'))
           PY
-          curl -s -o /dev/null -w 'indexnow HTTP %{http_code}\n' -H 'Content-Type: application/json; charset=utf-8' --data @body.json https://api.indexnow.org/indexnow
+          for ep in https://api.indexnow.org/indexnow https://www.bing.com/indexnow; do curl -s -w ' <- $ep HTTP %{http_code}\n' -H 'Content-Type: application/json; charset=utf-8' --data @body.json $ep; done
