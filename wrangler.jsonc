@@ -1,0 +1,25 @@
+// Mirrors the live Worker "carrentalgrid" (version of 2026-11-29). Deploys are done by the
+// main Claude session through the Cloudflare API (see docs/DEPLOY.md); routes carrentalgrid.com/* and
+// www.carrentalgrid.com/* are attached on the zone, not here.
+{
+  "name": "carrentalgrid",
+  "main": "worker/worker.js",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "assets": {
+    "directory": "./site",
+    "binding": "ASSETS",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page",
+    "run_worker_first": ["/img/*", "/api/dc/*", "/api/store/*", "/go/dc", "/go/dc/*", "/_astro/*"]
+  },
+  "vars": { "DC_ENABLED": "1" },
+  "unsafe": { "bindings": [{ "name": "DC_LIMITER", "type": "ratelimit", "namespace_id": "3101", "simple": { "limit": 20, "period": 60 } }] },
+  "kv_namespaces": [{ "binding": "PRICES", "id": "329cb5ee3b2a40c38099cdaf934bfbbf" }],
+  "durable_objects": { "bindings": [
+    { "name": "SAMPLER", "class_name": "PriceSampler" },
+    { "name": "STORE", "class_name": "Store" }
+  ] }
+  // secret: DISCOVERCARS_API_KEY (Cloudflare secret, never in git)
+}

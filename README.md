@@ -8,3 +8,9 @@ This repo was created on 2026-12-02 so the site can be edited and get new articl
 - `site/` — the static files served by the Worker's ASSETS binding (mirrored from the live site by `.github/workflows/mirror.yml`).
 - `worker/worker.js` — the Worker script exactly as deployed (DiscoverCars search API proxy). The DiscoverCars key is a Cloudflare secret (`DISCOVERCARS_API_KEY`) and is never stored here.
 - `wrangler.jsonc` — bindings of the live Worker.
+
+## Notes
+- `/img/*.jpg` is NOT a static folder: the Worker builds those images on request from an allow-list (see `ALLOW` in worker/worker.js), so `site/img/` must stay absent.
+- `site/data/seed.json` is read by the Worker (price sampler seed).
+- `config/_headers` and `config/_redirects` are the live headers/redirect rules; the deploy copies them into `site/` at upload time.
+- Articles: add a page under `site/guides/<slug>/index.html` (copy an existing guide page's exact structure), then update `site/blog/index.html`, the sitemap in `site/sitemaps/`, `site/llms.txt` and `site/feed.xml`.

@@ -1,0 +1,16 @@
+name: Fetch extra live files
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/extra-files.txt']
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          while read p; do [ -z "$p" ] && continue; mkdir -p "site/$(dirname "$p")"; curl -sfA "Mozilla/5.0 (compatible; carrentalgrid-mirror/1.0)" "https://carrentalgrid.com/$p" -o "site/$p" && echo "ok $p" || echo "FAIL $p"; done < .github/extra-files.txt
+          git config user.name carrentalgrid-mirror; git config user.email actions@github.com
+          git add site; git commit -m "Fetch extra live files" || true; git push
