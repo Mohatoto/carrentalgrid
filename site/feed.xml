@@ -5,9 +5,17 @@
   <link href="https://carrentalgrid.com/feed.xml" rel="self"/>
   <link href="https://carrentalgrid.com/guides/"/>
   <id>https://carrentalgrid.com/feed.xml</id>
-  <updated>2026-12-02T00:00:00Z</updated>
+  <updated>2026-12-06T00:00:00Z</updated>
   <author><name>CarRentalGrid</name></author>
   <icon>https://carrentalgrid.com/brand/icon-192.png</icon>
+  <entry>
+    <title>Renting a car in Iceland: what to check before you book</title>
+    <link href="https://carrentalgrid.com/guides/renting-a-car-in-iceland/"/>
+    <id>https://carrentalgrid.com/guides/renting-a-car-in-iceland/</id>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <summary>What you need to rent a car in Iceland: licence and age rules, when you need a 4x4, the damage no insurance covers, the 2026 kilometre fee and winter driving.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/icelandroad-1920.jpg"/>
+  </entry>
   <entry>
     <title>Renting a car in the USA as a foreign visitor: what you need</title>
     <link href="https://carrentalgrid.com/guides/renting-a-car-in-the-usa/"/>

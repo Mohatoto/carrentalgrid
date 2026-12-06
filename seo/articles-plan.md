@@ -13,7 +13,7 @@ Topic guides: IDP, tolls, deposits, insurance, excess insurance, debit card / no
 
 - [x] **Renting a car in the USA as a foreign visitor** (`/guides/renting-a-car-in-the-usa/`, published in PR on 2026-12-02).
   Evidence: the US is a covered destination (21 city guides, 20 airports on `/car-rental/united-states/`) but had no visitor guide; the observed results for "renting a car in the USA as a foreigner" show a mixed SERP of an official page (USA.gov visitors-driving), rental-company help pages (Enterprise, Sixt, Alamo) and OTA guides (Booking.com), i.e. a high-intent informational query close to booking. Search volume: not_measured (no keyword tool this run).
-- [ ] **Renting a car in Iceland** — gravel/F-roads, gravel and sand-and-ash protection, wind damage to doors, 4x4 rules on F-roads. Strong pre-booking intent. Needs a new image key (none in ALLOW fits Iceland).
+- [x] **Renting a car in Iceland** (`/guides/renting-a-car-in-iceland/`, published 2026-12-06; brief in `seo/briefs/renting-a-car-in-iceland.md`). Images are Pexels photos served through new `pexels:` keys in the Worker allow-list.
 - [ ] **Renting a car in Croatia** — cross-border to Bosnia (Neum corridor), ferries to islands, green card. Fits the Europe cluster; image: none in ALLOW, needs a key.
 - [ ] **Renting a car in the UK as a foreigner** — driving on the left, congestion charge/ULEZ, DVLA rules for visiting licences. Image: none UK-specific in ALLOW.
 - [ ] **Renting a car in Ireland** — insurance rules, credit-card CDW acceptance, left-hand driving, M50 barrier-free toll. Check overlap with the insurance guide before writing.
