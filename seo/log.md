@@ -1,0 +1,1 @@
+- 2026-12-09 ORDER-20261209: published /guides/renting-a-car-in-the-uk/ (reviewer score 96/100; fixed GB-definition attribution, Highway Code rule 186 right-exit wording, clean-air-zone claim, council speed-limit wording; worker ALLOW +3 Pexels keys glencoe, westminster, bedfordroundabout)
