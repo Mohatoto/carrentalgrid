@@ -10,6 +10,7 @@ This repo was created on 2026-12-02 so the site can be edited and get new articl
 - `wrangler.jsonc` — bindings of the live Worker.
 
 ## Notes
+- `site/_astro/*.js` (Astro island scripts: search form, calculators, results) and `site/brand/*.png` (icons, default OG image) are part of the deploy. The 2026-12-02 mirror missed them because they are only referenced from `component-url`/`renderer-url` attributes and JS imports, so every deploy from this repo until 2026-12-09 dropped them and the search widget and calculators broke. They were recovered from Worker version 92 (2026-11-29). Never delete them; check that every `/_astro/` and `/brand/` path referenced in `site/` exists before deploying.
 - `/img/*.jpg` is NOT a static folder: the Worker builds those images on request from an allow-list (see `ALLOW` in worker/worker.js), so `site/img/` must stay absent.
 - `site/data/seed.json` is read by the Worker (price sampler seed).
 - `config/_headers` and `config/_redirects` are the live headers/redirect rules; the deploy copies them into `site/` at upload time.
