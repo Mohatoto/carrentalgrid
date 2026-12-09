@@ -5,9 +5,17 @@
   <link href="https://carrentalgrid.com/feed.xml" rel="self"/>
   <link href="https://carrentalgrid.com/guides/"/>
   <id>https://carrentalgrid.com/feed.xml</id>
-  <updated>2026-12-06T00:00:00Z</updated>
+  <updated>2026-12-09T00:00:00Z</updated>
   <author><name>CarRentalGrid</name></author>
   <icon>https://carrentalgrid.com/brand/icon-192.png</icon>
+  <entry>
+    <title>Renting a car in the UK as a foreign visitor: what to know</title>
+    <link href="https://carrentalgrid.com/guides/renting-a-car-in-the-uk/"/>
+    <id>https://carrentalgrid.com/guides/renting-a-car-in-the-uk/</id>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <summary>What visitors need to rent a car in the UK: licence and age rules, driving on the left, London congestion charge and ULEZ, Dart Charge and speed limits.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/glencoe-1920.jpg"/>
+  </entry>
   <entry>
     <title>Renting a car in Iceland: what to check before you book</title>
     <link href="https://carrentalgrid.com/guides/renting-a-car-in-iceland/"/>
