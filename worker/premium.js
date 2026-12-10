@@ -38,7 +38,7 @@ const IMG_RE = /^\/img\/([a-z]+)-(\d+)\.jpg$/;
 
 // Runs before first paint: marks JS, fades images in as they arrive (with a placeholder behind them),
 // and gives the sticky header a shadow once the page scrolls.
-const HEAD_SCRIPT = `<script>(function(){var d=document.documentElement;d.classList.add('js');function done(i){i.classList.add('in')}function prep(){var a=document.querySelectorAll('main img[loading="lazy"]');for(var k=0;k<a.length;k++){var i=a[k];if(i.complete&&i.naturalWidth)continue;i.classList.add('fade');i.addEventListener('load',function(){done(this)},{once:true});i.addEventListener('error',function(){done(this)},{once:true});}setTimeout(function(){var f=document.querySelectorAll('img.fade:not(.in)');for(var k=0;k<f.length;k++)if(f[k].complete)done(f[k])},4000)}if(document.readyState!=='loading')prep();else document.addEventListener('DOMContentLoaded',prep);var s=-1;function sc(){var y=window.scrollY>4?1:0;if(y!==s){s=y;d.classList.toggle('is-scrolled',!!y)}}addEventListener('scroll',sc,{passive:true});sc();})();</script>`;
+const HEAD_SCRIPT = `<script>(function(){var d=document.documentElement;d.classList.add('js');function done(i){i.classList.add('in');var p=i.parentElement;if(p)p.classList.remove('ph')}function prep(){var a=document.querySelectorAll('main img[loading="lazy"]');for(var k=0;k<a.length;k++){var i=a[k];if(i.complete&&i.naturalWidth)continue;i.classList.add('fade');var p=i.parentElement;if(p&&/^(SPAN|DIV|FIGURE|A|LI)$/.test(p.tagName)&&!/bg-navy|bg-\\[#0/.test(p.className))p.classList.add('ph');i.addEventListener('load',function(){done(this)},{once:true});i.addEventListener('error',function(){done(this)},{once:true});}setTimeout(function(){var f=document.querySelectorAll('img.fade:not(.in)');for(var k=0;k<f.length;k++)if(f[k].complete)done(f[k])},4000)}if(document.readyState!=='loading')prep();else document.addEventListener('DOMContentLoaded',prep);var s=-1;function sc(){var y=window.scrollY>4?1:0;if(y!==s){s=y;d.classList.toggle('is-scrolled',!!y)}}addEventListener('scroll',sc,{passive:true});sc();})();</script>`;
 
 export const PREMIUM_CSS = `
 /* ---------- Tokens ---------- */
@@ -99,7 +99,7 @@ table,.tabular,[class*="text-[2"],[class*="text-[3"]{font-variant-numeric:tabula
 @keyframes crg-sheen{0%{background-position:120% 0}100%{background-position:-20% 0}}
 img.fade{opacity:0;transition:opacity .55s var(--ease),transform .9s var(--ease)!important}
 img.fade.in{opacity:1}
-:where(span,div,figure,a,li):not(.bg-navy):not([class*="bg-[#0"]):has(> img.fade:not(.in)){background-color:#e9edf2;background-image:linear-gradient(100deg,rgba(255,255,255,0) 30%,rgba(255,255,255,.55) 50%,rgba(255,255,255,0) 70%);background-size:220% 100%;animation:crg-sheen 1.4s linear infinite}
+.ph{background-color:#e9edf2;background-image:linear-gradient(100deg,rgba(255,255,255,0) 30%,rgba(255,255,255,.55) 50%,rgba(255,255,255,0) 70%);background-size:220% 100%;animation:crg-sheen 1.4s linear 3}
 
 
 /* ---------- Hero ---------- */
@@ -173,7 +173,7 @@ export function premiumize(res) {
   let ogSwap = null;
   let ld = null;
   const out = new HTMLRewriter()
-    .on('head', { element(el) { el.append('<link rel="stylesheet" href="' + PREMIUM_CSS_PATH + '">' + HEAD_SCRIPT, { html: true }); } })
+    .on('head', { element(el) { el.append('<style id="crg-premium">' + PREMIUM_CSS + '</style>' + HEAD_SCRIPT, { html: true }); } })
     // The hero preload named only the 1920px file while the <img> picks its own size from srcset, so phones
     // downloaded both. Give the preload the same candidates and sizes as the hero image.
     .on('link[rel="preload"][as="image"]', {
