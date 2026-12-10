@@ -101,7 +101,7 @@ def main():
     url = f'https://carrentalgrid.com/guides/{slug}/'
 
     # Article body
-    m = one(r'(<article[^>]*>\s*<div class="prose-crg prose-article ">)(.*?)(</div>\s*<p class="mt-12 border-t)', s, 'article body')
+    m = one(r'(<div class="prose-crg prose-article ">)(.*?)(</div>\s*<p class="mt-12 border-t)', s, 'article body')
     body = build_article(d)
     s = s[:m.start(2)] + body + s[m.end(2):]
 
