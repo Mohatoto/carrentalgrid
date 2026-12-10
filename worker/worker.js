@@ -458,10 +458,10 @@ export default {
       const accept = request.headers.get('accept') || '';
       const fmt = /image-resizing/.test(request.headers.get('via') || '') ? null : /image\/avif/.test(accept) ? 'avif' : /image\/webp/.test(accept) ? 'webp' : null;
       if (fmt && hit) {
-        const tkey = new Request(url.origin + url.pathname + '?f=' + fmt);
+        const tkey = new Request(url.origin + url.pathname + '?f=' + fmt + '&q=2');
         const thit = await cache.match(tkey);
         if (thit) return thit;
-        const t = await fetch(url.origin + url.pathname, { cf: { image: { format: fmt, quality: 75 } } }).catch(() => null);
+        const t = await fetch(url.origin + url.pathname, { cf: { image: { format: fmt, quality: fmt === 'avif' ? 55 : 70, metadata: 'none' } } }).catch(() => null);
         const tt = (t && t.headers.get('content-type')) || '';
         if (t && t.ok && tt.startsWith('image/' + fmt)) {
           const res = new Response(t.body, { headers: { 'Content-Type': tt, 'Cache-Control': 'public, max-age=31536000, immutable', 'X-Content-Type-Options': 'nosniff', 'Cross-Origin-Resource-Policy': 'same-origin' } });
