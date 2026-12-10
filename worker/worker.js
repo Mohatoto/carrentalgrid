@@ -445,54 +445,76 @@ export default {
       if (res.status === 404 && url.pathname.startsWith('/_astro/')) return new Response('Not found', { status: 404, headers: { 'Cache-Control': 'no-store', 'Content-Type': 'text/plain; charset=utf-8' } });
       return premiumize(res);
     }
-    const path = ALLOW[m[1]];
-    const w = Number(m[2]);
-    if (!path || !WIDTHS.includes(w) || request.method !== 'GET') return new Response('Not found', { status: 404 });
-    const cache = caches.default;
-    const key = new Request(url.origin + url.pathname);
-    const hit = await cache.match(key);
-    if (hit) return hit;
-    // Durable copy in KV: an edge location with a cold cache serves the image from KV instead of asking
-    // Wikimedia/Pexels again, so a crawl burst from a new location cannot trip their rate limits.
-    const kvKey = 'img:' + m[1] + '-' + w;
-    if (env.PRICES) {
-      const kv = await env.PRICES.getWithMetadata(kvKey, { type: 'arrayBuffer' }).catch(() => null);
-      if (kv && kv.value) {
-        const res = new Response(kv.value, { headers: { 'Content-Type': (kv.metadata && kv.metadata.type) || 'image/jpeg', 'Cache-Control': 'public, max-age=31536000, immutable', 'X-Content-Type-Options': 'nosniff', 'Cross-Origin-Resource-Policy': 'same-origin' } });
-        ctx.waitUntil(cache.put(key, res.clone()));
-        return res;
-      }
-    }
-    const file = path.split('/').pop();
-    // "pexels:<id>" keys are photos from Pexels (free licence), resized by the Pexels image CDN.
-    const px = path.startsWith('pexels:') ? path.slice(7) : null;
-    // Pexels sizes up to 1280px are sent as WebP (about 60% lighter); 1920px+ stay JPEG for social previews.
-    const pxUrl = (width) => 'https://images.pexels.com/photos/' + px + '/pexels-photo-' + px + '.jpeg?auto=compress&cs=tinysrgb&fit=max&w=' + width + (width <= 1280 ? '&fm=webp' : '');
-    const upstream = px ? pxUrl(w) : 'https://upload.wikimedia.org/wikipedia/commons/thumb/' + path + '/' + w + 'px-' + file;
-    const opts = { headers: { 'User-Agent': UA }, cf: { cacheEverything: true, cacheTtlByStatus: { '200-299': 31536000, '300-599': 0 } } };
-    let up = await fetch(upstream, opts);
-    const bad = (r) => !r.ok || !(r.headers.get('content-type') || '').startsWith('image/');
-    // A refused render (Wikimedia rate limit) must never stick: retry once on a fresh cache key, then step down in size.
-    if (bad(up)) up = await fetch(upstream + (px ? '&r=2' : '?r=2'), opts);
-    for (const fb of [1920, 1280, 960]) { if (!bad(up)) break; if (fb < w) up = await fetch(px ? pxUrl(fb) + '&r=2' : upstream.replace('/' + w + 'px-', '/' + fb + 'px-') + '?r=2', opts); }
-    const type = up.headers.get('content-type') || '';
-    // 503 + Retry-After tells crawlers the image is temporarily unavailable (not broken).
-    if (!up.ok || !type.startsWith('image/')) {
-      // Upstream refused this width: serve the nearest width already stored in KV (the browser scales it),
-      // cached for a day only so the exact width is fetched again later.
-      if (env.PRICES) {
-        const near = WIDTHS.filter((x) => x !== w).sort((a, b) => (a < w) - (b < w) || Math.abs(a - w) - Math.abs(b - w));
-        for (const nw of near) {
-          const kv = await env.PRICES.getWithMetadata('img:' + m[1] + '-' + nw, { type: 'arrayBuffer' }).catch(() => null);
-          if (kv && kv.value) return new Response(kv.value, { headers: { 'Content-Type': (kv.metadata && kv.metadata.type) || 'image/jpeg', 'Cache-Control': 'public, max-age=86400', 'X-Content-Type-Options': 'nosniff', 'Cross-Origin-Resource-Policy': 'same-origin', 'X-Image-Fallback': String(nw) } });
+    const img = await (async () => {
+      const path = ALLOW[m[1]];
+      const w = Number(m[2]);
+      if (!path || !WIDTHS.includes(w) || request.method !== 'GET') return new Response('Not found', { status: 404 });
+      const cache = caches.default;
+      const key = new Request(url.origin + url.pathname);
+      const hit = await cache.match(key);
+      // AVIF/WebP for browsers that accept them, made by Cloudflare image transformations from the stored JPEG.
+      // The transformer's own fetch carries "Via: image-resizing" and gets the JPEG. Only transform once the exact
+      // width is cached here, so a nearest-width fallback is never stored as this width.
+      const accept = request.headers.get('accept') || '';
+      const fmt = /image-resizing/.test(request.headers.get('via') || '') ? null : /image\/avif/.test(accept) ? 'avif' : /image\/webp/.test(accept) ? 'webp' : null;
+      if (fmt && hit) {
+        const tkey = new Request(url.origin + url.pathname + '?f=' + fmt);
+        const thit = await cache.match(tkey);
+        if (thit) return thit;
+        const t = await fetch(url.origin + url.pathname, { cf: { image: { format: fmt, quality: 75 } } }).catch(() => null);
+        const tt = (t && t.headers.get('content-type')) || '';
+        if (t && t.ok && tt.startsWith('image/' + fmt)) {
+          const res = new Response(t.body, { headers: { 'Content-Type': tt, 'Cache-Control': 'public, max-age=31536000, immutable', 'X-Content-Type-Options': 'nosniff', 'Cross-Origin-Resource-Policy': 'same-origin' } });
+          ctx.waitUntil(cache.put(tkey, res.clone()));
+          return res;
         }
       }
-      return new Response('Image temporarily unavailable', { status: 503, headers: { 'Cache-Control': 'no-store', 'Retry-After': '120' } });
-    }
-    const buf = await up.arrayBuffer();
-    if (env.PRICES && buf.byteLength < 20 * 1024 * 1024) ctx.waitUntil(env.PRICES.put(kvKey, buf, { metadata: { type } }).catch(() => {}));
-    const res = new Response(buf, { headers: { 'Content-Type': type, 'Cache-Control': 'public, max-age=31536000, immutable', 'X-Content-Type-Options': 'nosniff', 'Cross-Origin-Resource-Policy': 'same-origin' } });
-    ctx.waitUntil(cache.put(key, res.clone()));
-    return res;
+      if (hit) return hit;
+      // Durable copy in KV: an edge location with a cold cache serves the image from KV instead of asking
+      // Wikimedia/Pexels again, so a crawl burst from a new location cannot trip their rate limits.
+      const kvKey = 'img:' + m[1] + '-' + w;
+      if (env.PRICES) {
+        const kv = await env.PRICES.getWithMetadata(kvKey, { type: 'arrayBuffer' }).catch(() => null);
+        if (kv && kv.value) {
+          const res = new Response(kv.value, { headers: { 'Content-Type': (kv.metadata && kv.metadata.type) || 'image/jpeg', 'Cache-Control': 'public, max-age=31536000, immutable', 'X-Content-Type-Options': 'nosniff', 'Cross-Origin-Resource-Policy': 'same-origin' } });
+          ctx.waitUntil(cache.put(key, res.clone()));
+          return res;
+        }
+      }
+      const file = path.split('/').pop();
+      // "pexels:<id>" keys are photos from Pexels (free licence), resized by the Pexels image CDN.
+      const px = path.startsWith('pexels:') ? path.slice(7) : null;
+      // Pexels sizes up to 1280px are sent as WebP (about 60% lighter); 1920px+ stay JPEG for social previews.
+      const pxUrl = (width) => 'https://images.pexels.com/photos/' + px + '/pexels-photo-' + px + '.jpeg?auto=compress&cs=tinysrgb&fit=max&w=' + width + (width <= 1280 ? '&fm=webp' : '');
+      const upstream = px ? pxUrl(w) : 'https://upload.wikimedia.org/wikipedia/commons/thumb/' + path + '/' + w + 'px-' + file;
+      const opts = { headers: { 'User-Agent': UA }, cf: { cacheEverything: true, cacheTtlByStatus: { '200-299': 31536000, '300-599': 0 } } };
+      let up = await fetch(upstream, opts);
+      const bad = (r) => !r.ok || !(r.headers.get('content-type') || '').startsWith('image/');
+      // A refused render (Wikimedia rate limit) must never stick: retry once on a fresh cache key, then step down in size.
+      if (bad(up)) up = await fetch(upstream + (px ? '&r=2' : '?r=2'), opts);
+      for (const fb of [1920, 1280, 960]) { if (!bad(up)) break; if (fb < w) up = await fetch(px ? pxUrl(fb) + '&r=2' : upstream.replace('/' + w + 'px-', '/' + fb + 'px-') + '?r=2', opts); }
+      const type = up.headers.get('content-type') || '';
+      // 503 + Retry-After tells crawlers the image is temporarily unavailable (not broken).
+      if (!up.ok || !type.startsWith('image/')) {
+        // Upstream refused this width: serve the nearest width already stored in KV (the browser scales it),
+        // cached for a day only so the exact width is fetched again later.
+        if (env.PRICES) {
+          const near = WIDTHS.filter((x) => x !== w).sort((a, b) => (a < w) - (b < w) || Math.abs(a - w) - Math.abs(b - w));
+          for (const nw of near) {
+            const kv = await env.PRICES.getWithMetadata('img:' + m[1] + '-' + nw, { type: 'arrayBuffer' }).catch(() => null);
+            if (kv && kv.value) return new Response(kv.value, { headers: { 'Content-Type': (kv.metadata && kv.metadata.type) || 'image/jpeg', 'Cache-Control': 'public, max-age=86400', 'X-Content-Type-Options': 'nosniff', 'Cross-Origin-Resource-Policy': 'same-origin', 'X-Image-Fallback': String(nw) } });
+          }
+        }
+        return new Response('Image temporarily unavailable', { status: 503, headers: { 'Cache-Control': 'no-store', 'Retry-After': '120' } });
+      }
+      const buf = await up.arrayBuffer();
+      if (env.PRICES && buf.byteLength < 20 * 1024 * 1024) ctx.waitUntil(env.PRICES.put(kvKey, buf, { metadata: { type } }).catch(() => {}));
+      const res = new Response(buf, { headers: { 'Content-Type': type, 'Cache-Control': 'public, max-age=31536000, immutable', 'X-Content-Type-Options': 'nosniff', 'Cross-Origin-Resource-Policy': 'same-origin' } });
+      ctx.waitUntil(cache.put(key, res.clone()));
+      return res;
+    })();
+    const out = new Response(img.body, img);
+    out.headers.set('Vary', 'Accept');
+    return out;
   },
 };
