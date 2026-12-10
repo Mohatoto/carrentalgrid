@@ -438,6 +438,17 @@ export default {
     const key = new Request(url.origin + url.pathname);
     const hit = await cache.match(key);
     if (hit) return hit;
+    // Durable copy in KV: an edge location with a cold cache serves the image from KV instead of asking
+    // Wikimedia/Pexels again, so a crawl burst from a new location cannot trip their rate limits.
+    const kvKey = 'img:' + m[1] + '-' + w;
+    if (env.PRICES) {
+      const kv = await env.PRICES.getWithMetadata(kvKey, { type: 'arrayBuffer' }).catch(() => null);
+      if (kv && kv.value) {
+        const res = new Response(kv.value, { headers: { 'Content-Type': (kv.metadata && kv.metadata.type) || 'image/jpeg', 'Cache-Control': 'public, max-age=31536000, immutable', 'X-Content-Type-Options': 'nosniff', 'Cross-Origin-Resource-Policy': 'same-origin' } });
+        ctx.waitUntil(cache.put(key, res.clone()));
+        return res;
+      }
+    }
     const file = path.split('/').pop();
     // "pexels:<id>" keys are photos from Pexels (free licence), resized by the Pexels image CDN.
     const px = path.startsWith('pexels:') ? path.slice(7) : null;
@@ -450,8 +461,11 @@ export default {
     if (bad(up)) up = await fetch(upstream + (px ? '&r=2' : '?r=2'), opts);
     for (const fb of [1920, 1280, 960]) { if (!bad(up)) break; if (fb < w) up = await fetch(px ? pxUrl(fb) + '&r=2' : upstream.replace('/' + w + 'px-', '/' + fb + 'px-') + '?r=2', opts); }
     const type = up.headers.get('content-type') || '';
-    if (!up.ok || !type.startsWith('image/')) return new Response('Image unavailable', { status: 502, headers: { 'Cache-Control': 'no-store' } });
-    const res = new Response(up.body, { headers: { 'Content-Type': type, 'Cache-Control': 'public, max-age=31536000, immutable', 'X-Content-Type-Options': 'nosniff', 'Cross-Origin-Resource-Policy': 'same-origin' } });
+    // 503 + Retry-After tells crawlers the image is temporarily unavailable (not broken).
+    if (!up.ok || !type.startsWith('image/')) return new Response('Image temporarily unavailable', { status: 503, headers: { 'Cache-Control': 'no-store', 'Retry-After': '120' } });
+    const buf = await up.arrayBuffer();
+    if (env.PRICES && buf.byteLength < 20 * 1024 * 1024) ctx.waitUntil(env.PRICES.put(kvKey, buf, { metadata: { type } }).catch(() => {}));
+    const res = new Response(buf, { headers: { 'Content-Type': type, 'Cache-Control': 'public, max-age=31536000, immutable', 'X-Content-Type-Options': 'nosniff', 'Cross-Origin-Resource-Policy': 'same-origin' } });
     ctx.waitUntil(cache.put(key, res.clone()));
     return res;
   },
