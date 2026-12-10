@@ -426,6 +426,11 @@ export default {
         ctx.waitUntil(storePost(env, '/click', { provider: 'discovercars', target: t.pathname, offer: (t.pathname.match(/\/offer\/([^/?#]+)/) || [])[1] || null, from, country: (request.cf && request.cf.country) || null, device: /mobile/i.test(request.headers.get('user-agent') || '') ? 'mobile' : 'desktop' }));
       }
     }
+    // The search form sends a sendBeacon to /api/events/; accept it so the browser does not log a 405.
+    // Events are not stored yet (no table for them); add one before relying on these numbers.
+    if (url.pathname === '/api/events' || url.pathname === '/api/events/') {
+      return new Response(null, { status: request.method === 'POST' ? 204 : 405, headers: { 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex', ...(request.method === 'POST' ? {} : { 'Allow': 'POST' }) } });
+    }
     if (url.pathname.startsWith('/api/dc/') || url.pathname.startsWith('/go/dc')) { const r = await handleDc(request, env, LOCS_ALL); if (r) return r; }
     if (url.pathname === PREMIUM_CSS_PATH) return premiumCssResponse();
     const m = url.pathname.match(/^\/img\/([a-z]+)-(\d+)\.jpg$/);
