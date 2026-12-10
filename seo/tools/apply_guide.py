@@ -106,6 +106,13 @@ def main():
     s = s[:m.start(2)] + body + s[m.end(2):]
 
     # On this page
+    if '<ol class="toc' not in s:
+        anchor = '<aside class="lg:col-span-4"><div class="space-y-5 lg:sticky lg:top-28">'
+        if s.count(anchor) != 1:
+            fail('no toc and no sidebar anchor')
+        s = s.replace(anchor, anchor + '<nav class="card !p-6 max-lg:hidden" aria-label="On this page"><p class="text-[12.5px] '
+                      'font-semibold tracking-[.01em] text-muted">On this page</p><ol class="toc mt-4 space-y-1 border-l '
+                      'border-line text-[14.5px]"></ol></nav>')
     m = one(r'(<ol class="toc[^"]*">)(.*?)(</ol>)', s, 'toc')
     toc = ''.join(TOC_LI.format(id=x['id'], t=html.escape(x['h2'], quote=False)) for x in d['sections'])
     toc += TOC_LI.format(id='frequently-asked-questions', t='Frequently asked questions')
