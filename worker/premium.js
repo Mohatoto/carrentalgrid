@@ -167,12 +167,29 @@ input:focus,select:focus{border-color:var(--action)!important;box-shadow:0 0 0 4
 
 // Rewrites an HTML response from the static assets: adds the stylesheet and loader, swaps photo alt text,
 // adds a 500px candidate to every /img srcset, and drops the Wikimedia credit data of swapped photos.
-export function premiumize(res) {
+// Stylesheets inlined into the page, keyed by path; kept per isolate. Hashed /_astro/ names never change content.
+const CSS_CACHE = new Map();
+
+// loadCss(path) returns the stylesheet text or null. With it, the site stylesheet is inlined so first paint does
+// not wait for a second request (Lighthouse's main LCP render delay).
+export function premiumize(res, loadCss) {
   const type = res.headers.get('content-type') || '';
   if (!type.includes('text/html')) return res;
   let ogSwap = null;
   let ld = null;
   const out = new HTMLRewriter()
+    .on('link[rel="stylesheet"][href^="/_astro/"]', {
+      async element(el) {
+        if (!loadCss) return;
+        const href = el.getAttribute('href');
+        let css = CSS_CACHE.get(href);
+        if (css === undefined) {
+          css = await loadCss(href).catch(() => null);
+          if (css && css.length < 200000 && !/<\/style/i.test(css)) CSS_CACHE.set(href, css); else css = null;
+        }
+        if (css) el.replace('<style data-href="' + href + '">' + css + '</style>', { html: true });
+      },
+    })
     .on('head', { element(el) { el.append('<style id="crg-premium">' + PREMIUM_CSS + '</style>' + HEAD_SCRIPT, { html: true }); } })
     // The hero preload named only the 1920px file while the <img> picks its own size from srcset, so phones
     // downloaded both. Give the preload the same candidates and sizes as the hero image.
