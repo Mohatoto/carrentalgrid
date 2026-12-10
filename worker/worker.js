@@ -443,7 +443,7 @@ export default {
       }
       // A versioned file that is briefly missing while a deploy propagates must never be cached as "not found".
       if (res.status === 404 && url.pathname.startsWith('/_astro/')) return new Response('Not found', { status: 404, headers: { 'Cache-Control': 'no-store', 'Content-Type': 'text/plain; charset=utf-8' } });
-      return premiumize(res);
+      return premiumize(res, (p) => env.ASSETS.fetch(new Request(url.origin + p)).then((r) => (r.ok ? r.text() : null)));
     }
     const img = await (async () => {
       const path = ALLOW[m[1]];
