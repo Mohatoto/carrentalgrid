@@ -104,7 +104,7 @@ img.fade.in{opacity:1}
 
 /* ---------- Hero ---------- */
 main > section.bg-navy:first-child > img:first-child{animation:crg-settle 1.6s var(--ease) both}
-@keyframes crg-settle{from{transform:scale(1.045);opacity:.0}to{transform:none;opacity:1}}
+@keyframes crg-settle{from{transform:scale(1.045)}to{transform:none}}
 .rise{animation-duration:.9s;animation-timing-function:var(--ease)}
 [data-reveal]{transform:none!important;opacity:1!important;transition:none!important}
 
@@ -174,6 +174,17 @@ export function premiumize(res) {
   let ld = null;
   const out = new HTMLRewriter()
     .on('head', { element(el) { el.append('<link rel="stylesheet" href="' + PREMIUM_CSS_PATH + '">' + HEAD_SCRIPT, { html: true }); } })
+    // The hero preload named only the 1920px file while the <img> picks its own size from srcset, so phones
+    // downloaded both. Give the preload the same candidates and sizes as the hero image.
+    .on('link[rel="preload"][as="image"]', {
+      element(el) {
+        const m = (el.getAttribute('href') || '').match(IMG_RE);
+        if (!m || el.getAttribute('imagesrcset')) return;
+        el.setAttribute('imagesrcset', [500, 960, 1280, 1920, 3840].map((w) => '/img/' + m[1] + '-' + w + '.jpg ' + w + 'w').join(', '));
+        el.setAttribute('imagesizes', '100vw');
+        el.setAttribute('href', '/img/' + m[1] + '-960.jpg');
+      },
+    })
     .on('img', {
       element(el) {
         const src = el.getAttribute('src') || '';
