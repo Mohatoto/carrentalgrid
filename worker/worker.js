@@ -431,6 +431,11 @@ export default {
     const m = url.pathname.match(/^\/img\/([a-z]+)-(\d+)\.jpg$/);
     if (!m) {
       const res = await env.ASSETS.fetch(request);
+      // Asset trailing-slash redirects come back as 307 (temporary); search engines should see a permanent 301.
+      if (res.status === 307 || res.status === 308) {
+        const loc = res.headers.get('location');
+        if (loc) { const to = new URL(loc, url); if (to.origin === url.origin && to.pathname === url.pathname + '/') return new Response(null, { status: 301, headers: { 'Location': to.pathname + to.search, 'Cache-Control': 'public, max-age=3600' } }); }
+      }
       // A versioned file that is briefly missing while a deploy propagates must never be cached as "not found".
       if (res.status === 404 && url.pathname.startsWith('/_astro/')) return new Response('Not found', { status: 404, headers: { 'Cache-Control': 'no-store', 'Content-Type': 'text/plain; charset=utf-8' } });
       return premiumize(res);

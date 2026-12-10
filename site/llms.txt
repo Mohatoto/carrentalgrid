@@ -247,4 +247,10 @@
 - [Free car rental tools](https://carrentalgrid.com/tools/): Free car rental calculators: total rental cost, excess and deposit, fuel and EV charging, young-driver fees and road-trip budgets.
 - [Help and frequently asked questions](https://carrentalgrid.com/help/): Answers about bookings, fees, live prices, deposits, insurance, age limits and airport pick-up on CarRentalGrid.
 - [How CarRentalGrid works](https://carrentalgrid.com/how-it-works/): How a search becomes a booking with a partner, and what CarRentalGrid does and does not handle.
+- [About CarRentalGrid](https://carrentalgrid.com/about/): Who runs CarRentalGrid, how the site makes money, and how we source and date the destination facts in our car rental guides and comparisons.
+- [Editorial policy](https://carrentalgrid.com/editorial-policy/): How CarRentalGrid keeps advice independent of affiliate links, which sources we cite, how facts are reviewed and how automation is used.
 - [Methodology and editorial standards](https://carrentalgrid.com/methodology/): How CarRentalGrid sources, checks and updates its car rental guides, airport details and prices, and how to report a mistake.
+
+## Full text
+
+- [Full text of every guide](https://carrentalgrid.com/llms-full.txt): The article text of all car rental guides in plain markdown, with each guide's URL and last-updated date.
