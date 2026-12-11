@@ -16,7 +16,7 @@ Topic guides: IDP, tolls, deposits, insurance, excess insurance, debit card / no
 - [x] **Renting a car in Iceland** (`/guides/renting-a-car-in-iceland/`, published 2026-12-06; brief in `seo/briefs/renting-a-car-in-iceland.md`). Images are Pexels photos served through new `pexels:` keys in the Worker allow-list.
 - [ ] **Renting a car in Croatia** — cross-border to Bosnia (Neum corridor), ferries to islands, green card. Fits the Europe cluster; image: none in ALLOW, needs a key.
 - [x] **Renting a car in the UK as a foreigner** (`/guides/renting-a-car-in-the-uk/`, branch `article/renting-a-car-in-the-uk`, 2026-12-09; brief in `seo/briefs/renting-a-car-in-the-uk.md`). Images: new Pexels keys `glencoe`, `westminster`, `bedfordroundabout` in the Worker allow-list.
-- [ ] **Renting a car in Ireland** — insurance rules, credit-card CDW acceptance, left-hand driving, M50 barrier-free toll. Check overlap with the insurance guide before writing.
+- [x] **Renting a car in Ireland** (2026-12-11, ORDER-20261211, branch pending review) — insurance rules, credit-card CDW acceptance, left-hand driving, M50 barrier-free toll. Check overlap with the insurance guide before writing.
 - [ ] **Renting a car in Norway** — tolls (AutoPASS), ferries, winter tyres, EV share. Images available: `oceanroad` (Atlantic Road), `snowcar`.
 
 Skipped as duplicates: "Do I need an IDP in Japan" (covered inside the IDP guide), "US toll passes" (covered by `/guides/rental-car-tolls/`).

@@ -5,9 +5,17 @@
   <link href="https://carrentalgrid.com/feed.xml" rel="self"/>
   <link href="https://carrentalgrid.com/guides/"/>
   <id>https://carrentalgrid.com/feed.xml</id>
-  <updated>2026-12-09T00:00:00Z</updated>
+  <updated>2026-12-11T00:00:00Z</updated>
   <author><name>CarRentalGrid</name></author>
   <icon>https://carrentalgrid.com/brand/icon-192.png</icon>
+  <entry>
+    <title>Renting a car in Ireland: what visitors need to know</title>
+    <link href="https://carrentalgrid.com/guides/renting-a-car-in-ireland/"/>
+    <id>https://carrentalgrid.com/guides/renting-a-car-in-ireland/</id>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <summary>Renting a car in Ireland as a visitor: licence rules, why card cover needs a letter, CDW holds, the M50 toll, 2026 speed limits and Northern Ireland fees.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/skyroad-1920.jpg"/>
+  </entry>
   <entry>
     <title>Renting a car in the UK as a foreign visitor: what to know</title>
     <link href="https://carrentalgrid.com/guides/renting-a-car-in-the-uk/"/>
