@@ -3524,19 +3524,17 @@ Last updated: 2026-12-16
 
 Yes. Croatia is in the EU, and most of the rules you meet come mostly from the rental company, not the state:
 
-- Licence. Sixt Croatia asks for a valid driving licence plus an ID card or passport. National and Enterprise at Dubrovnik Airport ask that you have held your licence for at least one year, and they do not accept electronic or digital licences, so bring the plastic card.
+- Licence. National and Enterprise at Dubrovnik Airport ask every driver for a fully valid licence held for at least one year, plus photo ID such as a passport. They do not accept electronic or digital licences, so bring the plastic card.
 
-- International driving permit (IDP). Sixt says renters whose licence uses a non-Roman alphabet, such as Arabic or Japanese, also need an IDP. National Dubrovnik asks for one when the licence is in a different language and characters, and advises checking whether the authorities require one for your licence. The UK government says you can use a UK photocard licence to drive in Croatia for up to one year. Our [IDP guide](https://carrentalgrid.com/guides/international-driving-permit-car-rental/) explains how to get one.
+- International driving permit (IDP). National Dubrovnik asks for one when the licence is written in a language and characters different from Croatia's, and advises checking whether the authorities require one for your licence to avoid fines. If your country is not part of the international driving permit agreement, it asks for a certified translation instead. The UK government says you can use a UK photocard licence to drive in Croatia for up to one year. Our [IDP guide](https://carrentalgrid.com/guides/international-driving-permit-car-rental/) explains how to get one.
 
-- Age. Sixt Croatia rents from 18, but some car categories need drivers aged 25 or over, and a young driver surcharge applies under 22. National Dubrovnik rents from 18, has a maximum age of 80, and charges EUR 40 per rental to drivers aged 18 to 20 and 70 to 80. See [renting under 25](https://carrentalgrid.com/guides/renting-a-car-under-25/) and [renting over 70](https://carrentalgrid.com/guides/renting-a-car-over-70/).
+- Age. National Dubrovnik rents from 18, has a maximum age of 80, and charges EUR 40 per rental to drivers aged 18 to 20 and 70 to 80. See [renting under 25](https://carrentalgrid.com/guides/renting-a-car-under-25/) and [renting over 70](https://carrentalgrid.com/guides/renting-a-car-over-70/).
 
 Carry your passport: the UK Foreign Office advises always having it with you in Croatia, and you need it at the border on a day trip to Bosnia and Herzegovina or Montenegro, where non-EU visitors are now registered (more on that below).
 
 ## What do you need at the rental desk?
 
-A credit card in the main driver's name matters more than anything else. The rules on cards are strict and differ by company:
-
-- Sixt Croatia: credit cards only. Debit cards and prepaid cards are not accepted.
+A credit card in the main driver's name matters more than anything else. National's Dubrovnik Airport rules show why:
 
 - National and Enterprise, Dubrovnik Airport: a debit card can pay for the rental itself, but the deposit must go on a valid credit card in the renter's name.
 
@@ -3600,7 +3598,7 @@ Montenegro, Bosnia and Herzegovina, Albania, Serbia, North Macedonia, Kosovo and
 
 Both EU and non-EU countries on one trip | Both fees |
 
-Sixt Croatia says cross-border travel to many European countries is possible on request, for an additional fee. Whichever company you use, tell them every country you plan to enter, make sure it is written on the agreement, and ask which documents you need at the border. National warns that taking the car abroad without permission breaches the contract and brings a penalty charge.
+Whichever company you use, tell them every country you plan to enter, make sure it is written on the agreement, and ask which documents you need at the border. National warns that taking the car abroad without permission breaches the contract and brings a penalty charge.
 
 The border matters too. The Croatian Auto Club (HAK) says the EU's Entry/Exit System (EES) is applied at Croatia's border crossings with Bosnia and Herzegovina, Serbia and Montenegro: non-EU travellers have four fingerprints and a face photo taken, while EU citizens are not covered. HAK also notes that border waiting times change often, so allow extra time. Our [cross-border rental guide](https://carrentalgrid.com/guides/cross-border-car-rental/) covers insurance and one-way drop-offs abroad.
 
@@ -3634,7 +3632,7 @@ HAK also runs a traffic information line on 072 777 777 (+385 1 464 0800 from ab
 
 ## One-way rentals within Croatia
 
-Picking up in Zagreb or Split and dropping off in Dubrovnik saves a long drive back. National says one-way rentals are available between all its Croatian locations for a drop fee, and Sixt says one-way rentals between its stations are possible depending on the tariff, with a fee that may apply. Neither page publishes a fixed amount, so compare the full price with the drop-off included. Our [one-way rental guide](https://carrentalgrid.com/guides/one-way-car-rental-guide/) explains how drop fees are worked out, and you can compare offers at [Split Airport](https://carrentalgrid.com/airport-car-rental/spu/) and [Dubrovnik Airport](https://carrentalgrid.com/airport-car-rental/dbv/).
+Picking up in Zagreb or Split and dropping off in Dubrovnik saves a long drive back. National says one-way rentals are available between all its Croatian locations for a drop fee,. It does not publish a fixed amount, and other companies set their own rules, so compare the full price with the drop-off included. Our [one-way rental guide](https://carrentalgrid.com/guides/one-way-car-rental-guide/) explains how drop fees are worked out, and you can compare offers at [Split Airport](https://carrentalgrid.com/airport-car-rental/spu/) and [Dubrovnik Airport](https://carrentalgrid.com/airport-car-rental/dbv/).
 
 ## Worked example: Zagreb to Dubrovnik with a Kotor day trip
 
@@ -3654,7 +3652,7 @@ So, before fuel, ferry tickets, the drop fee and any other tolls on the way sout
 
 ## Common mistakes to avoid
 
-- Turning up with a debit card. Some desks will not take it for the deposit at all. Check the card rules of your offer and the free limit on your credit card.
+- Turning up with a debit card. National at Dubrovnik Airport, for one, takes the deposit only on a credit card. Check the card rules of your offer and the free limit on your credit card.
 
 - Boarding a ferry without permission. National, for one, treats unauthorised ferry use as a breach of contract, with a penalty and possible loss of cover.
 
@@ -3686,11 +3684,11 @@ Ready to compare? See live offers for [car rental in Croatia](https://carrentalg
 
 **Do I need an international driving permit to rent a car in Croatia?**
 
-It depends on your licence and the company. Sixt Croatia requires an international driving permit if your licence uses a non-Roman alphabet, such as Arabic or Japanese. National at Dubrovnik Airport asks for one if your licence is in a different language and characters. Neither asks for one when the licence uses the Latin alphabet, but check the terms of your offer.
+It depends on your licence and the company. National at Dubrovnik Airport asks for one if your licence is written in a language and characters different from Croatia's, and advises checking whether the authorities require one. UK visitors can drive on a UK photocard licence for up to one year, according to the UK government. Check the terms of your offer.
 
 **Can I rent a car in Croatia with a debit card?**
 
-Sometimes, but not for the deposit at most desks. Sixt Croatia accepts credit cards only. National at Dubrovnik Airport accepts a debit card for the rental charges, but the deposit must be on a credit card in the renter's name.
+Only partly at National Dubrovnik Airport: it accepts a debit card for the rental charges, but the deposit must be on a valid credit card in the renter's name. Check the card rules of your own offer before you book.
 
 **How much is the motorway toll from Zagreb to Split?**
 
@@ -3730,9 +3728,7 @@ Every rule, fee and figure in this guide comes from these pages. Tolls and renta
 
 - [Crolibertas, notice on testing and implementation, 5 October 2026 (gantries read tags and photograph number plates during testing), checked 16 December 2026](https://crolibertas.hr/en/obavijest-testiranje-i-uspostava-crolibertas-sustava-naplate-cestarine/)
 
-- [National Car Rental, Dubrovnik Airport location policies (age, deposits, card rules, cross-border fees EUR 40 and EUR 60, ferry fee EUR 40, one-way, additional driver, damage dispute contact), checked 16 December 2026](https://www.nationalcar.com/en/car-rental-locations/hr/dubrovnik-airport-jhng.html)
-
-- [Sixt, car rental in Croatia (age 18, some categories 25; young driver surcharge under 22; IDP for non-Roman licences; credit cards only, no debit or prepaid cards; one-way and cross-border on request), checked 16 December 2026](https://www.sixt.com/car-rental/croatia/)
+- [National Car Rental, Dubrovnik Airport location policies (age, licence and IDP rules, deposits, card rules, cross-border fees EUR 40 and EUR 60, ferry fee EUR 40, one-way, additional driver, damage dispute contact), checked 16 December 2026](https://www.nationalcar.com/en/car-rental-locations/hr/dubrovnik-airport-jhng.html)
 
 - [Croatian Auto Club (HAK), roadside assistance 1987 and +385 1 4693 700; traffic information 072 777 777 and +385 1 464 0800; ferry traffic and border crossings; EES at the borders with Bosnia and Herzegovina, Serbia and Montenegro, checked 16 December 2026](https://www.hak.hr/en/)
 
