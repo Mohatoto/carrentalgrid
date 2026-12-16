@@ -3528,7 +3528,7 @@ Yes. Croatia is in the EU, and the big rental companies there serve foreign visi
 
 - International driving permit (IDP). Sixt says renters whose licence uses a non-Roman alphabet, such as Arabic or Japanese, also need an IDP. National Dubrovnik asks for one when the licence is in a different language and characters, and advises checking whether the authorities require one for your licence. The UK government says a UK photocard licence can be used in Croatia on visits of up to one year. Our [IDP guide](https://carrentalgrid.com/guides/international-driving-permit-car-rental/) explains how to get one.
 
-- Age. Sixt Croatia rents from 18, but some car categories need drivers aged 25 or over, and a young driver surcharge applies under 22. National Dubrovnik rents from 18 for all groups except its Luxury Elite cars (25), has a maximum age of 80, and charges EUR 40 per rental to drivers aged 18 to 20 and 70 to 80. See [renting under 25](https://carrentalgrid.com/guides/renting-a-car-under-25/) and [renting over 70](https://carrentalgrid.com/guides/renting-a-car-over-70/).
+- Age. Sixt Croatia rents from 18, but some car categories need drivers aged 25 or over, and a young driver surcharge applies under 22. National Dubrovnik rents from 18, has a maximum age of 80, and charges EUR 40 per rental to drivers aged 18 to 20 and 70 to 80. See [renting under 25](https://carrentalgrid.com/guides/renting-a-car-under-25/) and [renting over 70](https://carrentalgrid.com/guides/renting-a-car-over-70/).
 
 If you are not an EU citizen, keep your passport with the car documents. Croatia is in the Schengen area, and day trips to Bosnia and Herzegovina or Montenegro cross its external border, where the EU now registers non-EU visitors (more on that below).
 
@@ -3536,25 +3536,19 @@ If you are not an EU citizen, keep your passport with the car documents. Croatia
 
 A credit card in the main driver's name matters more than anything else. The rules on cards are strict and differ by company:
 
-- Sixt Croatia: credit cards only. Debit cards, prepaid cards and cash are not accepted.
+- Sixt Croatia: credit cards only. Debit cards and prepaid cards are not accepted.
 
 - National and Enterprise, Dubrovnik Airport: a debit card can pay for the rental itself, but the deposit must go on a valid credit card in the renter's name.
 
-- Extras that add up: at Dubrovnik Airport, National charges EUR 6 a day for an additional driver (capped at EUR 60), EUR 50 for an after-hours pick-up, and EUR 25 for delivery or collection. Its desk is in the terminal and is open from 7:00 to 23:00.
+- Extras that add up: at Dubrovnik Airport, National charges EUR 6 a day for an additional driver (capped at EUR 60). Its desk is in the terminal.
 
-The deposit and the damage excess both depend on the car group. National's Dubrovnik Airport page publishes them, which gives a useful sense of scale:
+The deposit depends on the car group. National's Dubrovnik Airport page publishes it for its smaller cars, which gives a useful sense of scale; larger groups cost more:
 
-Car group (National, Dubrovnik Airport) | Deposit held on a credit card | Damage excess with the basic CDW |
+Car group (National, Dubrovnik Airport) | Deposit held on a credit card |
 
-Mini and Economy | EUR 900 | EUR 900 |
+Mini and Economy | EUR 900 |
 
-Compact | EUR 1,100 | EUR 1,100 |
-
-Intermediate and Standard | EUR 1,350 to EUR 1,600 | EUR 1,350 to EUR 2,000 |
-
-People carriers and vans | EUR 2,000 | EUR 2,000 to EUR 3,000 |
-
-Premium and luxury | EUR 2,500 to EUR 5,500 | EUR 2,500 to EUR 5,500 |
+Compact | EUR 1,100 |
 
 That is one company at one airport, on the day we checked. Other companies and other airports set their own amounts, so read the deposit and excess lines in your own offer before you pay. If the excess worries you, compare the desk's top-up cover with a separate policy: our guides to [rental deposits](https://carrentalgrid.com/guides/how-car-rental-deposits-work/) and [excess insurance](https://carrentalgrid.com/guides/is-rental-car-excess-insurance-worth-it/) explain the trade-off. No credit card? Read [renting with a debit card](https://carrentalgrid.com/guides/how-to-rent-with-a-debit-card/) before you book, not at the desk.
 
@@ -3580,9 +3574,9 @@ Rates change, sometimes by season, so check HAC's rate table for your travel dat
 
 ## What changes with Crolibertas in March 2027?
 
-Croatia is replacing toll booths with a free-flow system called Crolibertas. According to its official site, it covers all motorways run by HAC, Bina Istra and Autocesta Zagreb–Macelj, a tolled network of 1,338 km. Gantries over the road read either an ENC tag or the number plate (automatic plate recognition). Heavy vehicles must carry a tag; drivers of cars can choose between a tag and plate recognition.
+Croatia is replacing toll booths with a free-flow system called Crolibertas. According to its official site, it covers all motorways run by HAC, Bina Istra and Autocesta Zagreb–Macelj. Gantries over the road read either an ENC tag or the number plate (automatic plate recognition). Heavy vehicles must carry a tag; drivers of cars can choose between a tag and plate recognition.
 
-- When: HAC said at a press conference in December 2025 that Crolibertas will be fully operational from 1 March 2027, and that toll prices should not change because of it. Testing is already under way, so you may see gantries photographing plates before then.
+- When: the toll law sets 1 March 2027 for full operation, and HAC said in December 2025 that Crolibertas will be fully operational from that date. HAC has also said it will confirm the exact start date in good time, so check before you travel.
 
 - What it means in a rental car: once tolls are charged to the number plate, an unpaid toll is likely to end up with the rental company as the car's owner, after you have returned it. When we checked, none of the rental pages we read said how they will pass these tolls on, or what admin fee they will add.
 
@@ -3592,7 +3586,7 @@ Croatia is replacing toll booths with a free-flow system called Crolibertas. Acc
 
 The coast road south of Split used to cross a short strip of Bosnia and Herzegovina at Neum, which meant two border checks within about 9 km. Since 26 July 2022, the Pelješac Bridge and its access roads have let you skip it: the route stays inside Croatia, from the mainland across the bridge and down the Pelješac peninsula towards Dubrovnik. The Ston bypass, which completes the link, opened on 19 April 2023.
 
-This matters for a rental car. If you follow the bridge route, you never leave Croatia, so no cross-border permission is involved. If you take the old road through Neum, you enter Bosnia and Herzegovina, a non-EU country, and the rental company's cross-border rules apply. National at Dubrovnik Airport, for example, lists Bosnia and Herzegovina among the countries that carry its EUR 60 non-EU fee. Since Croatia joined the Schengen area in 2023, checks at that border have also been expected to take longer.
+This matters for a rental car. If you follow the bridge route, you never leave Croatia, so no cross-border permission is involved. If you take the old road through Neum, you enter Bosnia and Herzegovina, a non-EU country, and the rental company's cross-border rules apply. National at Dubrovnik Airport, for example, lists Bosnia and Herzegovina among the countries that carry its EUR 60 non-EU fee.
 
 ## Taking a Croatian rental car to Bosnia, Montenegro or Slovenia
 
@@ -3614,13 +3608,13 @@ Leaving Croatia for Bosnia and Herzegovina or Montenegro also means leaving the 
 
 Islands such as Brač, Hvar and Korčula are a big reason to rent a car in Croatia, and here the rental agreement matters as much as the ferry timetable. National at Dubrovnik Airport charges a ferry use fee of EUR 40 per rental, and the fee must be on your agreement before you board. It says that using a ferry without it breaches the contract and can lead to a penalty, loss of cover and fines.
 
-The rental company's fee is only permission. You still buy the car's ferry ticket from the ferry operator. Check the timetable and book where the operator allows it. The Croatian Auto Club (HAK) publishes ferry traffic information alongside its road reports.
+The rental company's fee is only permission. You still buy the car's ferry ticket from the ferry operator. Check the timetable and book where the operator allows it. The Croatian Auto Club (HAK) publishes traffic and road-condition reports.
 
 ## Croatian road rules that catch visitors out
 
 The EU's Your Europe portal and the UK Foreign Office list the rules below.
 
-- Speed limits for cars: 50 km/h in built-up areas, 90 km/h outside them and 130 km/h on motorways and expressways, unless signs say otherwise.
+- Speed limits for cars: 50 km/h in built-up areas, 90 km/h outside them and 130 km/h on motorways, unless signs say otherwise.
 
 - Alcohol: the general limit is 0.5 g/l. It is zero for professional and novice drivers, and the UK Foreign Office says it is zero for all drivers under 24.
 
@@ -3636,7 +3630,7 @@ The EU's Your Europe portal and the UK Foreign Office list the rules below.
 
 Call the rental company's assistance number first: it is on the agreement or the key fob, and the company decides who recovers its car. If you cannot reach them, the Croatian Auto Club (HAK) runs roadside assistance on 1987 from a Croatian number, or +385 1 4693 700 from a foreign phone. For police, ambulance or fire, call 112.
 
-HAK also runs a traffic information line on 072 777 777 (+385 1 464 0800 from abroad) and publishes road conditions and border crossing information. Our guides on [rental car breakdowns](https://carrentalgrid.com/guides/what-to-do-if-your-rental-car-breaks-down/) and [accidents in a rental car](https://carrentalgrid.com/guides/what-to-do-after-a-rental-car-accident/) cover the paperwork. National's Dubrovnik page names Auto Benussi, which runs its Croatian locations, as the contact for damage disputes.
+HAK also runs a traffic information line on 072 777 777 (+385 1 464 0800 from abroad) and publishes road conditions. Our guides on [rental car breakdowns](https://carrentalgrid.com/guides/what-to-do-if-your-rental-car-breaks-down/) and [accidents in a rental car](https://carrentalgrid.com/guides/what-to-do-after-a-rental-car-accident/) cover the paperwork. National's Dubrovnik page names Auto Benussi, which runs its Croatian locations, as the contact for damage disputes.
 
 ## One-way rentals within Croatia
 
@@ -3656,7 +3650,7 @@ Say you collect a compact car in Zagreb, drive the A1 to Split, take the car to 
 
 - Deposit: EUR 1,100 held on a credit card for a compact car at National Dubrovnik, released after the return.
 
-So, before fuel, ferry tickets and the drop fee, that trip adds EUR 126.40 in tolls and permissions to the rental price, and ties up EUR 1,100 of your card limit. Amounts at other companies differ, which is why it pays to compare the terms, not only the daily rate.
+So, before fuel, ferry tickets, the drop fee and any other tolls on the way south, the Zagreb–Split toll and the two permissions add EUR 126.40 to the rental price, and ties up EUR 1,100 of your card limit. Amounts at other companies differ, which is why it pays to compare the terms, not only the daily rate.
 
 ## Common mistakes to avoid
 
@@ -3670,7 +3664,7 @@ So, before fuel, ferry tickets and the drop fee, that trip adds EUR 126.40 in to
 
 - Driving inland in winter without winter equipment. From 15 November to 15 April it is mandatory on major roads, whatever the weather.
 
-- Ignoring the new tolls. From March 2027, ask how plate-based tolls are billed before you drive off.
+- Ignoring the new tolls. For a rental from March 2027, when plate-based tolls are due to start, ask how they are billed before you drive off.
 
 ## Before you book
 
@@ -3730,13 +3724,13 @@ Every rule, fee and figure in this guide comes from these pages. Tolls and renta
 
 - [Hrvatske autoceste (HAC), A1 toll rates from the Zagreb entry (Split EUR 26.40 in category I, EUR 41.40 in category II), checked 16 December 2026](https://www.hac.hr/en/toll/toll-rates/a1)
 
-- [Crolibertas, about the system (free-flow tolling on HAC, Bina Istra and Autocesta Zagreb–Macelj motorways; 1,338 km; ENC tag or number-plate recognition), checked 16 December 2026](https://crolibertas.hr/en/about-the-system/)
+- [Crolibertas, about the system (free-flow tolling on HAC, Bina Istra and Autocesta Zagreb–Macelj motorways; ENC tag or number-plate recognition), checked 16 December 2026](https://crolibertas.hr/en/about-the-system/)
 
-- [Informator (HINA), new toll system fully operational from 1 March 2027, report of HAC press conference of 18 December 2025 (in Croatian), checked 16 December 2026](https://informator.hr/vijesti/novi-sustav-naplate-cestarine-u-punoj-funkciji-od-1-ozujka-2027)
+- [Informator (HINA), new toll system fully operational from 1 March 2027, report of HAC press conference, December 2025 (in Croatian), checked 16 December 2026](https://informator.hr/vijesti/novi-sustav-naplate-cestarine-u-punoj-funkciji-od-1-ozujka-2027)
 
-- [National Car Rental, Dubrovnik Airport location policies (age, deposits, CDW excess, card rules, cross-border fees EUR 40 and EUR 60, ferry fee EUR 40, one-way, extras), checked 16 December 2026](https://www.nationalcar.com/en/car-rental-locations/hr/dubrovnik-airport-jhng.html)
+- [National Car Rental, Dubrovnik Airport location policies (age, deposits, card rules, cross-border fees EUR 40 and EUR 60, ferry fee EUR 40, one-way, additional driver), checked 16 December 2026](https://www.nationalcar.com/en/car-rental-locations/hr/dubrovnik-airport-jhng.html)
 
-- [Sixt, car rental in Croatia (age 18, some categories 25; young driver surcharge under 22; IDP for non-Roman licences; credit cards only; one-way and cross-border on request), checked 16 December 2026](https://www.sixt.com/car-rental/croatia/)
+- [Sixt, car rental in Croatia (age 18, some categories 25; young driver surcharge under 22; IDP for non-Roman licences; credit cards only, no debit or prepaid cards; one-way and cross-border on request), checked 16 December 2026](https://www.sixt.com/car-rental/croatia/)
 
 - [Croatian Auto Club (HAK), roadside assistance 1987 and +385 1 4693 700; traffic information 072 777 777 and +385 1 464 0800, checked 16 December 2026](https://www.hak.hr/en/)
 
