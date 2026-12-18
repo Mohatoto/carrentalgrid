@@ -7,7 +7,7 @@
 import PREMIUM_CSS_TEXT from './premium.css';
 import { MESH_PHOTOS, CARD_PHOTOS, READ_MIN } from './premium-data.js';
 
-export const PREMIUM_VERSION = 'p2';
+export const PREMIUM_VERSION = 'p3';
 export const PREMIUM_CSS_PATH = '/_astro/premium.' + PREMIUM_VERSION + '.css';
 
 // Generic stock photos replaced by real scenes from Pexels (free licence, no attribution required).
@@ -35,6 +35,19 @@ export const PHOTO_SWAPS = {
   dashhighway: { src: 'pexels:31881091', alt: 'Cars on a winding coastal road below a white cliff' },
 };
 
+// Photos replaced under a NEW key (so no stale cached copy of the old photo can ever be served): every
+// /img/<old>-<w>.jpg reference in a page (img, preload, og:image, JSON-LD) is rewritten to the new key.
+export const PHOTO_RENAMES = {
+  carconvertible: { key: 'convmazda', src: '8/8e/Red_Mazda_convertible_driving_on_empty_highway_%28Unsplash%29.jpg', alt: 'A red convertible on an empty highway in the evening sun' },
+  carluxury: { key: 'luxsilhouette', src: 'f/ff/Mercedes_minimal_silhouette_%28Unsplash%29.jpg', alt: 'A black Mercedes-Benz saloon in silhouette' },
+  carsuv: { key: 'suvgclass', src: '0/0e/London%2C_United_Kingdom_%28Unsplash_6Na9UAy51wY%29.jpg', alt: 'A black Mercedes-Benz G-Class SUV parked on a London street' },
+  evplug: { key: 'teslagrass', src: '3/38/Nashua%2C_United_States_%28Unsplash%29.jpg', alt: 'A white Tesla electric car parked beside a lawn' },
+  marrakech: { key: 'koutoubiapalms', src: '1/14/Mosqu%C3%A9e_de_la_Koutoubia_-_marakesh.jpg', alt: 'The Koutoubia minaret above palm trees in Marrakech' },
+};
+const RENAME_RE = new RegExp('/img/(' + Object.keys(PHOTO_RENAMES).join('|') + ')-(\\d+)\\.jpg', 'g');
+const renameUrls = (s) => s.replace(RENAME_RE, (_, k, w) => '/img/' + PHOTO_RENAMES[k].key + '-' + w + '.jpg');
+const rk = (k) => (PHOTO_RENAMES[k] ? PHOTO_RENAMES[k].key : k);
+
 // Real road and driving photos used when a page would otherwise show the same card photo twice.
 const ALT_PHOTOS = ['coast', 'oceanroad', 'valdorcia', 'peloponnese', 'stelvio', 'glencoe', 'skyroad', 'sunriseroad', 'bigsur', 'highway', 'querenca', 'ronda', 'dades', 'alpineroad', 'icelandroad', 'monumentroad', 'eveningdrive', 'dashhighway'];
 
@@ -49,7 +62,7 @@ const HEAD_SCRIPT = `<script>(function(){var d=document.documentElement;d.classL
 export const PREMIUM_CSS = PREMIUM_CSS_TEXT;
 
 // Extra /img keys: real photos for the cards that used to show a letter-code placeholder.
-export const EXTRA_ALLOW = Object.fromEntries(Object.values(MESH_PHOTOS).map((v) => [v.key, v.src]));
+export const EXTRA_ALLOW = Object.fromEntries([...Object.values(MESH_PHOTOS).filter((v) => v.src).map((v) => [v.key, v.src]), ...Object.values(PHOTO_RENAMES).map((v) => [v.key, v.src])]);
 
 // Rewrites an HTML response from the static assets: adds the stylesheet and loader, swaps photo alt text,
 // adds a 500px candidate to every /img srcset, and drops the Wikimedia credit data of swapped photos.
@@ -66,6 +79,7 @@ export function premiumize(res, loadCss) {
   let mark = null;
   let card = null;
   let ogKey = null;
+  let ogOrig = null;
   let swapCaption = false;
   const used = new Set();
   const out = new HTMLRewriter()
@@ -90,7 +104,8 @@ export function premiumize(res, loadCss) {
         mark += t.text;
         if (!t.lastInTextNode) { t.remove(); return; }
         const ph = MESH_PHOTOS[mark.trim()];
-        if (ph) t.replace('<img class="mesh-img" src="/img/' + ph.key + '-960.jpg" srcset="/img/' + ph.key + '-500.jpg 500w, /img/' + ph.key + '-960.jpg 960w, /img/' + ph.key + '-1280.jpg 1280w" sizes="(min-width:1024px) 400px, 60vw" alt="" loading="lazy" decoding="async">', { html: true });
+        const pk = ph && rk(ph.key);
+        if (ph) t.replace('<img class="mesh-img" src="/img/' + pk + '-960.jpg" srcset="/img/' + pk + '-500.jpg 500w, /img/' + pk + '-960.jpg 960w, /img/' + pk + '-1280.jpg 1280w" sizes="(min-width:1024px) 400px, 60vw" alt="" loading="lazy" decoding="async">', { html: true });
         else t.replace(mark);
         mark = null;
       },
@@ -102,7 +117,7 @@ export function premiumize(res, loadCss) {
         const cls = el.getAttribute('class') || '';
         card = href;
         el.onEndTag(() => { card = null; });
-        let key = CARD_PHOTOS[href];
+        let key = CARD_PHOTOS[href] && rk(CARD_PHOTOS[href]);
         // Never the same photo twice on one page: fall back to the next unused road photo.
         if (key && used.has(key)) key = ALT_PHOTOS.find((k) => !used.has(k)) || key;
         if (key) used.add(key);
@@ -122,9 +137,12 @@ export function premiumize(res, loadCss) {
     // Car-type pages: the line drawing of the body shape becomes the page's own photo of that car type.
     .on('figure[class*="bg-mist"] > div[class*="max-w-[320px]"]', {
       element(el) {
-        if (!ogKey) return;
+        // The "typical example" photo keeps the page's original car photo (a typical rental model), even
+        // where the hero now shows a more striking photo of that class.
+        const fk = ogOrig;
+        if (!fk) return;
         el.setAttribute('class', (el.getAttribute('class') || '') + ' car-photo-media');
-        el.setInnerContent('<img src="/img/' + ogKey + '-960.jpg" srcset="/img/' + ogKey + '-500.jpg 500w, /img/' + ogKey + '-960.jpg 960w, /img/' + ogKey + '-1280.jpg 1280w" sizes="(min-width:640px) 420px, 92vw" alt="" loading="lazy" decoding="async">', { html: true });
+        el.setInnerContent('<img src="/img/' + fk + '-960.jpg" srcset="/img/' + fk + '-500.jpg 500w, /img/' + fk + '-960.jpg 960w, /img/' + fk + '-1280.jpg 1280w" sizes="(min-width:640px) 420px, 92vw" alt="" loading="lazy" decoding="async">', { html: true });
         swapCaption = true;
       },
     })
@@ -138,8 +156,9 @@ export function premiumize(res, loadCss) {
     // downloaded both. Give the preload the same candidates and sizes as the hero image.
     .on('link[rel="preload"][as="image"]', {
       element(el) {
-        const m = (el.getAttribute('href') || '').match(IMG_RE);
-        if (!m || el.getAttribute('imagesrcset')) return;
+        const m = renameUrls(el.getAttribute('href') || '').match(IMG_RE);
+        if (m && el.getAttribute('imagesrcset')) { el.setAttribute('href', renameUrls(el.getAttribute('href'))); el.setAttribute('imagesrcset', renameUrls(el.getAttribute('imagesrcset'))); return; }
+        if (!m) return;
         el.setAttribute('imagesrcset', [500, 960, 1280, 1920, 3840].map((w) => '/img/' + m[1] + '-' + w + '.jpg ' + w + 'w').join(', '));
         el.setAttribute('imagesizes', '100vw');
         el.setAttribute('href', '/img/' + m[1] + '-960.jpg');
@@ -147,16 +166,24 @@ export function premiumize(res, loadCss) {
     })
     .on('img', {
       element(el) {
-        const src = el.getAttribute('src') || '';
+        let src = el.getAttribute('src') || '';
+        const m0 = src.match(IMG_RE);
+        if (!m0) return;
+        const rn = PHOTO_RENAMES[m0[1]];
+        if (rn) {
+          src = renameUrls(src);
+          el.setAttribute('src', src);
+          if (el.getAttribute('srcset')) el.setAttribute('srcset', renameUrls(el.getAttribute('srcset')));
+          if (el.getAttribute('alt')) el.setAttribute('alt', rn.alt);
+        }
         const m = src.match(IMG_RE);
-        if (!m) return;
         const sw = PHOTO_SWAPS[m[1]];
         if (sw) el.setAttribute('alt', sw.alt);
         const ss = el.getAttribute('srcset');
         if (ss && !ss.includes('-500.jpg')) el.setAttribute('srcset', '/img/' + m[1] + '-500.jpg 500w, ' + ss);
       },
     })
-    .on('meta[property="og:image"]', { element(el) { const m = (el.getAttribute('content') || '').match(/\/img\/([a-z]+)-\d+\.jpg$/); ogKey = m ? m[1] : null; if (ogKey) used.add(ogKey); ogSwap = m && PHOTO_SWAPS[m[1]] ? PHOTO_SWAPS[m[1]] : null; } })
+    .on('meta[property="og:image"], meta[name="twitter:image"]', { element(el) { const c = el.getAttribute('content') || ''; const m = c.match(/\/img\/([a-z]+)-\d+\.jpg$/); if (m && PHOTO_RENAMES[m[1]]) el.setAttribute('content', renameUrls(c)); if (el.getAttribute('name')) return; ogOrig = m ? m[1] : null; ogKey = m ? rk(m[1]) : null; if (ogKey) used.add(ogKey); ogSwap = m && PHOTO_SWAPS[m[1]] ? PHOTO_SWAPS[m[1]] : m && PHOTO_RENAMES[m[1]] ? PHOTO_RENAMES[m[1]] : null; } })
     .on('meta[property="og:image:alt"]', { element(el) { if (ogSwap) el.setAttribute('content', ogSwap.alt); } })
     .on('script[type="application/ld+json"]', {
       element(el) { ld = { el, buf: '' }; },
@@ -168,6 +195,14 @@ export function premiumize(res, loadCss) {
           let s = ld.buf;
           // A swapped photo's ImageObject still carries the old Wikimedia credit: keep the object, drop the credit.
           const sm = s.startsWith('{"@context":"https://schema.org","@type":"ImageObject"') && s.match(SWAP_URL_RE);
+          const rm = !sm && s.includes('/img/') && s.match(RENAME_RE);
+          if (rm) {
+            let o = null;
+            try { o = JSON.parse(s); } catch {}
+            const k = s.match(new RegExp(RENAME_RE.source))[1];
+            if (o && o['@type'] === 'ImageObject') s = JSON.stringify({ '@context': 'https://schema.org', '@type': 'ImageObject', contentUrl: renameUrls(o.contentUrl || ''), name: PHOTO_RENAMES[k].alt });
+            else s = renameUrls(s);
+          }
           if (sm) {
             try {
               const o = JSON.parse(s);

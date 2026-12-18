@@ -65,7 +65,7 @@ main [class*="text-[#C7D3E0]"],footer{color:#a9adb4}
 .mm-panel ul a:hover{background:var(--color-mist)!important;color:var(--color-ink)!important;transform:translateX(2px)}
 .mm-panel > div > a.bg-navy{background:linear-gradient(180deg,rgba(12,14,18,.05) 0%,rgba(12,14,18,.35) 45%,rgba(12,14,18,.9) 100%),var(--mm-img,linear-gradient(160deg,#1b1f26,#0c0e12)) center/cover no-repeat;min-height:230px;transition:background-size .8s var(--ease-out)}
 .site-header nav .mm:nth-child(1) .mm-panel{--mm-img:url(/img/malaga-500.jpg)}
-.site-header nav .mm:nth-child(2) .mm-panel{--mm-img:url(/img/carconvertible-500.jpg)}
+.site-header nav .mm:nth-child(2) .mm-panel{--mm-img:url(/img/convmazda-500.jpg)}
 .site-header nav .mm:nth-child(3) .mm-panel{--mm-img:url(/img/valdorcia-500.jpg)}
 .site-header nav .mm:nth-child(4) .mm-panel{--mm-img:url(/img/bigsur-500.jpg)}
 .menu-panel{background:#fff}
@@ -89,7 +89,7 @@ a:hover > .arrow,a:hover .link-arrow .arrow,.link-arrow:hover .arrow,.group:hove
 
 /* ---------- Chips ---------- */
 .chip{letter-spacing:.06em;font-weight:600;font-size:11.5px;text-transform:uppercase;background:var(--color-accent-soft);color:#6f5530}
-.chip-glass{background:rgba(255,255,255,.16);color:#fff;-webkit-backdrop-filter:blur(14px) saturate(1.4);backdrop-filter:blur(14px) saturate(1.4);box-shadow:inset 0 0 0 1px rgba(255,255,255,.28)}
+.chip-glass{background:rgba(12,14,18,.38);color:#fff;-webkit-backdrop-filter:blur(14px) saturate(1.4);backdrop-filter:blur(14px) saturate(1.4);box-shadow:inset 0 0 0 1px rgba(255,255,255,.28)}
 a[class*="rounded-full"][class*="border"]:not(.btn){transition:background-color .25s var(--ease),border-color .25s var(--ease),color .25s,transform .35s var(--ease-out)}
 main a[class*="rounded-full"][class*="border-line"]:hover{border-color:var(--color-ink)!important;color:var(--color-ink)}
 
@@ -119,7 +119,7 @@ main a.bg-navy:hover{box-shadow:inset 0 0 0 1px rgba(216,191,148,.25),0 30px 60p
 .photo-card::after{background:linear-gradient(180deg,rgba(12,14,18,0) 38%,rgba(12,14,18,.28) 62%,rgba(12,14,18,.86) 100%)}
 .photo-card .meta{padding:26px}
 .photo-card .meta > span:nth-child(2){letter-spacing:-.035em!important;font-weight:600!important}
-.photo-card .chip-glass{font-size:11px;letter-spacing:.12em}
+.photo-card .chip-glass{font-size:11px;letter-spacing:.14em;font-weight:600;box-shadow:inset 0 0 0 1px rgba(255,255,255,.22)}
 @media (min-width:1024px){
   ul.grid > li > a.photo-card[class*="lg:h-[360px]"]{height:420px}
 }
@@ -252,3 +252,23 @@ footer p[class*="text-[26px]"]{font-size:clamp(28px,3.4vw,44px)!important}
   ul.grid > li > a.photo-card .meta [class*="text-[24px]"]{font-size:19px}
   ul.grid > li > a.photo-card .chip{left:10px;top:10px}
 }
+
+/* v3: editorial step lists (replaces icon bubbles + number badges) */
+figure.explainer ol{gap:0 28px!important}
+figure.explainer ol > li{display:block!important;background:transparent!important;border:0!important;border-top:1px solid var(--color-line)!important;border-radius:0!important;padding:22px 0 26px!important;box-shadow:none!important;transition:border-color .5s var(--ease-out)}
+figure.explainer ol > li:hover{border-top-color:var(--color-ink)!important}
+figure.explainer ol > li > span:first-child{display:none!important}
+figure.explainer ol > li > span[aria-hidden="true"]{position:static!important;display:block!important;width:auto!important;height:auto!important;background:none!important;border-radius:0!important;color:var(--gold)!important;font-size:12.5px!important;font-weight:600!important;letter-spacing:.14em;font-variant-numeric:tabular-nums;margin:0 0 14px!important}
+figure.explainer ol > li > span[aria-hidden="true"]::before{content:"0"}
+figure.explainer ol > li > span.min-w-0{margin-top:0!important}
+figure.explainer ol > li > span.min-w-0 > span:first-child{font-size:17px!important;letter-spacing:-.012em;color:var(--color-ink)!important}
+figure.explainer ol > li > span.min-w-0 > span + span{font-size:14.5px!important;margin-top:8px!important}
+/* v3: graphite topic cards become photo cards */
+a.lift.bg-navy[href="/insurance/"],a.lift.bg-navy[href="/compare/"],a.lift.bg-navy[href="/guides/"],a.lift.bg-navy[href="/glossary/"]{min-height:360px;justify-content:flex-end;background:var(--card-img) center/cover no-repeat,#0c0e12!important;isolation:isolate}
+a.lift.bg-navy[href="/insurance/"]{--card-img:url(/img/signing-960.jpg)}
+a.lift.bg-navy[href="/compare/"]{--card-img:url(/img/stelvio-960.jpg)}
+a.lift.bg-navy[href="/guides/"]{--card-img:url(/img/calendar-960.jpg)}
+a.lift.bg-navy[href="/glossary/"]{--card-img:url(/img/carkeys-960.jpg)}
+a.lift.bg-navy[href="/insurance/"]::before,a.lift.bg-navy[href="/compare/"]::before,a.lift.bg-navy[href="/guides/"]::before,a.lift.bg-navy[href="/glossary/"]::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(12,14,18,.08) 0%,rgba(12,14,18,.5) 48%,rgba(12,14,18,.94) 100%);transition:opacity .6s var(--ease-out)}
+a.lift.bg-navy[href="/insurance/"] .link-arrow,a.lift.bg-navy[href="/compare/"] .link-arrow,a.lift.bg-navy[href="/guides/"] .link-arrow,a.lift.bg-navy[href="/glossary/"] .link-arrow{margin-top:0!important}
+a.lift.bg-navy[href="/insurance/"] .text-accent,a.lift.bg-navy[href="/compare/"] .text-accent,a.lift.bg-navy[href="/guides/"] .text-accent,a.lift.bg-navy[href="/glossary/"] .text-accent{color:var(--gold-soft)!important;letter-spacing:.08em;text-transform:uppercase;font-size:11.5px!important}
