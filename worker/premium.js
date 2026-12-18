@@ -7,7 +7,7 @@
 import PREMIUM_CSS_TEXT from './premium.css';
 import { MESH_PHOTOS, CARD_PHOTOS, READ_MIN } from './premium-data.js';
 
-export const PREMIUM_VERSION = 'p3';
+export const PREMIUM_VERSION = 'p4';
 export const PREMIUM_CSS_PATH = '/_astro/premium.' + PREMIUM_VERSION + '.css';
 
 // Generic stock photos replaced by real scenes from Pexels (free licence, no attribution required).
@@ -43,10 +43,21 @@ export const PHOTO_RENAMES = {
   carsuv: { key: 'suvgclass', src: '0/0e/London%2C_United_Kingdom_%28Unsplash_6Na9UAy51wY%29.jpg', alt: 'A black Mercedes-Benz G-Class SUV parked on a London street' },
   evplug: { key: 'teslagrass', src: '3/38/Nashua%2C_United_States_%28Unsplash%29.jpg', alt: 'A white Tesla electric car parked beside a lawn' },
   marrakech: { key: 'koutoubiapalms', src: '1/14/Mosqu%C3%A9e_de_la_Koutoubia_-_marakesh.jpg', alt: 'The Koutoubia minaret above palm trees in Marrakech' },
+  rentalreturn: { key: 'glasshall', src: '1/1d/Airport_hall_interior_%28Unsplash%29.jpg', alt: 'The glass-roofed departures hall of an airport terminal' },
 };
-const RENAME_RE = new RegExp('/img/(' + Object.keys(PHOTO_RENAMES).join('|') + ')-(\\d+)\\.jpg', 'g');
-const renameUrls = (s) => s.replace(RENAME_RE, (_, k, w) => '/img/' + PHOTO_RENAMES[k].key + '-' + w + '.jpg');
-const rk = (k) => (PHOTO_RENAMES[k] ? PHOTO_RENAMES[k].key : k);
+// Renames that apply everywhere except on pages about the photo's own place (the Málaga terminal photo stays
+// on the Málaga airport and city pages; every other page gets a better, generic airport photo).
+const PLACE_RENAMES = {
+  agpairport: { key: 'gatedusk', src: '8/8f/Airport_in_the_evening_%28Unsplash%29.jpg', alt: 'An airliner at a terminal gate under an evening sky', keepOn: /^\/(airport-car-rental\/agp|car-rental\/spain\/malaga)\// },
+};
+const ALL_RENAMES = { ...PHOTO_RENAMES, ...PLACE_RENAMES };
+const renamesFor = (path) => {
+  const R = { ...PHOTO_RENAMES };
+  for (const [k, v] of Object.entries(PLACE_RENAMES)) if (!(path && v.keepOn.test(path))) R[k] = v;
+  return R;
+};
+// Cards that had no photo of their own.
+const CARD_EXTRA = { '/car-types/': 'carconvertible' };
 
 // Real road and driving photos used when a page would otherwise show the same card photo twice.
 const ALT_PHOTOS = ['coast', 'oceanroad', 'valdorcia', 'peloponnese', 'stelvio', 'glencoe', 'skyroad', 'sunriseroad', 'bigsur', 'highway', 'querenca', 'ronda', 'dades', 'alpineroad', 'icelandroad', 'monumentroad', 'eveningdrive', 'dashhighway'];
@@ -62,7 +73,7 @@ const HEAD_SCRIPT = `<script>(function(){var d=document.documentElement;d.classL
 export const PREMIUM_CSS = PREMIUM_CSS_TEXT;
 
 // Extra /img keys: real photos for the cards that used to show a letter-code placeholder.
-export const EXTRA_ALLOW = Object.fromEntries([...Object.values(MESH_PHOTOS).filter((v) => v.src).map((v) => [v.key, v.src]), ...Object.values(PHOTO_RENAMES).map((v) => [v.key, v.src])]);
+export const EXTRA_ALLOW = Object.fromEntries([...Object.values(MESH_PHOTOS).filter((v) => v.src).map((v) => [v.key, v.src]), ...Object.values(ALL_RENAMES).map((v) => [v.key, v.src])]);
 
 // Rewrites an HTML response from the static assets: adds the stylesheet and loader, swaps photo alt text,
 // adds a 500px candidate to every /img srcset, and drops the Wikimedia credit data of swapped photos.
@@ -71,9 +82,13 @@ const CSS_CACHE = new Map();
 
 // loadCss(path) returns the stylesheet text or null. With it, the site stylesheet is inlined so first paint does
 // not wait for a second request (Lighthouse's main LCP render delay).
-export function premiumize(res, loadCss) {
+export function premiumize(res, loadCss, path) {
   const type = res.headers.get('content-type') || '';
   if (!type.includes('text/html')) return res;
+  const R = renamesFor(path);
+  const RENAME_RE = new RegExp('/img/(' + Object.keys(R).join('|') + ')-(\\d+)\\.jpg', 'g');
+  const renameUrls = (s) => s.replace(RENAME_RE, (_, k, w) => '/img/' + R[k].key + '-' + w + '.jpg');
+  const rk = (k) => (R[k] ? R[k].key : k);
   let ogSwap = null;
   let ld = null;
   let mark = null;
@@ -117,7 +132,8 @@ export function premiumize(res, loadCss) {
         const cls = el.getAttribute('class') || '';
         card = href;
         el.onEndTag(() => { card = null; });
-        let key = CARD_PHOTOS[href] && rk(CARD_PHOTOS[href]);
+        const ck = CARD_PHOTOS[href] || CARD_EXTRA[href];
+        let key = ck && rk(ck);
         // Never the same photo twice on one page: fall back to the next unused road photo.
         if (key && used.has(key)) key = ALT_PHOTOS.find((k) => !used.has(k)) || key;
         if (key) used.add(key);
@@ -169,7 +185,7 @@ export function premiumize(res, loadCss) {
         let src = el.getAttribute('src') || '';
         const m0 = src.match(IMG_RE);
         if (!m0) return;
-        const rn = PHOTO_RENAMES[m0[1]];
+        const rn = R[m0[1]];
         if (rn) {
           src = renameUrls(src);
           el.setAttribute('src', src);
@@ -183,7 +199,7 @@ export function premiumize(res, loadCss) {
         if (ss && !ss.includes('-500.jpg')) el.setAttribute('srcset', '/img/' + m[1] + '-500.jpg 500w, ' + ss);
       },
     })
-    .on('meta[property="og:image"], meta[name="twitter:image"]', { element(el) { const c = el.getAttribute('content') || ''; const m = c.match(/\/img\/([a-z]+)-\d+\.jpg$/); if (m && PHOTO_RENAMES[m[1]]) el.setAttribute('content', renameUrls(c)); if (el.getAttribute('name')) return; ogOrig = m ? m[1] : null; ogKey = m ? rk(m[1]) : null; if (ogKey) used.add(ogKey); ogSwap = m && PHOTO_SWAPS[m[1]] ? PHOTO_SWAPS[m[1]] : m && PHOTO_RENAMES[m[1]] ? PHOTO_RENAMES[m[1]] : null; } })
+    .on('meta[property="og:image"], meta[name="twitter:image"]', { element(el) { const c = el.getAttribute('content') || ''; const m = c.match(/\/img\/([a-z]+)-\d+\.jpg$/); if (m && R[m[1]]) el.setAttribute('content', renameUrls(c)); if (el.getAttribute('name')) return; ogOrig = m ? m[1] : null; ogKey = m ? rk(m[1]) : null; if (ogKey) used.add(ogKey); ogSwap = m && PHOTO_SWAPS[m[1]] ? PHOTO_SWAPS[m[1]] : m && R[m[1]] ? R[m[1]] : null; } })
     .on('meta[property="og:image:alt"]', { element(el) { if (ogSwap) el.setAttribute('content', ogSwap.alt); } })
     .on('script[type="application/ld+json"]', {
       element(el) { ld = { el, buf: '' }; },
@@ -200,7 +216,7 @@ export function premiumize(res, loadCss) {
             let o = null;
             try { o = JSON.parse(s); } catch {}
             const k = s.match(new RegExp(RENAME_RE.source))[1];
-            if (o && o['@type'] === 'ImageObject') s = JSON.stringify({ '@context': 'https://schema.org', '@type': 'ImageObject', contentUrl: renameUrls(o.contentUrl || ''), name: PHOTO_RENAMES[k].alt });
+            if (o && o['@type'] === 'ImageObject') s = JSON.stringify({ '@context': 'https://schema.org', '@type': 'ImageObject', contentUrl: renameUrls(o.contentUrl || ''), name: R[k].alt });
             else s = renameUrls(s);
           }
           if (sm) {

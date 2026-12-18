@@ -154,7 +154,7 @@ main > section.bg-navy:first-child > div[class*="bottom-0"][class*="bg-[linear-g
 main > section.bg-navy:first-child h1{font-weight:600;letter-spacing:-.048em}
 @media (max-width:767px){main > section.bg-navy:first-child > div[class*="bg-[linear-gradient(100deg"]:first-of-type{background:linear-gradient(180deg,rgba(12,14,18,.5) 0%,rgba(12,14,18,.62) 45%,rgba(12,14,18,.82) 100%)!important}}
 /* Photo bands (e.g. "Where to next?"): let the photo breathe on the right */
-.photo-band > span[class*="from-navy"]{background:linear-gradient(90deg,rgba(12,14,18,.9) 0%,rgba(12,14,18,.62) 45%,rgba(12,14,18,.12) 100%)!important}
+.photo-band > span[class*="from-navy"]{background:linear-gradient(90deg,rgba(12,14,18,.95) 0%,rgba(12,14,18,.86) 42%,rgba(12,14,18,.45) 72%,rgba(12,14,18,.18) 100%)!important}
 @media (max-width:767px){.photo-band > span[class*="from-navy"]{background:linear-gradient(180deg,rgba(12,14,18,.55) 0%,rgba(12,14,18,.85) 100%)!important}}
 .photo-band{border-radius:32px!important}
 .photo-band a[class*="rounded-full"]{background:rgba(255,255,255,.12)!important;border-color:rgba(255,255,255,.22)!important;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
@@ -272,3 +272,38 @@ a.lift.bg-navy[href="/glossary/"]{--card-img:url(/img/carkeys-960.jpg)}
 a.lift.bg-navy[href="/insurance/"]::before,a.lift.bg-navy[href="/compare/"]::before,a.lift.bg-navy[href="/guides/"]::before,a.lift.bg-navy[href="/glossary/"]::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(12,14,18,.08) 0%,rgba(12,14,18,.5) 48%,rgba(12,14,18,.94) 100%);transition:opacity .6s var(--ease-out)}
 a.lift.bg-navy[href="/insurance/"] .link-arrow,a.lift.bg-navy[href="/compare/"] .link-arrow,a.lift.bg-navy[href="/guides/"] .link-arrow,a.lift.bg-navy[href="/glossary/"] .link-arrow{margin-top:0!important}
 a.lift.bg-navy[href="/insurance/"] .text-accent,a.lift.bg-navy[href="/compare/"] .text-accent,a.lift.bg-navy[href="/guides/"] .text-accent,a.lift.bg-navy[href="/glossary/"] .text-accent{color:var(--gold-soft)!important;letter-spacing:.08em;text-transform:uppercase;font-size:11.5px!important}
+
+/* v4: search button stays dark inside the white search card, even in dark bands */
+.bg-navy form .btn-accent,#search-band form .btn-accent{background:var(--color-ink)!important;color:#fff!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 14px 30px -14px rgba(12,14,18,.6)!important}
+.bg-navy form .btn-accent svg,#search-band form .btn-accent svg{color:#fff}
+.bg-navy form .btn-accent:hover,#search-band form .btn-accent:hover{background:#262a31!important}
+/* v4: icon explainers (guides) become editorial columns with line icons */
+figure.explainer{margin-bottom:3.5rem!important}
+figure.explainer ul{gap:0 28px!important}
+figure.explainer ul > li{background:transparent!important;border:0!important;border-top:1px solid var(--color-line)!important;border-radius:0!important;padding:22px 0 24px!important;box-shadow:none!important;transition:border-color .5s var(--ease-out)}
+figure.explainer ul > li:hover{border-top-color:var(--color-ink)!important}
+figure.explainer ul > li > span:first-child{background:none!important;width:auto!important;height:auto!important;border-radius:0!important;justify-content:flex-start!important;align-items:flex-start!important}
+figure.explainer ul > li > span:first-child svg{width:30px!important;height:30px!important}
+figure.explainer svg [fill="#EAF7FE"],figure.explainer svg [fill="#eaf7fe"]{fill:rgba(216,191,148,.28)}
+figure.explainer svg [stroke="#081C32"],figure.explainer svg [stroke="#081c32"]{stroke:var(--color-ink);stroke-width:1.75}
+figure.explainer ul > li span.min-w-0 > span:first-child{font-size:17px!important;letter-spacing:-.012em;color:var(--color-ink)!important}
+figure.explainer ul > li span.min-w-0 > span + span{font-size:14.5px!important;margin-top:8px!important}
+figure.explainer figcaption{font-size:12.5px!important;color:var(--color-muted)!important}
+/* v4: compare options: editorial "Option A / B" labels instead of letter bubbles */
+section[aria-labelledby^="opt-"]{border-radius:28px!important;padding:36px!important}
+section[aria-labelledby^="opt-"] > span:first-child{display:block!important;width:auto!important;height:auto!important;background:none!important;border-radius:0!important;color:var(--gold)!important;font-size:12px!important;font-weight:600!important;letter-spacing:.16em;text-transform:uppercase}
+section[aria-labelledby^="opt-"] > span:first-child::before{content:"Option "}
+section[aria-labelledby^="opt-"] h2{margin-top:14px!important;font-size:clamp(24px,2.2vw,30px)!important;letter-spacing:-.03em!important}
+/* v4: numbered fact tiles (about, how it works) become editorial columns */
+main ul.grid > li.bg-mist[class*="rounded-[20px]"]{background:transparent!important;border-top:1px solid var(--color-line);border-radius:0!important;padding:22px 0 0!important;transition:border-color .5s var(--ease-out)}
+main ul.grid > li.bg-mist[class*="rounded-[20px]"]:hover{border-top-color:var(--color-ink)}
+main ul.grid > li.bg-mist[class*="rounded-[20px]"] > span:first-child{display:block!important;width:auto!important;height:auto!important;background:none!important;box-shadow:none!important;border-radius:0!important;color:var(--gold)!important;font-size:12.5px!important;font-weight:600!important;letter-spacing:.14em;font-variant-numeric:tabular-nums}
+main ul.grid > li.bg-mist[class*="rounded-[20px]"] > span:first-child::before{content:"0"}
+main ul.grid > li.bg-mist[class*="rounded-[20px]"] > p:first-of-type{font-size:18px!important;letter-spacing:-.015em;color:var(--color-ink)!important}
+/* v4: airport and destination directories: quiet editorial rows instead of black code tiles */
+main ul.grid:has(> li > a.group > span.mesh.h-14){gap:0 36px!important}
+main ul.grid > li > a.group[class*="rounded-[18px]"]:has(> span.mesh.h-14){border:0!important;border-bottom:1px solid var(--color-line)!important;border-radius:0!important;padding:16px 2px!important;background:transparent!important;box-shadow:none!important;transform:none!important;transition:border-color .4s var(--ease-out)}
+main ul.grid > li > a.group[class*="rounded-[18px]"]:has(> span.mesh.h-14):hover{border-bottom-color:var(--color-ink)!important}
+main a.group > span.mesh.h-14{background:none!important;width:46px!important;height:auto!important;border-radius:0!important;justify-content:flex-start!important;color:var(--gold)!important;font-size:13px!important;font-weight:600!important;letter-spacing:.1em!important;font-variant-numeric:tabular-nums;overflow:visible!important}
+main a.group > span.mesh.h-14::after,main a.group > span.mesh.h-14 .mesh-grid{display:none!important}
+main a.group[class*="rounded-[18px]"]:has(> span.mesh.h-14) .text-navy{font-size:16px!important;letter-spacing:-.012em;transition:color .3s var(--ease)}
