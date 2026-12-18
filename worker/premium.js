@@ -7,7 +7,7 @@
 import PREMIUM_CSS_TEXT from './premium.css';
 import { MESH_PHOTOS, CARD_PHOTOS, READ_MIN } from './premium-data.js';
 
-export const PREMIUM_VERSION = 'p4';
+export const PREMIUM_VERSION = 'p5';
 export const PREMIUM_CSS_PATH = '/_astro/premium.' + PREMIUM_VERSION + '.css';
 
 // Generic stock photos replaced by real scenes from Pexels (free licence, no attribution required).
@@ -125,6 +125,10 @@ export function premiumize(res, loadCss, path) {
         mark = null;
       },
     })
+    // Plain info boxes inside articles: drop the layered !p-6 so the hairline style can set the padding.
+    .on('main article div.card', {
+      element(el) { const c = el.getAttribute('class') || ''; if (c.includes('!p-6')) el.setAttribute('class', c.replace('!p-6', '')); },
+    })
     // Text-only guide cards: a photo on top (the linked page's own hero photo) and the real reading time.
     .on('a.card[href]', {
       element(el) {
@@ -138,7 +142,7 @@ export function premiumize(res, loadCss, path) {
         if (key && used.has(key)) key = ALT_PHOTOS.find((k) => !used.has(k)) || key;
         if (key) used.add(key);
         if (key && cls.includes('!p-6') && cls.includes('flex-col')) {
-          el.setAttribute('class', cls + ' has-media');
+          el.setAttribute('class', cls.replace('!p-6', '') + ' has-media');
           el.prepend('<span class="card-media" aria-hidden="true"><img src="/img/' + key + '-500.jpg" srcset="/img/' + key + '-500.jpg 500w, /img/' + key + '-960.jpg 960w" sizes="(min-width:1024px) 380px, (min-width:640px) 45vw, 92vw" alt="" loading="lazy" decoding="async"></span>', { html: true });
         }
       },

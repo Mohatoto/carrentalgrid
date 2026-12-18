@@ -307,3 +307,34 @@ main ul.grid > li > a.group[class*="rounded-[18px]"]:has(> span.mesh.h-14):hover
 main a.group > span.mesh.h-14{background:none!important;width:46px!important;height:auto!important;border-radius:0!important;justify-content:flex-start!important;color:var(--gold)!important;font-size:13px!important;font-weight:600!important;letter-spacing:.1em!important;font-variant-numeric:tabular-nums;overflow:visible!important}
 main a.group > span.mesh.h-14::after,main a.group > span.mesh.h-14 .mesh-grid{display:none!important}
 main a.group[class*="rounded-[18px]"]:has(> span.mesh.h-14) .text-navy{font-size:16px!important;letter-spacing:-.012em;transition:color .3s var(--ease)}
+
+/* ---------- v5: one photo grade, editorial media cards, quieter tiles ---------- */
+.photo-card img,.card-media img,.car-photo-media img,main > section.bg-navy:first-child > img:first-child,.photo-band img{filter:saturate(.9) contrast(1.04)}
+.card.has-media{background:transparent!important;box-shadow:none!important;padding:0!important;overflow:visible;border-radius:0}
+.card.has-media .card-media{margin:0 0 18px;aspect-ratio:4/3;border-radius:var(--r-lg);box-shadow:0 1px 2px rgba(12,14,18,.06)}
+.lift.has-media:hover,.lift.has-media:active{transform:none;box-shadow:none!important}
+a.card.has-media:hover .card-media img{transform:scale(1.045)}
+.card.has-media .link-arrow{padding-top:12px!important}
+section[aria-label="How the search works"] ul{background:transparent!important;padding:0!important;gap:0 32px!important}
+section[aria-label="How the search works"] li{background:transparent!important;border-radius:0!important;border-top:1px solid var(--color-line);padding:20px 0 6px!important;gap:16px!important;transition:border-color .5s var(--ease-out)}
+section[aria-label="How the search works"] li:hover{border-top-color:var(--color-ink)}
+section[aria-label="How the search works"] li > span:first-child{background:none!important;box-shadow:none!important;width:auto!important;height:auto!important;border-radius:0!important;color:var(--gold)!important;font-size:12.5px!important;font-weight:600!important;letter-spacing:.14em;margin-top:3px!important;font-variant-numeric:tabular-nums}
+section[aria-label="How the search works"] li > span:first-child::before{content:"0"}
+main article > figure:has(> .car-photo-media){background:transparent!important;border:0!important;box-shadow:none!important;padding:0!important}
+main article > figure > .car-photo-media{max-width:440px!important;border-radius:var(--r-lg);overflow:hidden}
+main article > figure > .car-photo-media img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+@media (min-width:640px){main article > figure:has(> .car-photo-media) figcaption{border-left:1px solid var(--color-line);padding-left:24px;max-width:300px}}
+main article div[data-reveal].grid > .card{background:transparent!important;box-shadow:none!important;border-radius:0!important;border-top:1px solid var(--color-line)!important;padding:22px 0 0!important}
+@media (max-width:639px){
+  figure.explainer ol{grid-template-columns:1fr 1fr!important;gap:0 20px!important}
+  figure.explainer ol > li{padding:16px 0 18px!important}
+  figure.explainer ol > li:last-child:nth-child(odd){grid-column:1/-1}
+}
+section[aria-label="How the search works"] li{flex-direction:column!important;gap:10px!important}
+main a.card.group[class*="!p-0"]:has(> span[class*="aspect-[3/2]"]){background:transparent!important;box-shadow:none!important;border-radius:0!important;overflow:visible!important}
+main a.card.group[class*="!p-0"]:has(> span[class*="aspect-[3/2]"]):hover{transform:none;box-shadow:none!important}
+main a.card.group[class*="!p-0"] > span[class*="aspect-[3/2]"]{aspect-ratio:4/3!important;border-radius:var(--r-lg);box-shadow:0 1px 2px rgba(12,14,18,.06)}
+main a.card.group[class*="!p-0"]:has(> span[class*="aspect-[3/2]"]) > span.flex-col{padding:16px 2px 0!important}
+section[aria-label="How the search works"] li{align-items:flex-start!important}
+main article > figure:has(> .car-photo-media){align-items:flex-start!important}
+@media (min-width:640px){main article > figure:has(> .car-photo-media){align-items:center!important}}
