@@ -5,9 +5,17 @@
   <link href="https://carrentalgrid.com/feed.xml" rel="self"/>
   <link href="https://carrentalgrid.com/guides/"/>
   <id>https://carrentalgrid.com/feed.xml</id>
-  <updated>2026-12-16T00:00:00Z</updated>
+  <updated>2026-12-18T00:00:00Z</updated>
   <author><name>CarRentalGrid</name></author>
   <icon>https://carrentalgrid.com/brand/icon-192.png</icon>
+  <entry>
+    <title>Renting a car in Germany: what to know before you drive</title>
+    <link href="https://carrentalgrid.com/guides/renting-a-car-in-germany/"/>
+    <id>https://carrentalgrid.com/guides/renting-a-car-in-germany/</id>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <summary>Renting a car in Germany: licence and age rules, deposits, the 130 km/h Autobahn advice, emergency corridors, emissions stickers, winter tyres and borders.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/img/germanyautobahn-1920.jpg"/>
+  </entry>
   <entry>
     <title>Renting a car in Croatia: what to know before you drive</title>
     <link href="https://carrentalgrid.com/guides/renting-a-car-in-croatia/"/>

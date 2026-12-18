@@ -3105,7 +3105,7 @@ Speed limits, drink-drive limits, required equipment, lighting and winter tyre r
 - Emission stickers. GOV.UK says some European cities require them and you may need to buy them weeks before you travel.
 - Fines follow you home. Your Europe says EU countries exchange information on road-safety offences, so a fine can arrive by post after the trip.
 
-Our country guides link each local rule to its official source: [Croatia](https://carrentalgrid.com/guides/renting-a-car-in-croatia/), [France](https://carrentalgrid.com/guides/renting-a-car-in-france/), [Greece](https://carrentalgrid.com/guides/renting-a-car-in-greece/), [Iceland](https://carrentalgrid.com/guides/renting-a-car-in-iceland/), [Ireland](https://carrentalgrid.com/guides/renting-a-car-in-ireland/), [Italy](https://carrentalgrid.com/guides/renting-a-car-in-italy/), [Morocco](https://carrentalgrid.com/guides/renting-a-car-in-morocco/), [Portugal](https://carrentalgrid.com/guides/renting-a-car-in-portugal/), [Spain](https://carrentalgrid.com/guides/renting-a-car-in-spain/), [the UK](https://carrentalgrid.com/guides/renting-a-car-in-the-uk/) and [the USA](https://carrentalgrid.com/guides/renting-a-car-in-the-usa/).
+Our country guides link each local rule to its official source: [Croatia](https://carrentalgrid.com/guides/renting-a-car-in-croatia/), [France](https://carrentalgrid.com/guides/renting-a-car-in-france/), [Germany](https://carrentalgrid.com/guides/renting-a-car-in-germany/), [Greece](https://carrentalgrid.com/guides/renting-a-car-in-greece/), [Iceland](https://carrentalgrid.com/guides/renting-a-car-in-iceland/), [Ireland](https://carrentalgrid.com/guides/renting-a-car-in-ireland/), [Italy](https://carrentalgrid.com/guides/renting-a-car-in-italy/), [Morocco](https://carrentalgrid.com/guides/renting-a-car-in-morocco/), [Portugal](https://carrentalgrid.com/guides/renting-a-car-in-portugal/), [Spain](https://carrentalgrid.com/guides/renting-a-car-in-spain/), [the UK](https://carrentalgrid.com/guides/renting-a-car-in-the-uk/) and [the USA](https://carrentalgrid.com/guides/renting-a-car-in-the-usa/).
 
 ## What should you do if you lose your licence abroad?
 
@@ -3923,6 +3923,277 @@ Every rule, fee and figure in this guide comes from these pages. Rental terms ch
 - Euros for toll machines
 - Cross-border permission
 - Winter equipment for the Alps
+
+General guidance. Exact amounts, rules and exclusions are set by each rental company and shown in the terms of the offer you choose.
+
+---
+
+# Renting a car in Germany: what to know before you drive
+
+URL: https://carrentalgrid.com/guides/renting-a-car-in-germany/
+Last updated: 2026-12-18
+
+## Can a visitor rent a car in Germany?
+
+Yes. German law decides which licence you may drive on; the rental company sets the age, card and deposit rules. The licence rules for a short visit, according to the German automobile club ADAC and the UK government:
+
+- EU and EEA licences. ADAC says you need neither a translation nor an international driving permit (IDP).
+
+- Other licences. Visitors without a residence in Germany may drive on a valid foreign licence, but ADAC says a licence from outside the EU and EEA generally needs a translation carried on every trip. With an IDP, you need no translation; the IDP is only valid together with your national licence. ADAC lists licences from Andorra, Hong Kong, Monaco, New Zealand, San Marino, Switzerland and Senegal as needing no translation, and says there is no nationwide rule for licences written in English, so ask the licensing authority. Our [IDP guide](https://carrentalgrid.com/guides/international-driving-permit-car-rental/) explains when you need one.
+
+- UK licences. The UK government says you can drive in Germany for up to 6 months on a UK photocard licence. For longer stays you need the 1968 IDP as well, and you cannot buy one outside the UK.
+
+The rental desk can ask for more than the law. National at Frankfurt Airport, for example, does not accept digital licences, asks every renter for an ID card or passport, recommends an IDP for licences in an extended Latin alphabet and requires one for licences in Cyrillic, Japanese or Arabic script. It also says non-EU licences are valid for up to six months from the entry stamp in your passport. Bring the plastic card, your passport and, if your licence is from outside the EU, an IDP.
+
+## How old do you have to be to rent a car in Germany?
+
+Age limits come from the rental company, so they differ between offers. National at Frankfurt Airport publishes a clear set:
+
+Driver age | What National at Frankfurt Airport allows |
+
+Under 21 | Cannot rent (minimum age 21) |
+
+21 to 24 | Mini, Economy, Compact, Intermediate and Standard cars, SUVs and cargo vans; young driver charge of EUR 29.99 a day at airport and rail locations (EUR 25 a day elsewhere) |
+
+25 to 29 | All vehicle types except Luxury Electric |
+
+30 and over | All vehicle types, including Luxury Electric |
+
+For a week, the young driver charge alone comes to EUR 209.93 at the airport rate. Our guide to [renting under 25](https://carrentalgrid.com/guides/renting-a-car-under-25/) covers the age rules of other companies.
+
+## What do you need at the rental desk?
+
+Card and deposit rules matter more than the car. These are National at Frankfurt Airport's published terms:
+
+- Cards accepted. Major debit and credit cards from Maestro, VPAY, Visa Electron, Visa and Mastercard. Prepaid cards, cash, cheques, Diners Club and Discover are not accepted.
+
+- Credit card only for bigger cars. Full Size, Premium, Large People Carrier, Large SUV and Luxury Elite Electric cars must be paid by credit card.
+
+- Deposit. A security deposit of EUR 250 plus the estimated cost of the hire is taken at the time of hire. With a credit card, the estimated cost is charged and the deposit is blocked on the card. If the car is damaged, lost or stolen, National may increase the security by an initial amount of up to EUR 2,000.
+
+- Additional driver. EUR 12.59 a day at airport and rail locations, with no maximum (EUR 10 a day elsewhere).
+
+That is one company at one airport, on the day we checked. Other companies set their own deposits, card rules and excess, so read those lines in your own offer before you pay. Our guides to [rental deposits](https://carrentalgrid.com/guides/how-car-rental-deposits-work/) and [renting with a debit card](https://carrentalgrid.com/guides/how-to-rent-with-a-debit-card/) explain what to look for.
+
+## Is there really no speed limit on the Autobahn?
+
+On some stretches, yes, but it is not a free-for-all. Where no limit is signed, German motorways have an advisory speed (Richtgeschwindigkeit) of 130 km/h. ADAC explains what that means for you:
+
+- It is a recommendation. ADAC says driving faster is not an offence, so it brings no fine or points as long as no other road user is harmed. ADAC adds that the advice assumes the best road, weather, visibility and traffic conditions.
+
+- It affects who pays after a crash. Even when another driver's mistake causes a crash, ADAC says that exceeding 130 km/h can make you partly liable, at least 20 percent, if the crash would have been avoided at the advisory speed. In one case it cites, a court set a 30 percent share for a driver who was 70 km/h over, although most of the blame lay with the driver who changed lanes.
+
+- It does not apply where a limit is signed. ADAC says the advisory speed no longer applies once a maximum speed is ordered. Wikipedia, citing a 2017 report by the Federal Road Research Institute, says 70.4 percent of the Autobahn network had only the advisory limit in 2015.
+
+The default limits, unless signs say otherwise, according to the European Commission's Your Europe service:
+
+Road | Cars (up to 3.5 t) |
+
+In built-up areas | 50 km/h |
+
+Outside built-up areas | 100 km/h |
+
+Motorways (Autobahn) | No general limit; 130 km/h recommended |
+
+Car towing a caravan or trailer | 80 km/h outside built-up areas and on motorways (100 km/h on motorways for combinations with special equipment) |
+
+According to Wikipedia's Autobahn article, only vehicles with a top speed above 60 km/h may use the Autobahn, and the right lane should be used when it is free. If you are caught speeding in a rental car, read [what happens if you get a speeding ticket](https://carrentalgrid.com/guides/what-happens-if-you-get-a-speeding-ticket/).
+
+## How do you form an emergency corridor (Rettungsgasse)?
+
+This rule surprises many visitors. On motorways and multi-lane roads outside towns, you must open a corridor for emergency vehicles as soon as traffic slows to walking pace or stops, not only once you are stuck in a jam. ADAC sets out how:
+
+- Left lane: move to the left.
+
+- All other lanes: move to the right. This applies on two-, three- and four-lane motorways.
+
+- Hard shoulder: keep it free, unless the police direct you onto it or there is no other way to make room.
+
+Offence | Fine (ADAC) | Also |
+
+Not forming the corridor | EUR 200; EUR 240 if someone is obstructed; EUR 280 if others are endangered | Two points and a one-month driving ban |
+
+Driving through the corridor without being entitled to | EUR 240; up to EUR 320 with property damage | Two points and a one-month driving ban |
+
+## Do you need an emissions sticker (Umweltplakette)?
+
+To drive into a low-emission zone (Umweltzone), yes. ADAC counts 36 of these zones in German city centres, and all of them admit only cars with the green sticker on the windscreen. The ban also applies to cars registered abroad, and ADAC says foreign drivers caught in a zone without a sticker risk a EUR 100 fine. Since 1 October 2026, cars with an electric (E) number plate no longer need a sticker.
+
+A car rented in Germany is registered there, so check at pick-up that a green sticker is on the windscreen (or that the car has an E plate) before you drive into a city centre. ADAC says the full list of zones is on the map of the German Environment Agency (Umweltbundesamt), and that the towns themselves are responsible for keeping that information current.
+
+## Winter tyres in a German rental car
+
+Germany has no fixed winter tyre season. ADAC explains that the rule is situational: when there is black ice, packed snow, slush, ice or frost on the road, you may only drive with winter tyres on all four wheels. The "October to Easter" rule of thumb has no legal force.
+
+- Which tyres count. Only winter tyres with the Alpine symbol. Tyres marked only M+S are no longer allowed in winter conditions.
+
+- Tread. The legal minimum is 1.6 mm, also for winter tyres; ADAC recommends at least 4 mm.
+
+- Fines. The driver pays EUR 60, or EUR 80 if others are obstructed, plus one point. The vehicle keeper can be fined EUR 75 and one point.
+
+- What it means for a rental. ADAC says the rental company must hand over a roadworthy car, and renting out a car on summer tyres in winter conditions does not meet that duty. You can refuse to take such a car, and the company, as the keeper, can be fined too.
+
+Booking for a winter trip? Check that the offer includes winter tyres, and look at the tyre walls for the Alpine symbol when you collect the car. You can also [search for rentals with winter tyres](https://carrentalgrid.com/rental-options/winter-tires/) and check the terms of each offer.
+
+## Are there motorway tolls in Germany?
+
+Not for cars. ADAC says there is currently no general car toll (Pkw-Maut) in Germany; car tolls apply only to certain tunnels and private roads. The two toll tunnels ADAC lists:
+
+Toll tunnel | Car price (ADAC) |
+
+Herrentunnel, Lübeck | EUR 2.30 per single trip (cars up to 1.30 m front-axle height; price valid since March 2025) |
+
+Warnowtunnel, Rostock | EUR 4.40 from 1 November to 30 April, EUR 5.40 from 1 May to 31 October, or EUR 3.49 with a transmitter or payment card (cars up to 2.60 m high; prices valid since November 2025) |
+
+Tolls start at the border. Austria charges for its motorways with a vignette, and ADAC says the 2027 vignette, valid since 1 December 2026, is sold only in digital form. Its 2027 prices are EUR 9.80 for one day, EUR 13 for ten days, EUR 32.60 for two months and EUR 108.90 for a year, and the one-day and ten-day vignettes are valid immediately, even when bought online. Ask the desk whether your car already has one, and buy it before you reach the first Austrian motorway if not. Our guide to [rental car tolls](https://carrentalgrid.com/guides/rental-car-tolls/) explains how companies bill tolls they pay for you.
+
+## Can you take a German rental car to another country?
+
+Often yes, with permission and a daily fee, but the rules depend on the company, the country and the car. National at Frankfurt Airport publishes its policy:
+
+Where you take the car | National at Frankfurt Airport |
+
+Andorra, Austria, Belgium, Denmark, Finland, France, Gibraltar, Great Britain, Ireland, Liechtenstein, Luxembourg, Monaco, the Netherlands, Northern Italy, Norway, Portugal, Spain, Sweden and Switzerland | Allowed |
+
+Croatia, the Czech Republic, Hungary, Poland, San Marino, Slovakia, Slovenia, Southern Italy and the Vatican | Allowed, except for Audi, BMW, Mercedes, VW, Land Rover and Jaguar cars |
+
+Any country, in a Luxury Elite Electric car | Not allowed |
+
+Fee | EUR 6.24 per rental day at airport and rail locations (EUR 5 elsewhere), charged for 10 days at most |
+
+You must tell the branch you plan to leave Germany and get its authorisation. Name every country on the trip, and check that the permission is written on your agreement. Our guide to [cross-border car rental](https://carrentalgrid.com/guides/cross-border-car-rental/) covers what can go wrong without it.
+
+## German road rules that catch visitors out
+
+- Alcohol. Your Europe gives the general limit as 0.5 mg/ml in blood (0.25 mg/l in breath), with a total ban for novice drivers and drivers under 21.
+
+- Phones. Your Europe says you may use a phone while driving only with a hands-free set.
+
+- Speed camera warnings. ADAC says every automated warning of speed cameras is banned in Germany: radar detectors, sat-navs that show speed cameras and phone apps, and it names Google Maps as an example. Following a court ruling it cites, this also applies when a passenger runs the app. The fine is EUR 75 and one point.
+
+- Equipment. Your Europe lists a first-aid kit, a warning triangle and a reflective vest as required car equipment. Check that all three are in the rental car before you drive off.
+
+- Children. Seat belts and child restraints are mandatory. Book a child seat with the car, or read our guide to [renting a car with children](https://carrentalgrid.com/guides/renting-a-car-with-children/).
+
+## If you break down or have an accident
+
+In an emergency, call 112, the free European emergency number, which works from mobile phones; in Germany, the police can also be reached on 110. For a breakdown, use the assistance number in your rental documents and follow the company's instructions. Our guides on [what to do if your rental car breaks down](https://carrentalgrid.com/guides/what-to-do-if-your-rental-car-breaks-down/) and [what to do after an accident](https://carrentalgrid.com/guides/what-to-do-after-a-rental-car-accident/) walk through the steps, including the photos and reports the company will ask for.
+
+## One-way rentals within Germany
+
+Collecting in Frankfurt and returning in Berlin or Munich is a one-way rental. National at Frankfurt Airport charges a one-way fee whenever the car is returned somewhere else; the amount depends on the car category, the location and the pick-up date, and is shown when you book. If you return the car to a different place from the one on your agreement without having booked it, National charges an unplanned one-way fee of EUR 100. See our [one-way rental guide](https://carrentalgrid.com/guides/one-way-car-rental-guide/) for how drop fees work.
+
+## Worked example: a week from Frankfurt Airport with a day in Austria
+
+A 23-year-old renting a Compact car for seven days from National at Frankfurt Airport, with a drive into the Austrian Alps on one day, pays these extras on top of the rental price (published rates, December 2026):
+
+Item | Cost | Source |
+
+Young driver charge (airport rate) | 7 x EUR 29.99 = EUR 209.93 | National at Frankfurt Airport |
+
+Cross-border fee (airport rate) | 7 x EUR 6.24 = EUR 43.68 | National at Frankfurt Airport |
+
+Austrian 10-day digital vignette (2027) | EUR 13.00 | ADAC |
+
+Total extras | EUR 266.61 | |
+
+On top of that, National takes the EUR 250 security deposit plus the estimated cost of the hire at pick-up, and National's cross-border fee is charged per rental day, so we have counted all seven days. A driver aged 25 or over pays EUR 56.68 of these extras (cross-border fee plus vignette). Your own quote will differ, so use this as a checklist of lines to look for, not as a price.
+
+## Common mistakes to avoid
+
+- Treating 130 km/h as optional in every sense. It is not a fine, but it can make you partly liable after a crash.
+
+- Driving into a city centre without checking the sticker. Look for the green Umweltplakette on the windscreen before you enter a low-emission zone.
+
+- Accepting summer tyres in snow. You can refuse the car; ask for one with Alpine-symbol tyres.
+
+- Using a speed camera app. It is banned, even on a passenger's phone.
+
+- Crossing a border without permission. Get it on the agreement first, and check whether your car brand is excluded for the country you plan to visit.
+
+- Forgetting the Austrian vignette. It is now digital only: buy it before the first Austrian motorway.
+
+Ready to book? Compare offers at [Frankfurt](https://carrentalgrid.com/airport-car-rental/fra/), [Munich](https://carrentalgrid.com/airport-car-rental/muc/) or [Berlin](https://carrentalgrid.com/airport-car-rental/ber/) airports, or see every pick-up on our [car rental in Germany](https://carrentalgrid.com/car-rental/germany/) page.
+
+## Frequently asked questions
+
+**Do I need an international driving permit to rent a car in Germany?**
+
+Not with an EU or EEA licence. ADAC says other licences generally need a translation, and that with an international driving permit no translation is needed. National at Frankfurt Airport requires one for licences in non-Latin scripts such as Cyrillic, Japanese or Arabic. UK visitors can drive on a UK photocard licence for up to 6 months, according to the UK government.
+
+**What is the minimum age to rent a car in Germany?**
+
+It depends on the company. National at Frankfurt Airport rents from 21, limits drivers aged 21 to 24 to smaller car groups and SUVs, and charges them EUR 29.99 a day at airport and rail locations.
+
+**Can I rent a car in Germany with a debit card?**
+
+At some desks. National at Frankfurt Airport accepts major debit and credit cards, but Full Size, Premium, Large People Carrier, Large SUV and Luxury Elite Electric cars must be paid by credit card, and prepaid cards and cash are not accepted.
+
+**Is there a speed limit on the German Autobahn?**
+
+Where no limit is signed, the advisory speed is 130 km/h. Exceeding it is not an offence in itself, but ADAC says you can be held at least 20 percent liable for a crash caused by another driver if it would have been avoided at 130 km/h. Where a limit is signed, that limit applies.
+
+**Does a rental car in Germany need an emissions sticker?**
+
+To enter one of Germany's 36 low-emission zones, yes: ADAC says all of them require the green sticker, and foreign drivers caught without one risk a EUR 100 fine. Cars with an electric (E) plate have not needed a sticker since 1 October 2026. Check the windscreen at pick-up.
+
+**Are winter tyres mandatory in Germany?**
+
+Only in winter conditions such as black ice, snow, slush or frost, when you need winter tyres with the Alpine symbol on all four wheels. ADAC says a rental company that hands over a car on summer tyres in those conditions breaches its duty, and you can refuse the car.
+
+**Do I pay tolls driving a rental car in Germany?**
+
+Not on motorways: ADAC says there is currently no general car toll. You pay only on a few tunnels, such as the Herrentunnel in Lübeck (EUR 2.30) and the Warnowtunnel in Rostock. Austria, next door, requires a digital vignette.
+
+## Sources
+
+Every rule, fee and figure in this guide comes from these pages. Fines, tolls and rental terms change: check the rental conditions of your own offer before you book.
+
+- [ADAC, driving in Germany on a foreign licence without residence (EU/EEA licences need no translation or IDP; other licences need a translation or an IDP; exempt countries; no nationwide rule for English-language licences), dated 31 August 2026, checked 18 December 2026](https://www.adac.de/verkehr/rund-um-den-fuehrerschein/auslaendische-fuehrerscheine/aufenthalt/)
+- [UK Foreign, Commonwealth and Development Office, Germany travel advice, safety and security (UK photocard licence for up to 6 months; 1968 IDP for longer stays), checked 18 December 2026](https://www.gov.uk/foreign-travel-advice/germany/safety-and-security)
+- [National Car Rental, Frankfurt Airport location policies (minimum age 21, young driver charge EUR 29.99 a day, licence and IDP rules, accepted cards, EUR 250 deposit, additional driver EUR 12.59 a day, cross-border countries and fee EUR 6.24 a day for up to 10 days, one-way fees), checked 18 December 2026](https://www.nationalcar.com/en/car-rental-locations/de/frankfurt-airport-g3nl.html)
+- [ADAC, the 130 km/h advisory speed (a recommendation, not an offence; partial liability of at least 20 percent after an avoidable crash), dated 21 May 2026, checked 18 December 2026](https://www.adac.de/verkehr/recht/verkehrsvorschriften-deutschland/richtgeschwindigkeit)
+- [European Commission, Your Europe, road rules and safety in Germany (speed limits 50, 100 and 130 km/h recommended; alcohol limits; hands-free phones; required equipment; child restraints), last checked by the Commission 1 July 2025, checked 18 December 2026](https://europa.eu/youreurope/citizens/travel/driving-abroad/road-rules-and-safety/germany/index_en.htm)
+- [Wikipedia, Autobahn (70.4 percent of the network with only the advisory limit in 2015; access for vehicles faster than 60 km/h; keep right when the lane is free), checked 18 December 2026](https://en.wikipedia.org/wiki/Autobahn)
+- [ADAC, emergency corridor (Rettungsgasse): when and how to form it, hard shoulder, fines, points and driving bans, dated 7 May 2026, checked 18 December 2026](https://www.adac.de/verkehr/recht/verkehrsvorschriften-deutschland/rettungsgasse)
+- [ADAC, emissions stickers and low-emission zones (36 zones, green sticker, EUR 100 fine, foreign-registered cars included, E plates exempt since 1 October 2026), dated 13 October 2026, checked 18 December 2026](https://www.adac.de/verkehr/tanken-kraftstoff-antrieb/fahrverbote-umweltzonen/umweltplaketten/)
+- [ADAC, winter tyre rule in Germany (situational rule, Alpine symbol, tread depth, fines, duties of rental companies), dated 8 October 2026, checked 18 December 2026](https://www.adac.de/rund-ums-fahrzeug/reifen/sicherheit/winterreifenpflicht-deutschland/)
+- [ADAC, tolls in Germany (no general car toll; Herrentunnel and Warnowtunnel car prices), checked 18 December 2026](https://www.adac.de/reise-freizeit/maut-vignette/deutschland)
+- [ADAC, buying vignettes (Austrian 2027 vignette digital only, valid since 1 December 2026; prices EUR 9.80, 13, 32.60 and 108.90), dated 8 December 2026, checked 18 December 2026](https://www.adac.de/der-adac/ueber-uns-se/aktuelles/vignetten-kaufen/)
+- [ADAC, radar detectors and speed camera apps (banned in Germany, including on a passenger's phone; EUR 75 fine and one point), dated 9 July 2026, checked 18 December 2026](https://www.adac.de/verkehr/recht/verkehrsvorschriften-deutschland/radarwarner)
+- [Wikipedia, 112 emergency telephone number (free of charge in the EU; Germany alongside 110 for police), checked 18 December 2026](https://en.wikipedia.org/wiki/112_(emergency_telephone_number))
+
+## Good for
+
+-
+
+Touring between Frankfurt, Munich and Berlin
+
+-
+
+Alpine drives in Bavaria, with an Austrian day trip
+
+-
+
+One-way trips across the country
+
+## Check before you book
+
+-
+
+Young driver and cross-border fees per day
+
+-
+
+A green emissions sticker on the windscreen
+
+-
+
+Alpine-symbol winter tyres for a winter trip
+
+-
+
+Cross-border permission on the agreement
 
 General guidance. Exact amounts, rules and exclusions are set by each rental company and shown in the terms of the offer you choose.
 
