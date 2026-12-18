@@ -4,6 +4,7 @@
 {
   "name": "carrentalgrid",
   "main": "worker/worker.js",
+  "rules": [{ "type": "Text", "globs": ["**/*.css"], "fallthrough": true }],
   "compatibility_date": "2026-11-01",
   "workers_dev": false,
   "preview_urls": false,
