@@ -3965,7 +3965,7 @@ For a week, the young driver charge alone comes to EUR 209.93 at the airport rat
 
 Card and deposit rules matter more than the car. These are National at Frankfurt Airport's published terms:
 
-- Cards accepted. Major debit and credit cards from Maestro, VPAY, Visa Electron, Visa and Mastercard. Prepaid cards, cash, cheques, Diners Club and Discover are not accepted.
+- Cards accepted. Major debit and credit cards from Maestro, VPAY, Visa Electron, Visa, Mastercard or American Express. Prepaid cards, cash, cheques, Diners Club and Discover are not accepted.
 
 - Credit card only for bigger cars. Full Size, Premium, Large People Carrier, Large SUV and Luxury Elite Electric cars must be paid by credit card.
 
@@ -3974,6 +3974,8 @@ Card and deposit rules matter more than the car. These are National at Frankfurt
 - Additional driver. EUR 12.59 a day at airport and rail locations, with no maximum (EUR 10 a day elsewhere).
 
 That is one company at one airport, on the day we checked. Other companies set their own deposits, card rules and excess, so read those lines in your own offer before you pay. Our guides to [rental deposits](https://carrentalgrid.com/guides/how-car-rental-deposits-work/) and [renting with a debit card](https://carrentalgrid.com/guides/how-to-rent-with-a-debit-card/) explain what to look for.
+
+Check the excess too: it is the amount you can be charged if the car is damaged or stolen, and it is set by the cover in your offer. Our guides to [how car rental insurance works](https://carrentalgrid.com/guides/how-car-rental-insurance-works/) and [whether excess insurance is worth it](https://carrentalgrid.com/guides/is-rental-car-excess-insurance-worth-it/) explain the options before you reach the desk.
 
 ## Is there really no speed limit on the Autobahn?
 
@@ -4017,7 +4019,7 @@ Driving through the corridor without being entitled to | EUR 240; up to EUR 320 
 
 ## Do you need an emissions sticker (Umweltplakette)?
 
-To drive into a low-emission zone (Umweltzone), yes. ADAC counts 36 of these zones in German city centres, and all of them admit only cars with the green sticker on the windscreen. The ban also applies to cars registered abroad, and ADAC says foreign drivers caught in a zone without a sticker risk a EUR 100 fine. Since 1 October 2026, cars with an electric (E) number plate no longer need a sticker.
+To drive into a low-emission zone (Umweltzone), yes. ADAC says Germany has 36 of these inner-city zones, and that all of them may be entered only with the green sticker on the windscreen. The ban also applies to cars registered abroad, and ADAC says foreign drivers caught in a zone without a sticker risk a EUR 100 fine. Since 1 October 2026, cars with an electric (E) number plate no longer need a sticker.
 
 A car rented in Germany is registered there, so check at pick-up that a green sticker is on the windscreen (or that the car has an E plate) before you drive into a city centre. ADAC says the full list of zones is on the map of the German Environment Agency (Umweltbundesamt), and that the towns themselves are responsible for keeping that information current.
 
@@ -4093,11 +4095,11 @@ Young driver charge (airport rate) | 7 x EUR 29.99 = EUR 209.93 | National at Fr
 
 Cross-border fee (airport rate) | 7 x EUR 6.24 = EUR 43.68 | National at Frankfurt Airport |
 
-Austrian 10-day digital vignette (2027) | EUR 13.00 | ADAC |
+Austrian 1-day digital vignette (2027) | EUR 9.80 | ADAC |
 
-Total extras | EUR 266.61 | |
+Total extras | EUR 263.41 | |
 
-On top of that, National takes the EUR 250 security deposit plus the estimated cost of the hire at pick-up, and National's cross-border fee is charged per rental day, so we have counted all seven days. A driver aged 25 or over pays EUR 56.68 of these extras (cross-border fee plus vignette). Your own quote will differ, so use this as a checklist of lines to look for, not as a price.
+On top of that, National takes the EUR 250 security deposit plus the estimated cost of the hire at pick-up, and National's cross-border fee is charged per rental day, so we have counted all seven days. A driver aged 25 or over pays EUR 53.48 of these extras (cross-border fee plus vignette). Your own quote will differ, so use this as a checklist of lines to look for, not as a price.
 
 ## Common mistakes to avoid
 
