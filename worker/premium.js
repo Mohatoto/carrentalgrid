@@ -98,6 +98,22 @@ const renamesFor = (path) => {
 const CARD_EXTRA = { '/car-types/': 'carconvertible' };
 
 // Real road and driving photos used when a page would otherwise show the same card photo twice.
+// One entity for search engines and AI answers: every CarRentalGrid Organization and the WebSite share an @id.
+const ORG_ID = 'https://carrentalgrid.com/#organization';
+function linkEntities(s) {
+  if (!s.includes('CarRentalGrid')) return s;
+  let o;
+  try { o = JSON.parse(s); } catch { return s; }
+  const walk = (x) => {
+    if (Array.isArray(x)) { x.forEach(walk); return; }
+    if (!x || typeof x !== 'object') return;
+    if (x['@type'] === 'Organization' && x.name === 'CarRentalGrid' && !x['@id']) x['@id'] = ORG_ID;
+    if (x['@type'] === 'WebSite' && x.url === 'https://carrentalgrid.com/') { x['@id'] = 'https://carrentalgrid.com/#website'; if (!x.publisher) x.publisher = { '@id': ORG_ID }; }
+    for (const k in x) if (k !== '@context') walk(x[k]);
+  };
+  walk(o);
+  return JSON.stringify(o).replace(/</g, '\\u003c');
+}
 // v15: calculators, help and policy pages read better without a stock photo behind the title.
 const PLAIN_HERO_RE = /^\/(tools\/[^/]+|help|accessibility|affiliate-disclosure|cookies|photo-credits|privacy|terms|corrections-policy|editorial-policy|methodology|contact)\/$/;
 // v15: hub pages that all used the same hero photo now each have their own.
@@ -323,6 +339,7 @@ export function premiumize(res, loadCss, path) {
               s = JSON.stringify({ '@context': 'https://schema.org', '@type': 'ImageObject', contentUrl: o.contentUrl, name: PHOTO_SWAPS[sm[1]].alt });
             } catch {}
           }
+          s = linkEntities(s);
           t.replace(s, { html: true });
           ld = null;
         }
