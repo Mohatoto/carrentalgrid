@@ -1,0 +1,2 @@
+/* ---------- v17 (2026-12-19): speed. Sections far below the fold skip layout and paint until they come near the viewport ---------- */
+.scroll-mt-36~.scroll-mt-36,section.section~section~section,body footer{content-visibility:auto;contain-intrinsic-size:auto 900px}
