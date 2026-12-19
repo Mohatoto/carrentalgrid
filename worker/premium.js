@@ -97,6 +97,19 @@ const renamesFor = (path) => {
 const CARD_EXTRA = { '/car-types/': 'carconvertible' };
 
 // Real road and driving photos used when a page would otherwise show the same card photo twice.
+// v15: calculators, help and policy pages read better without a stock photo behind the title.
+const PLAIN_HERO_RE = /^\/(tools\/[^/]+|help|accessibility|affiliate-disclosure|cookies|photo-credits|privacy|terms|corrections-policy|editorial-policy|methodology|contact)\/$/;
+// v15: hub pages that all used the same hero photo now each have their own.
+const HERO_BY_PATH = {
+  '/tools/': { key: 'dashhighway' },
+  '/compare/': { key: 'stelvio', alt: 'The hairpin bends of the Stelvio Pass in the Italian Alps' },
+  '/car-rental/north-america/': { key: 'coast', alt: 'The Big Sur coast seen from the Old Coast Road, California' },
+  '/countries/': { key: 'peloponnese', alt: 'A quiet road through the hills of the Peloponnese, Greece' },
+  '/regions/': { key: 'alpineroad', alt: 'A mountain road winding through the Alps' },
+  '/glossary/': { key: 'headlightrain', alt: 'Car headlights with raindrops on a rainy evening in the city' },
+  '/rental-options/': { key: 'eveningdrive', alt: 'A car on an evening drive' },
+  '/how-it-works/': { key: 'mercedeswheel', alt: 'Hands on the steering wheel on an open road' },
+};
 const ALT_PHOTOS = ['coast', 'oceanroad', 'valdorcia', 'peloponnese', 'stelvio', 'glencoe', 'skyroad', 'querenca', 'ronda', 'dades', 'alpineroad', 'icelandroad', 'eveningdrive', 'dashhighway'];
 
 const SWAP_KEYS = Object.keys(PHOTO_SWAPS);
@@ -138,6 +151,9 @@ export function premiumize(res, loadCss, path) {
   const typeIndex = /^\/(insurance|compare)\/$/.test(path || '');
   // v14: on the blog the archive sections are a text index; only the latest articles keep their photos.
   const blogIndex = path === '/blog/';
+  // v15: utility and policy pages get a quiet photo-less hero; hubs that shared one photo get their own.
+  const plainHero = PLAIN_HERO_RE.test(path || '');
+  const heroSwap = HERO_BY_PATH[path];
   const out = new HTMLRewriter()
     .on('link[rel="stylesheet"][href^="/_astro/"]', {
       async element(el) {
@@ -259,6 +275,25 @@ export function premiumize(res, loadCss, path) {
         if (sw) el.setAttribute('alt', sw.alt);
         const ss = el.getAttribute('srcset');
         if (ss && !ss.includes('-500.jpg')) el.setAttribute('srcset', '/img/' + m[1] + '-500.jpg 500w, ' + ss);
+      },
+    })
+    .on('img[fetchpriority="high"][class*="-z-10"]', {
+      element(el) {
+        if (plainHero) { el.remove(); return; }
+        if (!heroSwap) return;
+        const k = rk(heroSwap.key);
+        el.setAttribute('src', '/img/' + k + '-1280.jpg');
+        el.setAttribute('srcset', [500, 960, 1280, 1920, 3840].map((w) => '/img/' + k + '-' + w + '.jpg ' + w + 'w').join(', '));
+        el.setAttribute('alt', (PHOTO_SWAPS[heroSwap.key] || R[heroSwap.key] || heroSwap).alt);
+      },
+    })
+    .on('link[rel="preload"][as="image"]', {
+      element(el) {
+        if (plainHero) { el.remove(); return; }
+        if (!heroSwap) return;
+        const k = rk(heroSwap.key);
+        el.setAttribute('href', '/img/' + k + '-960.jpg');
+        el.setAttribute('imagesrcset', [500, 960, 1280, 1920, 3840].map((w) => '/img/' + k + '-' + w + '.jpg ' + w + 'w').join(', '));
       },
     })
     .on('meta[property="og:image"], meta[name="twitter:image"]', { element(el) { const c = el.getAttribute('content') || ''; const m = c.match(/\/img\/([a-z]+)-\d+\.jpg$/); if (m && R[m[1]]) el.setAttribute('content', renameUrls(c)); if (el.getAttribute('name')) return; ogOrig = m ? m[1] : null; ogKey = m ? rk(m[1]) : null; if (ogKey) used.add(ogKey); ogSwap = m && PHOTO_SWAPS[m[1]] ? PHOTO_SWAPS[m[1]] : m && R[m[1]] ? R[m[1]] : null; } })

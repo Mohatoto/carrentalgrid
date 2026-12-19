@@ -21,3 +21,5 @@ a.card.idx-row > span > span:first-child{font-family:var(--serif)!important;font
 a.card.idx-row > span > span:nth-child(2){display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;margin-top:10px!important}
 a.card.idx-row:hover{border-top-color:var(--ink,#0b0c0e)!important}
 a.card.idx-row:hover > span > span:first-child{color:#8a6a3c}
+/* ---------- v15 (2026-12-19): quiet photo-less hero for calculators, help and policy pages ---------- */
+main > section.bg-navy:first-child:not(:has(img)){background-color:#0d0f13!important;background-image:radial-gradient(1000px 520px at 82% 0%,rgba(184,148,92,.26),transparent 62%),radial-gradient(700px 380px at -6% 120%,rgba(120,140,170,.10),transparent 60%)!important}
