@@ -7,9 +7,10 @@
 import PREMIUM_CSS_TEXT from './premium.css';
 import { MESH_PHOTOS, CARD_PHOTOS, READ_MIN } from './premium-data.js';
 import PREMIUM_V6_CSS from './premium-v6.css';
+import PREMIUM_V10_CSS from './premium-v10.css';
 import { FONT_FILES } from './premium-fonts.js';
 
-export const PREMIUM_VERSION = 'p6';
+export const PREMIUM_VERSION = 'p10';
 export const PREMIUM_CSS_PATH = '/_astro/premium.' + PREMIUM_VERSION + '.css';
 
 // Generic stock photos replaced by real scenes from Pexels (free licence, no attribution required).
@@ -71,6 +72,10 @@ export const PHOTO_RENAMES = {
   taxi: { key: 'nyctaxi', src: 'pexels:5834954', alt: 'A yellow taxi on a city street at night' },
   towtruck: { key: 'flatbedtow', src: 'pexels:17429097', alt: 'A recovery driver loading a pickup onto a flatbed tow truck' },
   wallet: { key: 'walletcards', src: 'pexels:7085769', alt: 'Hands taking a bank card out of a leather wallet' },
+  // v10: the most over-used stock landscapes (Bixby Bridge, Monument Valley) replaced by less familiar real roads.
+  bixby: { key: 'dadesgorge', src: '9/98/The_zigzagging_road_of_the_Dades_Gorge_in_southern_Morocco.jpg', alt: 'The zigzag road climbing out of the Dades Gorge in southern Morocco' },
+  monumentroad: { key: 'glencoemoor', src: 'pexels:20309515', alt: 'A straight road across the moorland of Glencoe in the Scottish Highlands' },
+  sunriseroad: { key: 'atlanticroad', src: 'c/cb/Atlanterhavsvegen_Atlantic_Road_Utheim_M%C3%B8re_og_Rosmdal_NORWAY_2022-07-28_Drone_photo_by_Martin_Schmitt_Flickr_Some_rights_reserved_53357738739_79353e3dae_o.jpg', alt: 'The Atlantic Road crossing small islands on the coast of Norway' },
   rentalreturn: { key: 'glasshall', src: '1/1d/Airport_hall_interior_%28Unsplash%29.jpg', alt: 'The glass-roofed departures hall of an airport terminal' },
 };
 // Renames that apply everywhere except on pages about the photo's own place (the Málaga terminal photo stays
@@ -88,7 +93,7 @@ const renamesFor = (path) => {
 const CARD_EXTRA = { '/car-types/': 'carconvertible' };
 
 // Real road and driving photos used when a page would otherwise show the same card photo twice.
-const ALT_PHOTOS = ['coast', 'oceanroad', 'valdorcia', 'peloponnese', 'stelvio', 'glencoe', 'skyroad', 'sunriseroad', 'bigsur', 'highway', 'querenca', 'ronda', 'dades', 'alpineroad', 'icelandroad', 'monumentroad', 'eveningdrive', 'dashhighway'];
+const ALT_PHOTOS = ['coast', 'oceanroad', 'valdorcia', 'peloponnese', 'stelvio', 'glencoe', 'skyroad', 'querenca', 'ronda', 'dades', 'alpineroad', 'icelandroad', 'eveningdrive', 'dashhighway'];
 
 const SWAP_KEYS = Object.keys(PHOTO_SWAPS);
 const SWAP_URL_RE = new RegExp('/img/(' + SWAP_KEYS.join('|') + ')-\\d+\\.jpg');
@@ -98,7 +103,7 @@ const IMG_RE = /^\/img\/([a-z]+)-(\d+)\.jpg$/;
 // and gives the sticky header a shadow once the page scrolls.
 const HEAD_SCRIPT = `<script>(function(){var d=document.documentElement;d.classList.add('js');function done(i){i.classList.add('in');var p=i.parentElement;if(p)p.classList.remove('ph')}function prep(){var a=document.querySelectorAll('main img[loading="lazy"]');for(var k=0;k<a.length;k++){var i=a[k];if(i.complete&&i.naturalWidth)continue;i.classList.add('fade');var p=i.parentElement;if(p&&/^(SPAN|DIV|FIGURE|A|LI)$/.test(p.tagName)&&!/bg-navy|bg-\\[#0|mesh/.test(p.className))p.classList.add('ph');i.addEventListener('load',function(){done(this)},{once:true});i.addEventListener('error',function(){done(this)},{once:true});}setTimeout(function(){var f=document.querySelectorAll('img.fade:not(.in)');for(var k=0;k<f.length;k++)if(f[k].complete)done(f[k])},4000);reveal()}function reveal(){if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;var sel='main [data-reveal],main .h2,main section > .wrap > p,main h2 + p,main .prose-crg figure,main .grid > li:not([data-reveal]),main .grid > article,main .grid > a';var els=document.querySelectorAll(sel),vh=innerHeight,list=[];for(var k=0;k<els.length;k++){var e=els[k];if(e.closest('form,.mm-panel,.menu-panel,header,footer')||e.closest('.rv'))continue;if(e.getBoundingClientRect().top<vh*0.92)continue;e.classList.add('rv');list.push(e)}var io=new IntersectionObserver(function(en){var t=0;for(var k=0;k<en.length;k++){var x=en[k];if(!x.isIntersecting)continue;var e=x.target;if(!e.style.getPropertyValue('--d'))e.style.setProperty('--d',(t++%6)*70+'ms');e.classList.add('rv-in');io.unobserve(e)}},{rootMargin:'0px 0px -6% 0px',threshold:0.04});for(var k=0;k<list.length;k++)io.observe(list[k]);setTimeout(function(){for(var k=0;k<list.length;k++)if(list[k].getBoundingClientRect().top<innerHeight)list[k].classList.add('rv-in')},2500)}if(document.readyState!=='loading')prep();else document.addEventListener('DOMContentLoaded',prep);var s=-1;function sc(){var y=window.scrollY>4?1:0;if(y!==s){s=y;d.classList.toggle('is-scrolled',!!y)}}addEventListener('scroll',sc,{passive:true});sc();})();</script>`;
 
-export const PREMIUM_CSS = PREMIUM_CSS_TEXT + '\n' + PREMIUM_V6_CSS;
+export const PREMIUM_CSS = PREMIUM_CSS_TEXT + '\n' + PREMIUM_V6_CSS + '\n' + PREMIUM_V10_CSS;
 
 // Extra /img keys: real photos for the cards that used to show a letter-code placeholder.
 export const EXTRA_ALLOW = Object.fromEntries([...Object.values(MESH_PHOTOS).filter((v) => v.src).map((v) => [v.key, v.src]), ...Object.values(ALL_RENAMES).map((v) => [v.key, v.src])]);

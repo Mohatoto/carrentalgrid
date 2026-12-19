@@ -1,0 +1,25 @@
+/* ---------- v10 (2026-12-19): one house look for every photo, finer type and details ---------- */
+/* Every content photo gets the same warm, slightly muted grade on top of the edge grade, so photos from
+   different sources read as one commissioned set. Logos, icons and SVGs are untouched. */
+img[src^="/img/"],img[srcset*="/img/"]{filter:sepia(.07) saturate(.95) contrast(1.02)}
+:is(main > section.bg-navy:first-child,main > div[class*="_.wrap]:pb-40"] > section.bg-navy:first-child,html:not(.has-q) main > div.search-hero > section.bg-navy:first-child) > img:first-child{filter:sepia(.08) saturate(.9) contrast(1.05)}
+/* Fine film grain over photo heroes */
+:is(main > section.bg-navy:first-child,main > div[class*="_.wrap]:pb-40"] > section.bg-navy:first-child,html:not(.has-q) main > div.search-hero > section.bg-navy:first-child)::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.16;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .5 0 0 0 0 .5 0 0 0 .9 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+/* Typography: balanced headlines, tidy paragraphs, proper figures */
+h1,h2,h3,.h2{text-wrap:balance}
+main p,main li{text-wrap:pretty}
+body{font-feature-settings:"ss01","cv11";-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility}
+:is(.tabular,[class*="tabular"],td,th,output){font-variant-numeric:tabular-nums}
+::selection{background:rgba(196,164,112,.32);color:inherit}
+/* Calm, consistent focus ring for keyboard users only */
+:focus{outline:none}
+:focus-visible{outline:2px solid #b8945c!important;outline-offset:3px!important;border-radius:8px}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* Buttons: tactile press */
+.btn:active,a.btn-accent:active,button[type="submit"]:active{transform:translateY(1px) scale(.985)!important;transition-duration:.08s!important}
+/* Inline links in long text: refined underline */
+.prose-crg a:not(.btn),main article p a:not(.btn){text-decoration-thickness:1px;text-underline-offset:.22em;text-decoration-color:rgba(184,148,92,.6);transition:text-decoration-color .25s,color .25s}
+.prose-crg a:not(.btn):hover,main article p a:not(.btn):hover{text-decoration-color:currentColor}
+/* Scrollbar in keeping with the palette */
+html{scrollbar-color:rgba(20,22,26,.28) transparent}
