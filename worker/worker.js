@@ -491,7 +491,9 @@ export default {
       const px = path.startsWith('pexels:') ? path.slice(7) : null;
       // Pexels sizes up to 1280px are sent as WebP (about 60% lighter); 1920px+ stay JPEG for social previews.
       const pxUrl = (width) => 'https://images.pexels.com/photos/' + px + '/pexels-photo-' + px + '.jpeg?auto=compress&cs=tinysrgb&fit=max&w=' + width + (width <= 1280 ? '&fm=webp' : '');
-      const upstream = px ? pxUrl(w) : 'https://upload.wikimedia.org/wikipedia/commons/thumb/' + path + '/' + w + 'px-' + file;
+      // "gh:<name>" keys are CarRentalGrid's own photos in media/ of the public repo, stored at 500-1920px.
+      const gh = path.startsWith('gh:') ? path.slice(3) : null;
+      const upstream = gh ? 'https://raw.githubusercontent.com/Mohatoto/carrentalgrid/main/media/' + gh + '-' + Math.min(w, 1920) + '.jpg' : px ? pxUrl(w) : 'https://upload.wikimedia.org/wikipedia/commons/thumb/' + path + '/' + w + 'px-' + file;
       const opts = { headers: { 'User-Agent': UA }, cf: { cacheEverything: true, cacheTtlByStatus: { '200-299': 31536000, '300-599': 0 } } };
       let up = await fetch(upstream, opts);
       const bad = (r) => !r.ok || !(r.headers.get('content-type') || '').startsWith('image/');

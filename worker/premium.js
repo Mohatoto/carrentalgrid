@@ -47,8 +47,9 @@ export const PHOTO_RENAMES = {
   evplug: { key: 'teslagrass', src: '3/38/Nashua%2C_United_States_%28Unsplash%29.jpg', alt: 'A white Tesla electric car parked beside a lawn' },
   marrakech: { key: 'koutoubiaroof', src: 'pexels:36871970', alt: 'The Koutoubia minaret above the rooftops of Marrakech in the evening light' },
   // v7: destination and hero photos move from amateur Wikimedia shots to professional photography (Pexels licence).
-  hero: { key: 'cliffroad', src: 'pexels:10828941', alt: 'A coastal road curving along the cliffs above the sea in Mallorca, seen from the air' },
-  malaga: { key: 'malagadusk', src: 'pexels:12876971', alt: 'Málaga at sunset from above: the port, the bullring and the mountains behind' },
+  // v11: original photography made for CarRentalGrid (media/ in this repo, served via the gh: source).
+  hero: { key: 'cghero', src: 'gh:cghero', alt: 'A dark hatchback on a cliff road high above the Mediterranean, seen from the air' },
+  malaga: { key: 'cgmalaga', src: 'gh:cgmalaga', alt: 'A white city car on the palm-lined seafront in Málaga, with the old fortress on the hill behind' },
   mallorca: { key: 'formentor', src: 'pexels:35993134', alt: 'The road to the Cap de Formentor lighthouse on the cliffs of northern Mallorca' },
   headlightrain: { key: 'headlightdark', src: 'pexels:19292944', alt: 'The LED headlight of a dark car glowing at night' },
   faroarch: { key: 'algarvecove', src: 'pexels:20405922', alt: 'Golden cliffs and turquoise water on the Algarve coast' },
