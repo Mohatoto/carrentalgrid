@@ -189,3 +189,37 @@ footer p em{font-style:italic;color:var(--champagne-soft)}
 .btn::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.18) 50%,transparent 70%);transform:translateX(-120%);transition:transform .9s var(--ease-out)}
 .btn:hover::before{transform:translateX(120%)}
 @media (prefers-reduced-motion:reduce){.hdr-hide .site-header{transform:none}.rv img{transform:none!important}main > section.bg-navy:first-child h1 em,.hero-kicker{animation:none}}
+
+/* ---------- v8: inner pages ---------- */
+/* Taller, editorial heroes on every inner page; the headline sits low over the photo */
+main > section.bg-navy:first-child:not(:has(h1[class*="lg:text-[84px]"])){min-height:clamp(440px,64vh,700px);display:flex;flex-direction:column;justify-content:flex-end}
+main > section.bg-navy:first-child:not(:has(h1[class*="lg:text-[84px]"])) > .wrap{width:100%}
+main > section.bg-navy:first-child:not(:has(h1[class*="lg:text-[84px]"])):not(:has(+ section[class*="z-10 -mt-"])) > .wrap{padding-bottom:clamp(48px,7vh,88px)}
+@media (max-width:767px){main > section.bg-navy:first-child:not(:has(h1[class*="lg:text-[84px]"])){min-height:min(72svh,560px)}}
+
+/* Editorial card grids: photo, small caps meta, serif title, no repeated "Read more" */
+a.card.has-media{background:transparent!important;box-shadow:none!important;padding:0!important;border-radius:0!important;overflow:visible}
+a.card.has-media .card-media{margin:0 0 20px!important;border-radius:16px!important;aspect-ratio:4/3}
+a.card.has-media:hover{transform:none!important;box-shadow:none!important}
+a.card.has-media > span[class*="text-[12.5px]"]{order:0;margin-bottom:10px!important;font-size:11px!important;letter-spacing:.2em;text-transform:uppercase;color:var(--champagne)!important;font-weight:600!important}
+a.card.has-media > span[class*="text-[20px]"],a.card.has-media > span[class*="text-[22px]"],a.card.has-media > h3{font-family:var(--serif)!important;font-weight:400!important;font-size:clamp(24px,2vw,30px)!important;line-height:1.08!important;letter-spacing:-.01em!important;color:var(--ink)}
+a.card.has-media > span[class*="text-[15px]"]{font-size:15px!important;color:var(--stone)!important;max-width:42ch}
+a.card.has-media > span.link-arrow{display:none!important}
+a.card.has-media > span[class*="text-[20px]"]{background:linear-gradient(currentColor,currentColor) left 96%/0% 1px no-repeat;transition:background-size .6s var(--ease-out);align-self:flex-start}
+a.card.has-media:hover > span[class*="text-[20px]"]{background-size:100% 1px}
+ul.grid:has(> li > a.card.has-media){gap:56px 32px!important}
+
+/* Related-guide card titles */
+main :not(.prose-crg) > h3.mt-3[class*="text-[18px]"],main a > h3[class*="text-[18px]"]{font-family:var(--serif)!important;font-weight:400!important;font-size:24px!important;line-height:1.1!important;letter-spacing:-.008em!important}
+
+/* Destinations at a glance: big serif figures on hairlines instead of boxes */
+nav[aria-label="Browse destinations"]{gap:0!important;border-top:1px solid var(--color-line);border-bottom:1px solid var(--color-line)}
+nav[aria-label="Browse destinations"] > a{border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;transform:none!important;padding:28px 24px 26px!important}
+nav[aria-label="Browse destinations"] > a + a{border-left:1px solid var(--color-line)!important}
+nav[aria-label="Browse destinations"] > a > span:first-child{font-family:var(--serif)!important;font-weight:400!important;font-size:clamp(48px,5vw,72px)!important;line-height:1!important;letter-spacing:-.02em!important}
+nav[aria-label="Browse destinations"] > a > span:last-child{font-size:12px!important;letter-spacing:.18em;text-transform:uppercase;color:var(--stone)!important;margin-top:12px}
+@media (max-width:767px){nav[aria-label="Browse destinations"] > a:nth-child(3){border-left:0!important}nav[aria-label="Browse destinations"] > a:nth-child(n+3){border-top:1px solid var(--color-line)!important}}
+
+/* Sidebars and small panels: quieter */
+aside nav a,.toc a{letter-spacing:-.005em}
+main [class*="rounded-[22px]"][class*="bg-navy"]{border-radius:22px}

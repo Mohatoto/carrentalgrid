@@ -49,6 +49,7 @@ export const PHOTO_RENAMES = {
   hero: { key: 'cliffroad', src: 'pexels:10828941', alt: 'A coastal road curving along the cliffs above the sea in Mallorca, seen from the air' },
   malaga: { key: 'malagadusk', src: 'pexels:12876971', alt: 'Málaga at sunset from above: the port, the bullring and the mountains behind' },
   mallorca: { key: 'formentor', src: 'pexels:35993134', alt: 'The road to the Cap de Formentor lighthouse on the cliffs of northern Mallorca' },
+  headlightrain: { key: 'headlightdark', src: 'pexels:19292944', alt: 'The LED headlight of a dark car glowing at night' },
   faroarch: { key: 'algarvecove', src: 'pexels:20405922', alt: 'Golden cliffs and turquoise water on the Algarve coast' },
   faro: { key: 'algarvecove', src: 'pexels:20405922', alt: 'Golden cliffs and turquoise water on the Algarve coast' },
   rome: { key: 'romecolosseum', src: 'pexels:20399706', alt: 'A cobbled street in Rome leading to the Colosseum' },
