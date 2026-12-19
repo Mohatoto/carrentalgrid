@@ -14,3 +14,14 @@ a.card.idx-card:hover{border-top-color:var(--ink,#0b0c0e)!important}
 @media (hover:none){a.card.idx-card > .link-arrow{opacity:1;transform:none}}
 /* Photo-less heroes (404 and a few others) had no positioning context, so the hero gradient and grain spread over the page */
 :is(main > section.bg-navy:first-child,main > div[class*="_.wrap]:pb-40"] > section.bg-navy:first-child,html:not(.has-q) main > div.search-hero > section.bg-navy:first-child){position:relative;isolation:isolate}
+/* Mobile: the five steps read as one clean column, number beside the text */
+@media (max-width:767px){
+  figure.explainer ol{grid-template-columns:1fr!important}
+  figure.explainer ol > li{display:grid!important;grid-template-columns:54px 1fr;align-items:baseline;padding:20px 0 18px!important}
+  figure.explainer ol > li::before{margin:0!important;font-size:32px!important}
+}
+/* Mobile: the trust line under the search form stacks neatly instead of wrapping mid-phrase */
+@media (max-width:640px){
+  main ul.mt-5.flex.flex-wrap[class*="gap-x-7"]{display:grid!important;gap:9px!important}
+  main ul.mt-5.flex.flex-wrap[class*="gap-x-7"] > li{align-items:center!important;line-height:1.35;letter-spacing:.09em!important;font-size:11.5px!important}
+}
