@@ -23,3 +23,6 @@ a.card.idx-row:hover{border-top-color:var(--ink,#0b0c0e)!important}
 a.card.idx-row:hover > span > span:first-child{color:#8a6a3c}
 /* ---------- v15 (2026-12-19): quiet photo-less hero for calculators, help and policy pages ---------- */
 main > section.bg-navy:first-child:not(.xh-img){background-color:#0d0f13!important;background-image:radial-gradient(1000px 520px at 82% 0%,rgba(184,148,92,.26),transparent 62%),radial-gradient(700px 380px at -6% 120%,rgba(120,140,170,.10),transparent 60%)!important}
+/* ---------- v16 (2026-12-19): champagne type on light backgrounds passes WCAG AA ---------- */
+.eyebrow:not(.on-dark),main a.group > span.mesh.h-14,a.card.has-media > span[class*="text-[12.5px]"],main [class*="text-sky"],main [class*="text-[#0b6e99]" i],main [class*="text-[#38bdf8]" i],section.scroll-mt-36 > ul.grid > li > a[href^="/tools/"]::before{color:#86683b!important}
+a.card.idx-card::before,figure.explainer ol > li::before{color:#a07f4c}
