@@ -142,7 +142,7 @@ a.card:hover .card-media img{transform:scale(1.05)}
 @keyframes crg-sheen{0%{background-position:120% 0}100%{background-position:-20% 0}}
 img.fade{opacity:0;transition:opacity .7s var(--ease),transform 1.4s var(--ease-out)!important}
 img.fade.in{opacity:1}
-.ph{background-color:#ebe8e2;background-image:linear-gradient(100deg,rgba(255,255,255,0) 30%,rgba(255,255,255,.5) 50%,rgba(255,255,255,0) 70%);background-size:220% 100%;animation:crg-sheen 1.5s linear 3}
+.ph{background-color:#ebe8e2}
 
 /* ---------- Heroes ---------- */
 :is(main > section.bg-navy:first-child,main > div[class*="_.wrap]:pb-40"] > section.bg-navy:first-child,html:not(.has-q) main > div.search-hero > section.bg-navy:first-child){background:#0c0e12}
@@ -228,7 +228,7 @@ footer p[class*="text-[26px]"]{font-size:clamp(28px,3.4vw,44px)!important}
 
 /* ---------- Reveal on scroll ---------- */
 [data-reveal]{transform:none;opacity:1}
-.js .rv{opacity:0;transform:translate3d(0,22px,0);transition:opacity .9s var(--ease-out),transform 1.1s var(--ease-out);transition-delay:var(--d,0ms)}
+.js .rv{opacity:0;transform:translateY(22px);transition:opacity .9s var(--ease-out),transform 1.1s var(--ease-out);transition-delay:var(--d,0ms)}
 .js .rv.rv-in{opacity:1;transform:none}
 
 /* ---------- Motion preferences ---------- */
