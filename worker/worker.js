@@ -453,7 +453,7 @@ export default {
     const img = await (async () => {
       const path = ALLOW[m[1]];
       const w = Number(m[2]);
-      if (!path || !WIDTHS.includes(w) || request.method !== 'GET') return new Response('Not found', { status: 404 });
+      if (!path || !WIDTHS.includes(w) || (request.method !== 'GET' && request.method !== 'HEAD')) return new Response('Not found', { status: 404 });
       const cache = caches.default;
       const key = new Request(url.origin + url.pathname);
       const hit = await cache.match(key);
@@ -520,7 +520,8 @@ export default {
       ctx.waitUntil(cache.put(key, res.clone()));
       return res;
     })();
-    const out = new Response(img.body, img);
+    // HEAD gets the same status and headers as GET, without the body (crawlers check images this way).
+    const out = new Response(request.method === 'HEAD' ? null : img.body, img);
     out.headers.set('Vary', 'Accept');
     return out;
   },
