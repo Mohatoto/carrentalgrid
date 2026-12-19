@@ -1,6 +1,6 @@
 /* ---------- v14 (2026-12-19): blog reads like a magazine, not a card grid ---------- */
 /* Latest articles: photo, then type. No boxes. */
-section[aria-labelledby="latest-h"] h2,section[class*="scroll-mt-36"]:has(a.idx-row) h2{font-family:var(--serif)!important;font-weight:400!important;font-size:clamp(32px,3.2vw,44px)!important;letter-spacing:-.012em!important;line-height:1.05!important}
+section[aria-labelledby="latest-h"] h2,section[class*="scroll-mt-36"].xh-idxsec h2{font-family:var(--serif)!important;font-weight:400!important;font-size:clamp(32px,3.2vw,44px)!important;letter-spacing:-.012em!important;line-height:1.05!important}
 section[aria-labelledby="latest-h"] a.card{background:transparent!important;box-shadow:none!important;border:0!important;border-radius:0!important;overflow:visible!important;transform:none!important}
 section[aria-labelledby="latest-h"] a.card > span:first-child{border-radius:16px;overflow:hidden;isolation:isolate}
 section[aria-labelledby="latest-h"] a.card > span:last-child{padding:20px 2px 6px!important}
@@ -14,7 +14,7 @@ section[aria-labelledby="latest-h"] > a.card > span:last-child > span:nth-child(
 section[aria-labelledby="latest-h"] a.card:hover > span:last-child > span:nth-child(2){color:#8a6a3c}
 section[aria-labelledby="latest-h"] ul.grid{column-gap:clamp(24px,2.6vw,40px)!important;row-gap:48px!important;margin-top:56px!important}
 /* Archive sections: a text index with hairlines, so no photo repeats down the page */
-main ul.grid:has(> li > a.idx-row){column-gap:clamp(28px,3.4vw,52px)!important;row-gap:0!important}
+main ul.grid.xh-idxrow{column-gap:clamp(28px,3.4vw,52px)!important;row-gap:0!important}
 a.card.idx-row{background:transparent!important;box-shadow:none!important;border:0!important;border-top:1px solid var(--color-line,rgba(20,22,26,.12))!important;border-radius:0!important;transform:none!important;transition:border-color .4s}
 a.card.idx-row > span{padding:22px 0 30px!important}
 a.card.idx-row > span > span:first-child{font-family:var(--serif)!important;font-weight:400!important;font-size:23px!important;line-height:1.15!important;letter-spacing:-.004em!important;transition:color .3s}
@@ -22,4 +22,4 @@ a.card.idx-row > span > span:nth-child(2){display:-webkit-box;-webkit-line-clamp
 a.card.idx-row:hover{border-top-color:var(--ink,#0b0c0e)!important}
 a.card.idx-row:hover > span > span:first-child{color:#8a6a3c}
 /* ---------- v15 (2026-12-19): quiet photo-less hero for calculators, help and policy pages ---------- */
-main > section.bg-navy:first-child:not(:has(img)){background-color:#0d0f13!important;background-image:radial-gradient(1000px 520px at 82% 0%,rgba(184,148,92,.26),transparent 62%),radial-gradient(700px 380px at -6% 120%,rgba(120,140,170,.10),transparent 60%)!important}
+main > section.bg-navy:first-child:not(.xh-img){background-color:#0d0f13!important;background-image:radial-gradient(1000px 520px at 82% 0%,rgba(184,148,92,.26),transparent 62%),radial-gradient(700px 380px at -6% 120%,rgba(120,140,170,.10),transparent 60%)!important}

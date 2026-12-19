@@ -11,6 +11,7 @@ import PREMIUM_V10_CSS from './premium-v10.css';
 import PREMIUM_V12_CSS from './premium-v12.css';
 import PREMIUM_V13_CSS from './premium-v13.css';
 import PREMIUM_V14_CSS from './premium-v14.css';
+import { markHas } from './has-marks.js';
 import { FONT_FILES } from './premium-fonts.js';
 
 export const PREMIUM_VERSION = 'p10';
@@ -331,7 +332,8 @@ export function premiumize(res, loadCss, path) {
   const h = new Headers(out.headers);
   h.delete('content-length');
   h.delete('etag');
-  return new Response(out.body, { status: out.status, statusText: out.statusText, headers: h });
+  // Last pass: write the :has() relationships as classes (see has-marks.js).
+  return out.text().then(markHas).then((html) => new Response(html, { status: out.status, statusText: out.statusText, headers: h }));
 }
 
 // v7 motion: inertial wheel scrolling on desktop pointers, a header that steps aside while you read and returns

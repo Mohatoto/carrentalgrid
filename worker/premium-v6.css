@@ -60,17 +60,17 @@ main h2:is([class*="text-[22px]"],[class*="text-[24px]"]):not(aside h2):not(form
 .site-header .btn{min-height:42px;padding-inline:20px;font-size:14.5px}
 .glass-header{background:rgba(251,250,247,.8)}
 .is-scrolled .glass-header{background:rgba(251,250,247,.86)}
-body:has(:is(main > section.bg-navy:first-child,main > div[class*="_.wrap]:pb-40"] > section.bg-navy:first-child,html:not(.has-q) main > div.search-hero > section.bg-navy:first-child)) .site-header{margin-bottom:calc(var(--hdr) * -1)}
-body:has(:is(main > section.bg-navy:first-child,main > div[class*="_.wrap]:pb-40"] > section.bg-navy:first-child,html:not(.has-q) main > div.search-hero > section.bg-navy:first-child)) :is(main > section.bg-navy:first-child,main > div[class*="_.wrap]:pb-40"] > section.bg-navy:first-child,html:not(.has-q) main > div.search-hero > section.bg-navy:first-child){padding-top:var(--hdr)}
-html:not(.is-scrolled) body:has(:is(main > section.bg-navy:first-child,main > div[class*="_.wrap]:pb-40"] > section.bg-navy:first-child,html:not(.has-q) main > div.search-hero > section.bg-navy:first-child)) .site-header:not(:hover):not(:focus-within):not(:has(details[open])){
+:is(body.xh-dh1,body.xh-dh2,html:not(.has-q) body.xh-dh3) .site-header{margin-bottom:calc(var(--hdr) * -1)}
+:is(body.xh-dh1,body.xh-dh2,html:not(.has-q) body.xh-dh3) :is(main > section.bg-navy:first-child,main > div[class*="_.wrap]:pb-40"] > section.bg-navy:first-child,html:not(.has-q) main > div.search-hero > section.bg-navy:first-child){padding-top:var(--hdr)}
+html:not(.is-scrolled) :is(body.xh-dh1,body.xh-dh2,html:not(.has-q) body.xh-dh3) .site-header:not(:hover):not(:focus-within):not(:has(details[open])){
   background:linear-gradient(180deg,rgba(8,9,11,.42) 0%,rgba(8,9,11,0) 100%) no-repeat;background-clip:padding-box;-webkit-backdrop-filter:none;backdrop-filter:none;border-bottom-color:transparent!important
 }
-html:not(.is-scrolled) body:has(:is(main > section.bg-navy:first-child,main > div[class*="_.wrap]:pb-40"] > section.bg-navy:first-child,html:not(.has-q) main > div.search-hero > section.bg-navy:first-child)) .site-header:not(:hover):not(:focus-within):not(:has(details[open])) :is(a.brand-word,nav[aria-label="Primary"],nav[aria-label="Primary"] a,.mm-chev,summary){color:#fff!important}
-html:not(.is-scrolled) body:has(:is(main > section.bg-navy:first-child,main > div[class*="_.wrap]:pb-40"] > section.bg-navy:first-child,html:not(.has-q) main > div.search-hero > section.bg-navy:first-child)) .site-header:not(:hover):not(:focus-within):not(:has(details[open])) nav[aria-label="Primary"]{color:rgba(255,255,255,.86)!important}
-html:not(.is-scrolled) body:has(:is(main > section.bg-navy:first-child,main > div[class*="_.wrap]:pb-40"] > section.bg-navy:first-child,html:not(.has-q) main > div.search-hero > section.bg-navy:first-child)) .site-header:not(:hover):not(:focus-within):not(:has(details[open])) a.brand-word svg rect{fill:rgba(255,255,255,.14)}
-html:not(.is-scrolled) body:has(:is(main > section.bg-navy:first-child,main > div[class*="_.wrap]:pb-40"] > section.bg-navy:first-child,html:not(.has-q) main > div.search-hero > section.bg-navy:first-child)) .site-header:not(:hover):not(:focus-within):not(:has(details[open])) nav a[aria-current]::after{background:#fff}
-html:not(.is-scrolled) body:has(:is(main > section.bg-navy:first-child,main > div[class*="_.wrap]:pb-40"] > section.bg-navy:first-child,html:not(.has-q) main > div.search-hero > section.bg-navy:first-child)) .site-header:not(:hover):not(:focus-within):not(:has(details[open])) .btn-accent{background:#fff!important;color:var(--ink)!important;box-shadow:0 10px 30px -12px rgba(0,0,0,.45)!important}
-html:not(.is-scrolled) body:has(:is(main > section.bg-navy:first-child,main > div[class*="_.wrap]:pb-40"] > section.bg-navy:first-child,html:not(.has-q) main > div.search-hero > section.bg-navy:first-child)) .site-header:not(:hover):not(:focus-within):not(:has(details[open])) .btn-accent svg{color:var(--ink)}
+html:not(.is-scrolled) :is(body.xh-dh1,body.xh-dh2,html:not(.has-q) body.xh-dh3) .site-header:not(:hover):not(:focus-within):not(:has(details[open])) :is(a.brand-word,nav[aria-label="Primary"],nav[aria-label="Primary"] a,.mm-chev,summary){color:#fff!important}
+html:not(.is-scrolled) :is(body.xh-dh1,body.xh-dh2,html:not(.has-q) body.xh-dh3) .site-header:not(:hover):not(:focus-within):not(:has(details[open])) nav[aria-label="Primary"]{color:rgba(255,255,255,.86)!important}
+html:not(.is-scrolled) :is(body.xh-dh1,body.xh-dh2,html:not(.has-q) body.xh-dh3) .site-header:not(:hover):not(:focus-within):not(:has(details[open])) a.brand-word svg rect{fill:rgba(255,255,255,.14)}
+html:not(.is-scrolled) :is(body.xh-dh1,body.xh-dh2,html:not(.has-q) body.xh-dh3) .site-header:not(:hover):not(:focus-within):not(:has(details[open])) nav a[aria-current]::after{background:#fff}
+html:not(.is-scrolled) :is(body.xh-dh1,body.xh-dh2,html:not(.has-q) body.xh-dh3) .site-header:not(:hover):not(:focus-within):not(:has(details[open])) .btn-accent{background:#fff!important;color:var(--ink)!important;box-shadow:0 10px 30px -12px rgba(0,0,0,.45)!important}
+html:not(.is-scrolled) :is(body.xh-dh1,body.xh-dh2,html:not(.has-q) body.xh-dh3) .site-header:not(:hover):not(:focus-within):not(:has(details[open])) .btn-accent svg{color:var(--ink)}
 .site-header a.brand-word svg rect{transition:fill .4s var(--ease)}
 .site-header nav a[aria-current]::after{height:1px}
 
@@ -81,11 +81,11 @@ html:not(.is-scrolled) body:has(:is(main > section.bg-navy:first-child,main > di
 :is(main > section.bg-navy:first-child,main > div[class*="_.wrap]:pb-40"] > section.bg-navy:first-child,html:not(.has-q) main > div.search-hero > section.bg-navy:first-child) p.lead{color:rgba(255,255,255,.8)!important;max-width:560px}
 :is(main > section.bg-navy:first-child,main > div[class*="_.wrap]:pb-40"] > section.bg-navy:first-child,html:not(.has-q) main > div.search-hero > section.bg-navy:first-child) nav[aria-label="Breadcrumb"]{opacity:.82}
 /* Home: a full-height cinematic opening, headline sitting low */
-:is(main > section.bg-navy:first-child,main > div[class*="_.wrap]:pb-40"] > section.bg-navy:first-child,html:not(.has-q) main > div.search-hero > section.bg-navy:first-child):has(h1[class*="lg:text-[84px]"]){min-height:min(100svh,1040px);display:flex;flex-direction:column;justify-content:flex-end}
-:is(main > section.bg-navy:first-child,main > div[class*="_.wrap]:pb-40"] > section.bg-navy:first-child,html:not(.has-q) main > div.search-hero > section.bg-navy:first-child):has(h1[class*="lg:text-[84px]"]) > .wrap{width:100%;padding-top:140px;padding-bottom:clamp(170px,22vh,230px)}
+:is(main > section.bg-navy:first-child,main > div[class*="_.wrap]:pb-40"] > section.bg-navy:first-child,html:not(.has-q) main > div.search-hero > section.bg-navy:first-child).xh-h1lg{min-height:min(100svh,1040px);display:flex;flex-direction:column;justify-content:flex-end}
+:is(main > section.bg-navy:first-child,main > div[class*="_.wrap]:pb-40"] > section.bg-navy:first-child,html:not(.has-q) main > div.search-hero > section.bg-navy:first-child).xh-h1lg > .wrap{width:100%;padding-top:140px;padding-bottom:clamp(170px,22vh,230px)}
 :is(main > section.bg-navy:first-child,main > div[class*="_.wrap]:pb-40"] > section.bg-navy:first-child,html:not(.has-q) main > div.search-hero > section.bg-navy:first-child) h1[class*="lg:text-[84px]"]{font-size:clamp(60px,9.4vw,150px)!important;line-height:.9!important;letter-spacing:-.025em!important;margin-top:26px;max-width:none}
 :is(main > section.bg-navy:first-child,main > div[class*="_.wrap]:pb-40"] > section.bg-navy:first-child,html:not(.has-q) main > div.search-hero > section.bg-navy:first-child) h1[class*="lg:text-[84px]"] em{color:var(--champagne-soft)}
-:is(main > section.bg-navy:first-child,main > div[class*="_.wrap]:pb-40"] > section.bg-navy:first-child,html:not(.has-q) main > div.search-hero > section.bg-navy:first-child):has(h1[class*="lg:text-[84px]"]) > div[class*="bg-[linear-gradient"]:first-of-type{background:linear-gradient(95deg,rgba(8,9,11,.78) 0%,rgba(8,9,11,.42) 46%,rgba(8,9,11,.08) 100%)!important}
+:is(main > section.bg-navy:first-child,main > div[class*="_.wrap]:pb-40"] > section.bg-navy:first-child,html:not(.has-q) main > div.search-hero > section.bg-navy:first-child).xh-h1lg > div[class*="bg-[linear-gradient"]:first-of-type{background:linear-gradient(95deg,rgba(8,9,11,.78) 0%,rgba(8,9,11,.42) 46%,rgba(8,9,11,.08) 100%)!important}
 
 /* ---------- Search panel ---------- */
 form[action="/search/"][class*="rounded-[24px]"]{border-radius:30px!important;background:rgba(255,255,255,.97)!important;box-shadow:0 0 0 1px rgba(11,12,14,.05),0 30px 60px -30px rgba(11,12,14,.35),0 80px 140px -60px rgba(11,12,14,.35)!important}
@@ -157,8 +157,8 @@ footer ul.mt-6 li svg{color:var(--champagne)!important}
 @media (max-width:767px){
   :root{--hdr:64px}
   .site-header > .wrap{height:var(--hdr)}
-  :is(main > section.bg-navy:first-child,main > div[class*="_.wrap]:pb-40"] > section.bg-navy:first-child,html:not(.has-q) main > div.search-hero > section.bg-navy:first-child):has(h1[class*="lg:text-[84px]"]){min-height:88svh}
-  :is(main > section.bg-navy:first-child,main > div[class*="_.wrap]:pb-40"] > section.bg-navy:first-child,html:not(.has-q) main > div.search-hero > section.bg-navy:first-child):has(h1[class*="lg:text-[84px]"]) > .wrap{padding-top:96px;padding-bottom:150px}
+  :is(main > section.bg-navy:first-child,main > div[class*="_.wrap]:pb-40"] > section.bg-navy:first-child,html:not(.has-q) main > div.search-hero > section.bg-navy:first-child).xh-h1lg{min-height:88svh}
+  :is(main > section.bg-navy:first-child,main > div[class*="_.wrap]:pb-40"] > section.bg-navy:first-child,html:not(.has-q) main > div.search-hero > section.bg-navy:first-child).xh-h1lg > .wrap{padding-top:96px;padding-bottom:150px}
   :is(main > section.bg-navy:first-child,main > div[class*="_.wrap]:pb-40"] > section.bg-navy:first-child,html:not(.has-q) main > div.search-hero > section.bg-navy:first-child) h1[class*="lg:text-[84px]"]{font-size:clamp(54px,15vw,76px)!important}
   .hero-kicker{font-size:10.5px;letter-spacing:.2em}
   .hero-kicker::before{width:24px}
@@ -173,7 +173,7 @@ footer ul.mt-6 li svg{color:var(--champagne)!important}
 .hdr-hide .site-header{transform:translate3d(0,-100%,0)}
 /* Reading progress on long reads, drawn by the browser's scroll timeline (no script) */
 @supports (animation-timeline:scroll()){
-  body:has(.prose-crg) .site-header::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--champagne);transform-origin:0 50%;transform:scaleX(0);animation:crg-progress linear both;animation-timeline:scroll(root)}
+  body.xh-prose .site-header::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--champagne);transform-origin:0 50%;transform:scaleX(0);animation:crg-progress linear both;animation-timeline:scroll(root)}
   @keyframes crg-progress{to{transform:scaleX(1)}}
 }
 /* Photos settle into place as they reveal */
@@ -192,10 +192,10 @@ footer p em{font-style:italic;color:var(--champagne-soft)}
 
 /* ---------- v8: inner pages ---------- */
 /* Taller, editorial heroes on every inner page; the headline sits low over the photo */
-:is(main > section.bg-navy:first-child,main > div[class*="_.wrap]:pb-40"] > section.bg-navy:first-child,html:not(.has-q) main > div.search-hero > section.bg-navy:first-child):not(:has(h1[class*="lg:text-[84px]"])){min-height:clamp(440px,64vh,700px);display:flex;flex-direction:column;justify-content:flex-end}
-:is(main > section.bg-navy:first-child,main > div[class*="_.wrap]:pb-40"] > section.bg-navy:first-child,html:not(.has-q) main > div.search-hero > section.bg-navy:first-child):not(:has(h1[class*="lg:text-[84px]"])) > .wrap{width:100%}
-main > section.bg-navy:first-child:not(:has(h1[class*="lg:text-[84px]"])):not(:has(+ section[class*="z-10 -mt-"])) > .wrap{padding-bottom:clamp(48px,7vh,88px)}
-@media (max-width:767px){:is(main > section.bg-navy:first-child,main > div[class*="_.wrap]:pb-40"] > section.bg-navy:first-child,html:not(.has-q) main > div.search-hero > section.bg-navy:first-child):not(:has(h1[class*="lg:text-[84px]"])){min-height:min(72svh,560px)}}
+:is(main > section.bg-navy:first-child,main > div[class*="_.wrap]:pb-40"] > section.bg-navy:first-child,html:not(.has-q) main > div.search-hero > section.bg-navy:first-child):not(.xh-h1lg){min-height:clamp(440px,64vh,700px);display:flex;flex-direction:column;justify-content:flex-end}
+:is(main > section.bg-navy:first-child,main > div[class*="_.wrap]:pb-40"] > section.bg-navy:first-child,html:not(.has-q) main > div.search-hero > section.bg-navy:first-child):not(.xh-h1lg) > .wrap{width:100%}
+main > section.bg-navy:first-child:not(.xh-h1lg):not(.xh-nextz) > .wrap{padding-bottom:clamp(48px,7vh,88px)}
+@media (max-width:767px){:is(main > section.bg-navy:first-child,main > div[class*="_.wrap]:pb-40"] > section.bg-navy:first-child,html:not(.has-q) main > div.search-hero > section.bg-navy:first-child):not(.xh-h1lg){min-height:min(72svh,560px)}}
 
 /* Editorial card grids: photo, small caps meta, serif title, no repeated "Read more" */
 a.card.has-media{background:transparent!important;box-shadow:none!important;padding:0!important;border-radius:0!important;overflow:visible}
@@ -207,7 +207,7 @@ a.card.has-media > span[class*="text-[15px]"]{font-size:15px!important;color:var
 a.card.has-media > span.link-arrow{display:none!important}
 a.card.has-media > span[class*="text-[20px]"]{background:linear-gradient(currentColor,currentColor) left 96%/0% 1px no-repeat;transition:background-size .6s var(--ease-out);align-self:flex-start}
 a.card.has-media:hover > span[class*="text-[20px]"]{background-size:100% 1px}
-ul.grid:has(> li > a.card.has-media){gap:56px 32px!important}
+ul.grid.xh-media{gap:56px 32px!important}
 
 /* Related-guide card titles */
 main :not(.prose-crg) > h3.mt-3[class*="text-[18px]"],main a > h3[class*="text-[18px]"]{font-family:var(--serif)!important;font-weight:400!important;font-size:24px!important;line-height:1.1!important;letter-spacing:-.008em!important}
@@ -225,8 +225,8 @@ aside nav a,.toc a{letter-spacing:-.005em}
 main [class*="rounded-[22px]"][class*="bg-navy"]{border-radius:22px}
 
 /* v9: tools index as an editorial index, not a grid of icon boxes */
-section.scroll-mt-36 > ul.grid:has(> li > a[href^="/tools/"]){gap:0 40px;counter-reset:tool;margin-top:8px}
-section.scroll-mt-36 > ul.grid > li:has(> a[href^="/tools/"]){border-bottom:1px solid rgba(17,19,24,.12);counter-increment:tool}
+section.scroll-mt-36 > ul.grid.xh-toolul{gap:0 40px;counter-reset:tool;margin-top:8px}
+section.scroll-mt-36 > ul.grid > li.xh-toolli{border-bottom:1px solid rgba(17,19,24,.12);counter-increment:tool}
 section.scroll-mt-36 > ul.grid > li > a[href^="/tools/"]{border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;transform:none!important;padding:30px 0 34px!important;gap:10px!important}
 section.scroll-mt-36 > ul.grid > li > a[href^="/tools/"] > span:first-child{display:none}
 section.scroll-mt-36 > ul.grid > li > a[href^="/tools/"]::before{content:counter(tool,decimal-leading-zero);font:italic 400 17px/1 var(--serif);color:var(--champagne)}
