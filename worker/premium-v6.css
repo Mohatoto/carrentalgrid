@@ -167,3 +167,25 @@ footer ul.mt-6 li svg{color:var(--champagne)!important}
   .menu-panel{top:var(--hdr)!important;height:calc(100dvh - var(--hdr))!important}
   .menu-panel > a:not(.btn){font-family:var(--serif)!important;font-weight:400!important;font-size:30px!important;letter-spacing:-.01em!important}
 }
+
+/* ---------- v7: motion and finishing details ---------- */
+.site-header{transition:transform .6s var(--ease-out),background-color .4s var(--ease),box-shadow .4s var(--ease),border-color .4s var(--ease)!important;will-change:transform}
+.hdr-hide .site-header{transform:translate3d(0,-100%,0)}
+/* Reading progress on long reads, drawn by the browser's scroll timeline (no script) */
+@supports (animation-timeline:scroll()){
+  body:has(.prose-crg) .site-header::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--champagne);transform-origin:0 50%;transform:scaleX(0);animation:crg-progress linear both;animation-timeline:scroll(root)}
+  @keyframes crg-progress{to{transform:scaleX(1)}}
+}
+/* Photos settle into place as they reveal */
+.rv :is(.card-media img,img.mesh-img),.rv.photo-card img,li.rv > a.photo-card img,li.rv img{transform:scale(1.08)}
+.rv.rv-in :is(.card-media img,img.mesh-img),.rv.rv-in.photo-card img,li.rv.rv-in > a.photo-card img,li.rv.rv-in img{transform:none;transition:transform 1.8s var(--ease-out),opacity .6s var(--ease)!important}
+/* Hero headline: the italic line rises in after the first */
+@keyframes crg-line{from{opacity:0;transform:translate3d(0,.32em,0)}to{opacity:1;transform:none}}
+main > section.bg-navy:first-child h1 em{display:inline-block;animation:crg-line 1.3s .45s var(--ease-out) both}
+.hero-kicker{animation:crg-line 1.1s .1s var(--ease-out) both}
+footer p em{font-style:italic;color:var(--champagne-soft)}
+/* Buttons: a soft light sweep on hover */
+.btn{position:relative;overflow:hidden;isolation:isolate}
+.btn::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.18) 50%,transparent 70%);transform:translateX(-120%);transition:transform .9s var(--ease-out)}
+.btn:hover::before{transform:translateX(120%)}
+@media (prefers-reduced-motion:reduce){.hdr-hide .site-header{transform:none}.rv img{transform:none!important}main > section.bg-navy:first-child h1 em,.hero-kicker{animation:none}}

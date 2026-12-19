@@ -44,7 +44,18 @@ export const PHOTO_RENAMES = {
   carluxury: { key: 'luxsilhouette', src: 'f/ff/Mercedes_minimal_silhouette_%28Unsplash%29.jpg', alt: 'A black Mercedes-Benz saloon in silhouette' },
   carsuv: { key: 'suvgclass', src: '0/0e/London%2C_United_Kingdom_%28Unsplash_6Na9UAy51wY%29.jpg', alt: 'A black Mercedes-Benz G-Class SUV parked on a London street' },
   evplug: { key: 'teslagrass', src: '3/38/Nashua%2C_United_States_%28Unsplash%29.jpg', alt: 'A white Tesla electric car parked beside a lawn' },
-  marrakech: { key: 'koutoubiapalms', src: '1/14/Mosqu%C3%A9e_de_la_Koutoubia_-_marakesh.jpg', alt: 'The Koutoubia minaret above palm trees in Marrakech' },
+  marrakech: { key: 'koutoubiaroof', src: 'pexels:36871970', alt: 'The Koutoubia minaret above the rooftops of Marrakech in the evening light' },
+  // v7: destination and hero photos move from amateur Wikimedia shots to professional photography (Pexels licence).
+  hero: { key: 'cliffroad', src: 'pexels:10828941', alt: 'A coastal road curving along the cliffs above the sea in Mallorca, seen from the air' },
+  malaga: { key: 'malagadusk', src: 'pexels:12876971', alt: 'Málaga at sunset from above: the port, the bullring and the mountains behind' },
+  mallorca: { key: 'formentor', src: 'pexels:35993134', alt: 'The road to the Cap de Formentor lighthouse on the cliffs of northern Mallorca' },
+  faroarch: { key: 'algarvecove', src: 'pexels:20405922', alt: 'Golden cliffs and turquoise water on the Algarve coast' },
+  faro: { key: 'algarvecove', src: 'pexels:20405922', alt: 'Golden cliffs and turquoise water on the Algarve coast' },
+  rome: { key: 'romecolosseum', src: 'pexels:20399706', alt: 'A cobbled street in Rome leading to the Colosseum' },
+  tenerife: { key: 'teide', src: 'pexels:17528246', alt: 'Mount Teide above the lava fields of Teide National Park, Tenerife' },
+  alicante: { key: 'alicantebay', src: 'pexels:2871008', alt: 'The beach and seafront of Alicante with the mountains behind at dusk' },
+  miami: { key: 'miaminight', src: 'pexels:19704820', alt: 'The Miami skyline lit up at night, reflected in Biscayne Bay' },
+  miamibay: { key: 'miaminight', src: 'pexels:19704820', alt: 'The Miami skyline lit up at night, reflected in Biscayne Bay' },
   // v6: amateur car-park snapshots replaced by professional photography (Pexels licence).
   careconomy: { key: 'fiatrome', src: 'pexels:39795008', alt: 'A small orange Fiat 500 on a cobbled street in Rome' },
   cargolf: { key: 'golftree', src: 'pexels:10572928', alt: 'A white Volkswagen Golf parked beside a tree on a quiet road' },
@@ -187,12 +198,12 @@ export function premiumize(res, loadCss, path) {
         if (swapCaption && t.text.includes('Illustration of the typical body shape.')) t.replace(t.text.replace('Illustration of the typical body shape.', 'A typical example.'));
       },
     })
-    .on('head', { element(el) { el.append(FONT_PRELOAD + '<style id="crg-premium">' + PREMIUM_CSS + '</style>' + HEAD_SCRIPT, { html: true }); } })
+    .on('head', { element(el) { el.append(FONT_PRELOAD + '<style id="crg-premium">' + PREMIUM_CSS + '</style>' + HEAD_SCRIPT + MOTION_SCRIPT, { html: true }); } })
     // Home hero: the second line of the headline set in the italic cut, and a quiet kicker above it.
     .on('main > section:first-child h1.display', {
       element(el) {
         if (path !== '/') return;
-        el.setInnerContent('One search.<br><em>A world of cars.</em>', { html: true });
+        el.setInnerContent('The right car,<br><em>ready when you land.</em>', { html: true });
         el.before('<p class="hero-kicker rise rise-1">Independent car rental comparison</p>', { html: true });
       },
     })
@@ -267,6 +278,9 @@ export function premiumize(res, loadCss, path) {
   return new Response(out.body, { status: out.status, statusText: out.statusText, headers: h });
 }
 
+// v7 motion: inertial wheel scrolling on desktop pointers, a header that steps aside while you read and returns
+// when you scroll up. Both stay off for reduced motion, touch, and pages with their own sticky bar under the header.
+const MOTION_SCRIPT = `<script>(function(){var d=document.documentElement,mq=function(q){return matchMedia(q).matches};if(mq('(prefers-reduced-motion: reduce)'))return;var hide=true;addEventListener('DOMContentLoaded',function(){if(document.querySelector('[class*="top-[68px]"]:not(.menu-panel)'))hide=false});var ly=scrollY;addEventListener('scroll',function(){var s=scrollY;if(hide&&s>520&&s>ly+3&&!document.querySelector('.site-header:hover,.site-header:focus-within,details.menu[open],.mm-toggle[aria-expanded="true"]'))d.classList.add('hdr-hide');else if(s<ly-3||s<520)d.classList.remove('hdr-hide');ly=s},{passive:true});if(!mq('(pointer: fine)')||!mq('(hover: hover)'))return;var y=scrollY,t=y,raf=0;function inner(el){for(;el&&el.nodeType===1&&el!==document.body&&el!==d;el=el.parentElement){var o=getComputedStyle(el).overflowY;if((o==='auto'||o==='scroll')&&el.scrollHeight>el.clientHeight+1)return true}return false}function go(v){window.scrollTo({top:v,behavior:'instant'})}function step(){y+=(t-y)*0.11;if(Math.abs(t-y)<0.6){y=t;go(y);raf=0;return}go(y);raf=requestAnimationFrame(step)}addEventListener('wheel',function(e){if(e.ctrlKey||e.defaultPrevented||Math.abs(e.deltaX)>Math.abs(e.deltaY)||inner(e.target)||document.querySelector('details.menu[open]'))return;var k=e.deltaMode===1?40:e.deltaMode===2?innerHeight:1,dl=e.deltaY*k;if(!dl)return;e.preventDefault();if(!raf){y=scrollY;t=y}t=Math.max(0,Math.min(d.scrollHeight-innerHeight,t+dl));if(!raf)raf=requestAnimationFrame(step)},{passive:false});addEventListener('scroll',function(){if(!raf){y=t=scrollY}},{passive:true});addEventListener('keydown',function(){if(raf){cancelAnimationFrame(raf);raf=0}})})();</script>`;
 const FONT_PRELOAD = '<link rel="preload" href="/_astro/fonts/instrument-serif-400.woff2" as="font" type="font/woff2" crossorigin>';
 const FONT_BYTES = new Map();
 // Serves the self-hosted display font, or returns null for any other path.

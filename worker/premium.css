@@ -64,7 +64,7 @@ main [class*="text-[#C7D3E0]"],footer{color:#a9adb4}
 .mm-panel ul a{font-weight:500!important;color:#2a2e35!important;transition:background-color .2s var(--ease),color .2s,transform .3s var(--ease-out)!important}
 .mm-panel ul a:hover{background:var(--color-mist)!important;color:var(--color-ink)!important;transform:translateX(2px)}
 .mm-panel > div > a.bg-navy{background:linear-gradient(180deg,rgba(12,14,18,.05) 0%,rgba(12,14,18,.35) 45%,rgba(12,14,18,.9) 100%),var(--mm-img,linear-gradient(160deg,#1b1f26,#0c0e12)) center/cover no-repeat;min-height:230px;transition:background-size .8s var(--ease-out)}
-.site-header nav .mm:nth-child(1) .mm-panel{--mm-img:url(/img/malaga-500.jpg)}
+.site-header nav .mm:nth-child(1) .mm-panel{--mm-img:url(/img/malagadusk-500.jpg)}
 .site-header nav .mm:nth-child(2) .mm-panel{--mm-img:url(/img/convmazda-500.jpg)}
 .site-header nav .mm:nth-child(3) .mm-panel{--mm-img:url(/img/valdorcia-500.jpg)}
 .site-header nav .mm:nth-child(4) .mm-panel{--mm-img:url(/img/bigsur-500.jpg)}
