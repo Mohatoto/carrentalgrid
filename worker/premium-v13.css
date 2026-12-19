@@ -1,0 +1,16 @@
+/* ---------- v13 (2026-12-19): editorial index for insurance and comparisons, 404 polish ---------- */
+main ul.grid:has(> li > a.idx-card){counter-reset:idx;column-gap:clamp(28px,4vw,64px)!important;row-gap:0!important}
+main ul.grid > li:has(> a.idx-card){counter-increment:idx}
+a.card.idx-card{background:transparent!important;box-shadow:none!important;border:0!important;border-top:1px solid var(--color-line,rgba(20,22,26,.12))!important;border-radius:0!important;padding:26px 0 40px!important;transform:none!important}
+a.card.idx-card::before{content:counter(idx,decimal-leading-zero);display:block;margin-bottom:20px;font-family:var(--serif);font-style:italic;font-size:30px;line-height:1;color:var(--champagne,#b8945c)}
+a.card.idx-card > span:first-child{order:3;margin:14px 0 0!important;font-size:12px!important;letter-spacing:.14em;text-transform:uppercase}
+a.card.idx-card > span:nth-child(2){font-family:var(--serif)!important;font-weight:400!important;font-size:clamp(26px,2.2vw,32px)!important;line-height:1.08!important;letter-spacing:-.01em!important;transition:color .3s}
+a.card.idx-card > span:nth-child(3){order:2;max-width:36ch}
+a.card.idx-card > .link-arrow{order:4;padding-top:18px!important;opacity:.0;transform:translateX(-6px);transition:opacity .35s,transform .45s var(--ease-out)}
+a.card.idx-card:hover > .link-arrow,a.card.idx-card:focus-visible > .link-arrow{opacity:1;transform:none}
+a.card.idx-card:hover > span:nth-child(2){color:#8a6a3c}
+a.card.idx-card{transition:border-color .4s}
+a.card.idx-card:hover{border-top-color:var(--ink,#0b0c0e)!important}
+@media (hover:none){a.card.idx-card > .link-arrow{opacity:1;transform:none}}
+/* Photo-less heroes (404 and a few others) had no positioning context, so the hero gradient and grain spread over the page */
+:is(main > section.bg-navy:first-child,main > div[class*="_.wrap]:pb-40"] > section.bg-navy:first-child,html:not(.has-q) main > div.search-hero > section.bg-navy:first-child){position:relative;isolation:isolate}
