@@ -2967,7 +2967,7 @@ There are limits. Hertz says that because most entry points to New York City's C
 
 In most of Europe you pay motorway tolls yourself at the booth or through an electronic tag, and the rental company only becomes involved when a toll goes unpaid or when, as in Portugal, it supplies the tag. The renter is responsible either way: Hertz's terms for [Paris Charles de Gaulle](https://www.hertz.com/rentacar/reservation/reviewmodifycancel/templates/rentalTerms.jsp?EOAG=CDG&KEYWORD=FINES) state that it is the customer's responsibility to pay any fines, road tolls and congestion charges during a rental in France, and that Hertz passes the customer's details to the authorities and charges an administration fee of €19.99 per parking or traffic fine. Its [Rome Fiumicino terms](https://www.hertz.com/rentacar/reservation/reviewmodifycancel/templates/rentalTerms.jsp?EOAG=FCO&KEYWORD=FINES) say the same for Italy and warn that toll and camera notices can reach Hertz "even after a long time".
 
-The practical rule is the same in each country: use a lane you can pay in, keep any ticket you take on entry, and check whether the car has a toll tag and what it costs. The sections below cover Portugal's electronic tolls and Italy's ticket-and-barrier autostrade. For the wider rules of driving there, see our guides to renting a car in [France](https://carrentalgrid.com/guides/renting-a-car-in-france/), [Spain](https://carrentalgrid.com/guides/renting-a-car-in-spain/), [Italy](https://carrentalgrid.com/guides/renting-a-car-in-italy/) and [Portugal](https://carrentalgrid.com/guides/renting-a-car-in-portugal/).
+The practical rule is the same in each country: use a lane you can pay in, keep any ticket you take on entry, and check whether the car has a toll tag and what it costs. The sections below cover Portugal's electronic tolls and Italy's ticket-and-barrier autostrade. For the wider rules of driving there, see our guides to renting a car in [France](https://carrentalgrid.com/guides/renting-a-car-in-france/), [Spain](https://carrentalgrid.com/guides/renting-a-car-in-spain/), [Italy](https://carrentalgrid.com/guides/renting-a-car-in-italy/) and [Portugal](https://carrentalgrid.com/guides/renting-a-car-in-portugal/). Norway works differently again: there is nowhere to pay at the toll station, so the rental company charges you afterwards, as our guide to [renting a car in Norway](https://carrentalgrid.com/guides/renting-a-car-in-norway/) explains.
 
 ## How do you pay electronic tolls in Portugal in a rental car?
 
@@ -3105,7 +3105,7 @@ Speed limits, drink-drive limits, required equipment, lighting and winter tyre r
 - Emission stickers. GOV.UK says some European cities require them and you may need to buy them weeks before you travel.
 - Fines follow you home. Your Europe says EU countries exchange information on road-safety offences, so a fine can arrive by post after the trip.
 
-Our country guides link each local rule to its official source: [Croatia](https://carrentalgrid.com/guides/renting-a-car-in-croatia/), [France](https://carrentalgrid.com/guides/renting-a-car-in-france/), [Germany](https://carrentalgrid.com/guides/renting-a-car-in-germany/), [Greece](https://carrentalgrid.com/guides/renting-a-car-in-greece/), [Iceland](https://carrentalgrid.com/guides/renting-a-car-in-iceland/), [Ireland](https://carrentalgrid.com/guides/renting-a-car-in-ireland/), [Italy](https://carrentalgrid.com/guides/renting-a-car-in-italy/), [Morocco](https://carrentalgrid.com/guides/renting-a-car-in-morocco/), [Portugal](https://carrentalgrid.com/guides/renting-a-car-in-portugal/), [Spain](https://carrentalgrid.com/guides/renting-a-car-in-spain/), [the UK](https://carrentalgrid.com/guides/renting-a-car-in-the-uk/) and [the USA](https://carrentalgrid.com/guides/renting-a-car-in-the-usa/).
+Our country guides link each local rule to its official source: [Croatia](https://carrentalgrid.com/guides/renting-a-car-in-croatia/), [France](https://carrentalgrid.com/guides/renting-a-car-in-france/), [Germany](https://carrentalgrid.com/guides/renting-a-car-in-germany/), [Norway](https://carrentalgrid.com/guides/renting-a-car-in-norway/), [Greece](https://carrentalgrid.com/guides/renting-a-car-in-greece/), [Iceland](https://carrentalgrid.com/guides/renting-a-car-in-iceland/), [Ireland](https://carrentalgrid.com/guides/renting-a-car-in-ireland/), [Italy](https://carrentalgrid.com/guides/renting-a-car-in-italy/), [Morocco](https://carrentalgrid.com/guides/renting-a-car-in-morocco/), [Portugal](https://carrentalgrid.com/guides/renting-a-car-in-portugal/), [Spain](https://carrentalgrid.com/guides/renting-a-car-in-spain/), [the UK](https://carrentalgrid.com/guides/renting-a-car-in-the-uk/) and [the USA](https://carrentalgrid.com/guides/renting-a-car-in-the-usa/).
 
 ## What should you do if you lose your licence abroad?
 
@@ -5114,6 +5114,293 @@ Every rule, fee and figure in this guide comes from these pages. Rental terms ch
 - Deposit and excess in writing
 - Off-road exclusions in the contract
 - Spare tyre and jack before you leave
+
+General guidance. Exact amounts, rules and exclusions are set by each rental company and shown in the terms of the offer you choose.
+
+---
+
+# Renting a car in Norway: what to know before you drive
+
+URL: https://carrentalgrid.com/guides/renting-a-car-in-norway/
+Last updated: 2026-12-22
+
+## Can a visitor rent a car in Norway?
+
+Yes. Bring your physical driving licence, your passport and a credit card in your own name. The law decides which licence you may drive on, and the rental company can ask for more, so check both.
+
+- EU and EEA licences. Discover Cars says Norway recognises any valid licence from an EU or EEA country.
+
+- UK licences. The UK government says you can drive in Norway for up to 90 days on a UK photocard licence. With a paper licence you may need to update it or get the 1968 international driving permit (IDP).
+
+- Other licences. Discover Cars says other licences in the Latin alphabet are generally accepted for short trips, while a licence in another alphabet, or without a photo, may need an IDP.
+
+The desk is where UK drivers can be caught out. National at Oslo Gardermoen Airport requires an IDP from all renters from outside the EU, and exempts only holders of licences from Australia, Canada, Iceland, Norway, New Zealand, Switzerland and the United States. The United Kingdom is not on that list, even though UK law does not ask for an IDP with a photocard. If you hold a UK licence, or any other licence that is not listed, get written confirmation from your rental company before you travel. Our [IDP guide](https://carrentalgrid.com/guides/international-driving-permit-car-rental/) explains which permit to get.
+
+## How old do you have to be to rent a car in Norway?
+
+It depends on the company. National at Oslo Gardermoen Airport rents most cars from 19, with a daily fee until you turn 25, and keeps its most expensive cars for older drivers. Its published rules:
+
+Driver age | What National at Oslo Airport allows |
+
+Under 19 | No rental category is listed |
+
+19 to 24 | All categories except Premium and Luxury cars; young driver fee of NOK 100 a day; licence held for at least 1 year |
+
+25 to 27 | All categories except Luxury; no young driver fee |
+
+28 and over | All vehicles; no maximum age |
+
+National's Bergen and Tromsø airport pages show the same limits. Other companies differ: Discover Cars says some suppliers in Norway charge a young driver fee between 22 and 25 and a senior fee over 65, and that you need to have held your licence for at least two years. Put the real driver age into the search, and see our guide to [renting under 25](https://carrentalgrid.com/guides/renting-a-car-under-25/).
+
+## What deposit and card do you need?
+
+Plan for a real credit card with room on it. National at Oslo Airport takes a deposit of NOK 10,000, about EUR 935 at the rate of NOK 10.7 to the euro shown by the German automobile club ADAC. These are its published terms:
+
+- Cards accepted. American Express, Mastercard, Visa and Diners Club credit cards in the renter's name. Debit cards, prepaid cards, cash, Apple Pay and Google Pay are not accepted.
+
+- Deposit. NOK 10,000 for every category except Luxury, which needs two credit cards and NOK 20,000 in total.
+
+- Damage cover. Third-party liability is included in all rates. Collision damage waiver with theft protection is optional if your rate does not already include it. With it, the excess is NOK 20,000 for most cars and NOK 30,000 for Premium and Luxury, charged each time the car is damaged or stolen.
+
+- Second driver. NOK 50 a day.
+
+- After hours. NOK 500 to collect outside opening hours, nothing extra to return.
+
+Europcar also says it takes only credit cards in Norway. If you have no credit card, read [how to rent without one](https://carrentalgrid.com/guides/how-to-rent-without-a-credit-card/) before you pay for anything. Our [deposit guide](https://carrentalgrid.com/guides/how-car-rental-deposits-work/) explains when the money comes back, and [rental car excess](https://carrentalgrid.com/insurance/rental-car-excess/) explains what NOK 20,000 of excess means for you.
+
+## How do tolls work in a Norwegian rental car?
+
+You drive through and pay later. ADAC counts more than 400 toll stations, marked by blue signs with a camera symbol and "Kr". They read the number plate, and you cannot pay on the spot. There is no motorway vignette. Tolls apply to certain roads, bridges and tunnels, and to toll rings in cities such as Oslo, Bergen, Trondheim, Stavanger and Tromsø.
+
+- Who gets the bill. The rental company, then you. Discover Cars says most rental cars carry an AutoPASS transponder, and that the company later charges your card or takes the tolls from your deposit.
+
+- Extra fees. Discover Cars says some companies charge for the transponder. Ask whether there is also an administration fee for tolls.
+
+- Several stations in one city. ADAC says a one-hour rule applies in city toll areas with several stations: you pay for one passage an hour.
+
+- Busy times. In Oslo, Bergen and Trondheim, ADAC says tolls are higher in the Monday to Friday rush hours. Oslo drops the rush-hour increase in July.
+
+Do you need to register with Epass24? Probably not. ADAC suggests registering a rental car that has no transponder, but the same page says Epass24 bills only vehicles with foreign plates. A car rented in Norway normally has Norwegian plates, so its tolls go to the rental company. Registration matters if you rent in Sweden, Denmark or Germany and drive in: ask that company whether it or you should register the plate.
+
+One piece of old advice to ignore. Some guides still say you must stop and pay at the Atlantic Ocean Tunnel near Kristiansund. According to Wikipedia, it has been free for all vehicles since 1 July 2020.
+
+Before you leave the desk, ask three things: is there a transponder in the car, what is the fee on top of the tolls, and when will the charge reach your card? National's Oslo page does not mention tolls at all, so get the answer in writing. On remote private roads, ADAC adds, you may have to pay a separate road fee yourself, often online. Our guide to [rental car tolls](https://carrentalgrid.com/guides/rental-car-tolls/) covers how to check the charge afterwards.
+
+## Can you take a rental car on a ferry?
+
+Usually yes, but check the agreement. National at Oslo, Bergen and Tromsø airports says ferry crossings with the car are permitted. On the west coast and in the north, a car ferry can be part of the road rather than a detour, so count the crossings on your route when you plan the day.
+
+- How you pay. Wikipedia says AutoPASS is accepted on more and more ferries, but that only a few crossings are fully automatic and most are still manual. Ask the desk whether fares will be charged through the car or whether you pay on board.
+
+- Discounts. The large ferry discount, 50 percent for a private vehicle, belongs to people with their own prepaid AutoPASS ferry account. Wikipedia says customers cannot make their own AutoPASS contract for a Norwegian rental car, so budget for full fares unless the rental company tells you otherwise.
+
+- Electric cars. ADAC says electric cars get 50 percent off ferry fares, so mention it when you buy a ticket. It also warns that some shipping companies refuse electric, hybrid and hydrogen cars. Check before you rely on one crossing.
+
+## Do you need winter tyres in Norway?
+
+In snow or ice, yes, in practice. For a normal car there is no fixed date on which winter tyres become compulsory; what counts is the road. The published advice does not match word for word:
+
+Source | What it says for cars up to 3.5 tonnes |
+
+UK government | You must use winter tyres with at least 3 mm of tread if snow or ice covers the road; you may also need studded tyres or chains |
+
+ADAC | No general winter tyre duty, but a car on summer tyres must have snow chains in snow and ice; winter tyres need at least 3 mm of tread |
+
+European Commission | If snow or ice can be expected, the vehicle must carry chains, whatever the time of year |
+
+The safe answer for a renter is simple: for a winter trip, book a car with winter tyres, check the tread at pick-up, and ask whether chains are supplied and how to fit them. Discover Cars says many companies in northern Norway provide winter tyres, and highly recommends studded ones there.
+
+Studded tyres have a season. The European Commission gives 1 November to the first Monday after Easter Monday, and 16 October to 30 April in Nordland, Troms and Finnmark. ADAC's dates differ by a day or so, and it adds that some cities charge a fee for studded tyres. You can [search for rentals with winter tyres](https://carrentalgrid.com/rental-options/winter-tires/) and check whether they are included or an extra.
+
+## Which mountain roads close in winter?
+
+Some of the best-known ones close for months. Do not plan a route from summer photos: check the road status with the Norwegian road authority, Statens vegvesen, on the day.
+
+Road | What to expect |
+
+Trollstigen | Normal season mid-May to October. For 2026 and 2027, Wikipedia lists 1 June to 15 August only, because of roadworks |
+
+Sognefjellsvegen | Open only in summer; snow banks can still be 10 m high in May |
+
+Valdresflye | Closed in winter |
+
+Gamle Strynefjellsvegen | Not opened until June |
+
+Road 7 over Hardangervidda | A main road, but often closed by snowstorms in winter |
+
+After heavy snow, a pass may open only for a kolonnekjøring: you wait at the barrier and cross in a line behind a guide vehicle. ADAC advises having warm clothes, winter shoes, a torch, a tow rope, a snow shovel, food and hot drinks in the car. A closed pass can add hours, so avoid planning one on the day of your flight. If you will be late, see [what happens when you return a car late](https://carrentalgrid.com/guides/what-happens-if-you-return-a-rental-car-late/).
+
+## Which Norwegian road rules catch visitors out?
+
+Low speed limits, a very low alcohol limit and headlights in daylight. The UK government says police can fine you up to NOK 10,000 on the spot for a driving offence, and ADAC says fines are considerably higher than in Germany.
+
+Rule | In Norway |
+
+Speed in towns | 50 km/h unless signs say otherwise |
+
+Speed outside towns | 80 km/h unless signs say otherwise |
+
+Motorways | Follow the signs: ADAC gives 90 km/h unless a higher limit is signed, the European Commission 100 km/h, and some stretches are signed 110 km/h |
+
+Alcohol | 0.2 g/l, a quarter of the limit in England; roadside checks are frequent |
+
+Lights | Dipped headlights or daytime running lights at all times, all year |
+
+Priority | Give way to traffic from the right unless you are on a priority road (yellow diamond sign) |
+
+Buses | Give way to buses at bus stops on roads with a limit of up to 60 km/h |
+
+Phone | Hands-free only |
+
+Children | Child seat required under 1.35 m |
+
+Check that the car has a warning triangle and a reflective vest. ADAC says the vest rule applies to foreign drivers of Norwegian-registered cars, including rentals: keep it within reach of the driver's seat and wear it when you get out on a motorway or outside a built-up area.
+
+Speeding tickets follow the car. The rental company can pass your details on and may add a fee of its own; see [what happens if you get a speeding ticket](https://carrentalgrid.com/guides/what-happens-if-you-get-a-speeding-ticket/).
+
+## Should you rent an electric car in Norway?
+
+It suits many trips in the south, and takes more planning in the far north. ADAC counts 1,647 charging stations with 11,878 charge points (February 2026), mostly on main routes and around cities, with a thinner network in the north.
+
+- Fuel prices. ADAC listed petrol at NOK 25.24 a litre and diesel at NOK 25.68 on 20 December 2026, so filling a 50-litre tank with petrol costs about NOK 1,262. Prices are often higher in remote areas.
+
+- Tolls. ADAC says electric cars pay reduced tolls once the vehicle is registered for them. In a rental car, ask whether the company passes that reduction on.
+
+- Diesel warning. Never fill up from a pump marked avgiftsfri. That tax-free diesel is reserved for bus companies, and ADAC warns of heavy fines.
+
+- Distance between stations. In the far north the gaps between petrol stations grow too, so do not run the tank low.
+
+Compare the running costs with our guide to [renting an electric car](https://carrentalgrid.com/guides/renting-an-electric-car/).
+
+## Can you drive a Norwegian rental car to Sweden?
+
+Only with permission, and it can cost more than you expect. National at Oslo Airport charges NOK 250 a day for the whole rental, up to 10 days (NOK 2,500), not only for the days you spend abroad. You must tell the branch and get authorisation first.
+
+Sweden, Denmark and Finland are not on National's list of excluded countries. Poland, Estonia, Latvia, Lithuania and Russia are among those on it. Driving abroad without authorisation is a breach of contract with a penalty of NOK 10,000. Read our guide to [taking a rental car across a border](https://carrentalgrid.com/guides/cross-border-car-rental/) before you plan a loop through Sweden.
+
+## What if you break down or hit an animal?
+
+In an emergency, call 113 for an ambulance, 112 for the police or 110 for the fire service. For a breakdown, ADAC's advice is to call the rental company first.
+
+Collisions with wildlife are a real risk, above all at dawn and dusk. Slow down where you see yellow warning signs. ADAC says you must report an accident with wildlife, or one in which someone is hurt, to the nearest police station immediately. Then tell the rental company and photograph the car. Our guide on [what to do after an accident](https://carrentalgrid.com/guides/what-to-do-after-a-rental-car-accident/) lists the papers to collect.
+
+## Worked example: a week from Oslo with a day in Sweden
+
+A 23-year-old rents a Compact car for seven days from National at Oslo Gardermoen Airport, adds a second driver and gets permission to spend one day in Sweden. These are the published extras on top of the rental price (checked 22 December 2026):
+
+Item | Cost |
+
+Young driver fee | 7 x NOK 100 = NOK 700 |
+
+Second driver | 7 x NOK 50 = NOK 350 |
+
+Cross-border fee (charged for every rental day) | 7 x NOK 250 = NOK 1,750 |
+
+Total extras | NOK 2,800 (about EUR 262) |
+
+This assumes that the second driver is 25 or over, so that only one young driver fee applies. The day in Sweden makes up well over half of it: without the trip abroad, the extras fall to NOK 1,050. Tolls, ferries, fuel and any damage cover come on top, and NOK 10,000 of your credit limit is tied up as the deposit. We converted at ADAC's NOK 10.7 to the euro; your bank's rate will differ.
+
+## Common mistakes to avoid
+
+- Arriving with only a debit card. National and Europcar both require a credit card in Norway.
+
+- Assuming a UK licence is enough at every desk. The law accepts a photocard, but a rental company can still ask for an IDP.
+
+- Forgetting about tolls until the card is charged. Ask about the transponder and the fee before you sign.
+
+- Planning Trollstigen for May or September 2027. The listed roadworks closure leaves only 1 June to 15 August.
+
+- Crossing into Sweden without telling the desk. The penalty at National is NOK 10,000.
+
+- Having one drink before driving. The limit is a quarter of England's.
+
+Ready to book? Compare offers at [Oslo Airport](https://carrentalgrid.com/airport-car-rental/osl/) or in [Oslo city](https://carrentalgrid.com/car-rental/norway/oslo/), or start from our [car rental in Norway](https://carrentalgrid.com/car-rental/norway/) page.
+
+## Frequently asked questions
+
+**Do I need an international driving permit to rent a car in Norway?**
+
+It depends on your licence and the company. The UK government says a UK photocard licence is enough to drive for up to 90 days. National at Oslo Airport requires an IDP from renters outside the EU, except holders of licences from Australia, Canada, Iceland, Norway, New Zealand, Switzerland and the United States.
+
+**What is the minimum age to rent a car in Norway?**
+
+It varies by company. National at Oslo Airport rents most categories from 19, charges drivers aged 19 to 24 NOK 100 a day, and requires drivers to be 28 for Luxury cars.
+
+**How do I pay tolls in a rental car in Norway?**
+
+You do not stop. Cameras read the plate, and the bill for a car with Norwegian plates goes to the rental company, which charges your card or deducts it from the deposit. Ask at pick-up whether the car has an AutoPASS transponder and what fee is added.
+
+**Can I rent a car in Norway with a debit card?**
+
+Not at every company. National at Oslo Airport and Europcar in Norway both say they do not accept debit cards. Check the accepted cards in the terms of the offer before you book.
+
+**Are winter tyres mandatory in Norway?**
+
+The UK government says you must use winter tyres with at least 3 mm of tread if snow or ice covers the road. ADAC says cars on summer tyres must have snow chains in those conditions. There is no fixed start date for cars up to 3.5 tonnes.
+
+**Can I take a rental car on a ferry in Norway?**
+
+Usually, if your rental company allows it. National permits ferry crossings with its cars at Oslo, Bergen and Tromsø airports. Ask how fares are charged, and check that the ferry accepts electric cars if you rent one.
+
+**Can I drive a rental car from Norway to Sweden?**
+
+With the rental company's permission. National at Oslo Airport charges NOK 250 a day for the whole rental, up to NOK 2,500, and a NOK 10,000 penalty if you go without authorisation.
+
+## Sources
+
+Every rule, fee and figure in this guide comes from these pages, all opened on 22 December 2026. We could not open the Norwegian road authority or AutoPASS sites this time, so check them for live road status and toll prices. Rental terms change: check the conditions of your own offer before you book.
+
+- [National Car Rental, Oslo Gardermoen Airport location policies (ages, NOK 100 young driver fee, IDP rule, accepted cards, NOK 10,000 deposit, excess, additional driver, after-hours, cross-border and ferry rules), checked 22 December 2026](https://www.nationalcar.com/en/car-rental-locations/no/oslo-gardermoen-airport-kn03.html)
+- [National Car Rental, Bergen Airport location policies (same age limits, ferry crossings permitted), checked 22 December 2026](https://www.nationalcar.com/en/car-rental-locations/no/bergen-airport-knnk.html)
+- [National Car Rental, Tromsø Langnes Airport location policies (same age limits, ferry crossings permitted), checked 22 December 2026](https://www.nationalcar.com/en/car-rental-locations/no/tromso-langnes-airport-knng.html)
+- [Europcar, car hire in Norway (credit card in the main driver's name; debit and prepaid cards not accepted), checked 22 December 2026](https://www.europcar.co.uk/en-gb/places/car-rental-norway)
+- [Discover Cars, car rental in Norway (licences, driver age fees, transponders and toll billing, winter and studded tyres in the north); Discover Cars is our booking partner, checked 22 December 2026](https://www.discovercars.com/norway)
+- [UK Foreign, Commonwealth and Development Office, Norway travel advice, safety and security (90 days on a UK photocard, winter tyres, headlights, alcohol, priority, on-the-spot fines), checked 22 December 2026](https://www.gov.uk/foreign-travel-advice/norway/safety-and-security)
+- [GOV.UK, international driving permits (Norway: 1968 IDP, not needed with a UK photocard licence), checked 22 December 2026](https://www.gov.uk/driving-abroad/international-driving-permit)
+- [UK Foreign, Commonwealth and Development Office, getting help in Norway (emergency numbers 110, 112 and 113), checked 22 December 2026](https://www.gov.uk/foreign-travel-advice/norway/getting-help)
+- [ADAC, tolls in Norway (more than 400 toll stations, city tolls, one-hour rule, rush-hour prices, Epass24, rental cars; in German), checked 22 December 2026](https://www.adac.de/reise-freizeit/maut-vignette/norwegen/)
+- [ADAC, driving in Norway (speed limits, tyres and chains, studs, vest rule for rental cars, convoy driving, wildlife accidents; in German), checked 22 December 2026](https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/norwegen/fahrzeug/)
+- [ADAC, fuel and charging in Norway (prices of 20 December 2026, charging network of February 2026, ferries and electric cars; in German), checked 22 December 2026](https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/norwegen/tanken-laden/)
+- [ADAC, good to know in Norway (NOK 10.7 to the euro, breakdown advice; in German), checked 22 December 2026](https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/norwegen/wissenswertes/)
+- [European Commission, Your Europe, road rules and safety in Norway (speed and alcohol limits, studded tyre season, chains, equipment), last checked by the Commission 18 September 2024, checked 22 December 2026](https://europa.eu/youreurope/citizens/travel/driving-abroad/road-rules-and-safety/norway/index_en.htm)
+- [Wikipedia, Speed limits in Norway (50 and 80 km/h general limits; 100 and 110 km/h on motorways), checked 22 December 2026](https://en.wikipedia.org/wiki/Speed_limits_in_Norway)
+- [Wikipedia, AutoPASS (no customer contracts for Norwegian rental cars, ferry payment and discounts), checked 22 December 2026](https://en.wikipedia.org/wiki/AutoPASS)
+- [Wikipedia, Atlantic Ocean Tunnel (toll-free since 1 July 2020), checked 22 December 2026](https://en.wikipedia.org/wiki/Atlantic_Ocean_Tunnel)
+- [Wikipedia, Trollstigen (normal season, eleven hairpin bends, opening dates for 2026 and 2027), checked 22 December 2026](https://en.wikipedia.org/wiki/Trollstigen)
+- [Wikipedia, National Tourist Routes in Norway (winter closures of Sognefjellsvegen, Valdresflye and Gamle Strynefjellsvegen), checked 22 December 2026](https://en.wikipedia.org/wiki/National_Tourist_Routes_in_Norway)
+- [Wikipedia, Norwegian National Road 7 (winter storm closures on Hardangervidda), checked 22 December 2026](https://en.wikipedia.org/wiki/Norwegian_National_Road_7)
+
+## Good for
+
+-
+
+Fjord and coast routes with ferry crossings
+
+-
+
+Summer mountain roads such as Trollstigen
+
+-
+
+Winter trips from Tromsø, with the right tyres
+
+## Check before you book
+
+-
+
+An IDP, if your licence is not on the exempt list
+
+-
+
+Credit card limit for a NOK 10,000 deposit
+
+-
+
+How tolls and ferries are billed, and the fee
+
+-
+
+Winter tyres and chains for a winter trip
 
 General guidance. Exact amounts, rules and exclusions are set by each rental company and shown in the terms of the offer you choose.
 
