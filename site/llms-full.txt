@@ -5166,7 +5166,7 @@ Plan for a real credit card with room on it. National at Oslo Airport takes a de
 
 - After hours. NOK 500 to collect outside opening hours, nothing extra to return.
 
-Europcar also says it takes only credit cards in Norway. If you have no credit card, read [how to rent without one](https://carrentalgrid.com/guides/how-to-rent-without-a-credit-card/) before you pay for anything. Our [deposit guide](https://carrentalgrid.com/guides/how-car-rental-deposits-work/) explains when the money comes back, and [rental car excess](https://carrentalgrid.com/insurance/rental-car-excess/) explains what NOK 20,000 of excess means for you.
+Europcar's Norway page says the main driver needs a credit card in their own name, and that debit and prepaid cards are not accepted. If you have no credit card, read [how to rent without one](https://carrentalgrid.com/guides/how-to-rent-without-a-credit-card/) before you pay for anything. Our [deposit guide](https://carrentalgrid.com/guides/how-car-rental-deposits-work/) explains when the money comes back, and [rental car excess](https://carrentalgrid.com/insurance/rental-car-excess/) explains what NOK 20,000 of excess means for you.
 
 ## How do tolls work in a Norwegian rental car?
 
@@ -5192,7 +5192,7 @@ Usually yes, but check the agreement. National at Oslo, Bergen and Tromsø airpo
 
 - How you pay. Wikipedia says AutoPASS is accepted on more and more ferries, but that only a few crossings are fully automatic and most are still manual. Ask the desk whether fares will be charged through the car or whether you pay on board.
 
-- Discounts. The large ferry discount, 50 percent for a private vehicle, belongs to people with their own prepaid AutoPASS ferry account. Wikipedia says customers cannot make their own AutoPASS contract for a Norwegian rental car, so budget for full fares unless the rental company tells you otherwise.
+- Discounts. The large ferry discount, 50 percent (40 for companies), belongs to people with their own prepaid AutoPASS ferry account. Wikipedia says customers cannot make their own AutoPASS contract for a Norwegian rental car, so budget for full fares unless the rental company tells you otherwise.
 
 - Electric cars. ADAC says electric cars get 50 percent off ferry fares, so mention it when you buy a ticket. It also warns that some shipping companies refuse electric, hybrid and hydrogen cars. Check before you rely on one crossing.
 
@@ -5228,7 +5228,7 @@ Gamle Strynefjellsvegen | Not opened until June |
 
 Road 7 over Hardangervidda | A main road, but often closed by snowstorms in winter |
 
-After heavy snow, a pass may open only for a kolonnekjøring: you wait at the barrier and cross in a line behind a guide vehicle. ADAC advises having warm clothes, winter shoes, a torch, a tow rope, a snow shovel, food and hot drinks in the car. A closed pass can add hours, so avoid planning one on the day of your flight. If you will be late, see [what happens when you return a car late](https://carrentalgrid.com/guides/what-happens-if-you-return-a-rental-car-late/).
+After heavy snow, a pass may open only for a kolonnekjøring: you cross in a line behind a guide vehicle. ADAC advises having warm clothes, winter shoes, a torch, a tow rope, a snow shovel, food and hot drinks in the car. A closed pass can add hours, so avoid planning one on the day of your flight. If you will be late, see [what happens when you return a car late](https://carrentalgrid.com/guides/what-happens-if-you-return-a-rental-car-late/).
 
 ## Which Norwegian road rules catch visitors out?
 
@@ -5332,7 +5332,7 @@ You do not stop. Cameras read the plate, and the bill for a car with Norwegian p
 
 **Can I rent a car in Norway with a debit card?**
 
-Not at every company. National at Oslo Airport and Europcar in Norway both say they do not accept debit cards. Check the accepted cards in the terms of the offer before you book.
+Not at every company. National at Oslo Airport does not accept debit cards, and Europcar's Norway page says the main driver needs a credit card in their own name and that debit and prepaid cards are not accepted. Check the accepted cards in the terms of the offer before you book.
 
 **Are winter tyres mandatory in Norway?**
 
