@@ -3,6 +3,7 @@
 Site: https://carrentalgrid.com (English, worldwide car-rental comparison, DiscoverCars affiliate).
 Articles are static pages under `site/guides/<slug>/index.html` (copy an existing guide's exact HTML), then update `site/blog/index.html`, `site/guides/index.html`, `site/sitemaps/guides.xml`, `site/llms.txt` and `site/feed.xml`.
 Hero/og images must use an existing key of the `ALLOW` map in `worker/worker.js` (or a new key added in a separate, reviewed Worker change).
+Exception (2026-12-22): a guide's `og:image` and Article `image` may instead be static crops of its own hero photo in `site/share/<slug>-16x9.jpg`, `-4x3.jpg`, `-1x1.jpg` (16:9 first, at least 1200 px wide, never upscaled; see the Norway guide). The visible hero still uses an `ALLOW` key. Do not do this on car-type pages, on pages whose hero key is in `PHOTO_SWAPS` or `PHOTO_RENAMES`, or on pages with a card showing their own hero: the edge rewriter reads the hero key from `og:image` there.
 
 ## Coverage on 2026-12-02 (do not duplicate)
 
