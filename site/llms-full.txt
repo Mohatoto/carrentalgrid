@@ -5747,7 +5747,7 @@ Trips abroad | No fee and no authorisation for most European countries |
 
 - Licence. The UK government says a UK photocard licence is enough to drive in Switzerland. National asks for an international driving permit (IDP) if your licence is not in Latin script, on top of the licence itself. Our [IDP guide](https://carrentalgrid.com/guides/international-driving-permit-car-rental/) explains which permit to get.
 - Debit cards. Do not rely on one. Europcar's Switzerland page says it accepts neither debit nor prepaid cards. See [how to rent without a credit card](https://carrentalgrid.com/guides/how-to-rent-without-a-credit-card/).
-- Years of driving. Discover Cars says you need to have held your licence for one or two years, depending on the company.
+- Years of driving. Discover Cars, our booking partner, says you need to have held your licence for one or two years, depending on the company.
 
 The deposit and the excess are different things. Our guides to [rental deposits](https://carrentalgrid.com/guides/how-car-rental-deposits-work/) and the [excess](https://carrentalgrid.com/insurance/rental-car-excess/) explain when each one costs you money.
 
@@ -5779,13 +5779,15 @@ Choose the Swiss side if most of your driving is in Switzerland or if you are 21
 
 National at Geneva Airport | Swiss side | French side |
 
-Minimum age | 21 | 18, but larger cars need a licence held for 3 to 10 years |
+Minimum age | 21 | 18, but even small cars need a licence held for one year, and larger cars 3 to 10 years |
 
 Fee under 25 | CHF 19.90 a day (21 to 24) | EUR 40 a day (21 to 24), EUR 55 a day (18 to 20) |
 
 Second driver | CHF 9.29 a day | EUR 13 a day |
 
 Deposit | CHF 1,000 or CHF 1,500 | EUR 300 to EUR 2,000 by vehicle |
+
+Excess, if damage cover is included | CHF 2,500 to CHF 4,000 | EUR 2,000 to EUR 4,000 for cars |
 
 Cards | Credit cards | Credit or debit cards; no prepaid cards |
 
@@ -5819,13 +5821,13 @@ Swiss VAT, 8.1 percent on the two fees | CHF 16.55 | Not applicable |
 
 Total extras | CHF 220.88, about EUR 237.68 | About EUR 469.04 |
 
-So the French rental itself has to be at least EUR 231 cheaper before it saves this pair anything. For one driver of 25 or over, the gap is far smaller: EUR 55 plus the vignette, about EUR 98. Below that difference, the Swiss side is the cheaper choice for a trip that uses Swiss motorways.
+So the French rental itself has to be about EUR 231 cheaper before it saves this pair anything. For one driver of 25 or over, the gap is far smaller: EUR 55 plus the vignette, about EUR 98. Below that difference, the Swiss side is the cheaper choice for a trip that uses Swiss motorways.
 
 If you collect on the French side and never enter Switzerland by car, neither the EUR 55 fee nor the vignette applies. We converted at ADAC's rate of 19 December 2026 (EUR 1 = CHF 0.9293) and treated the French fees as final prices. Fuel, tolls, damage cover and the rental price are not included. The [total rental cost calculator](https://carrentalgrid.com/tools/total-rental-cost-calculator/) lets you add up your own two offers.
 
 ## Can you drive a Swiss rental car to France, Italy or Germany?
 
-Usually yes, but tell the desk where you live. National in Geneva and Zurich lets its cars go to most European countries free of charge. Its list of exclusions includes Albania, Bosnia, Montenegro, North Macedonia and Turkey.
+Yes if you live outside the EU. If you live in the EU, do not take a Swiss-plated rental into an EU country unless the rental company and customs confirm that you may. National in Geneva and Zurich lets its cars go to most European countries free of charge. Its list of exclusions includes Albania, Bosnia, Montenegro, North Macedonia and Turkey.
 
 Residents of the EU have an extra step. Your Europe, the European Commission's advice site, says special customs rules apply when an EU resident drives a car rented in a non-EU country inside the EU. It says most Swiss companies supply cars with EU plates to EU residents, and that you should tell the company in advance and check. Discover Cars puts it more strictly: it says EU residents may not drive a Swiss-plated rental in the EU and suggests renting in the EU instead.
 
@@ -5842,7 +5844,7 @@ In snow, yes in practice, although Swiss law sets no general duty and no fixed d
 
 When | No fixed period | 1 November to 31 March, in marked zones |
 
-What is required | A car that is safe in the conditions | Winter tyres, or chains or snow socks in the car |
+What is required | A car that is safe in the conditions; winter equipment on passes kept open in winter, says ADAC | Winter tyres, or chains or snow socks in the car |
 
 Tyre marking | None set | Alpine symbol (3PMSF); M+S alone also needs chains or socks |
 
@@ -5856,7 +5858,7 @@ The French column matters if your ski trip from Geneva ends at a French resort. 
 
 ## Which Swiss passes close in winter, and what can you use instead?
 
-Many high passes close from about October or November to April or May, depending on snow. ADAC names four that are normally kept open all year: Julier, Lukmanier, Simplon and Bernina. Winter equipment is compulsory on them, and chains may be required.
+Many high passes close from about October or November to April or May, depending on snow. ADAC names four that are normally kept open all year: Julier, Lukmanier, Simplon and Bernina. There is no general winter tyre duty in Switzerland, but ADAC says winter equipment is required on these four passes in winter, and chains too, depending on the snow.
 
 Pass or route | What you can use instead | Price for a car, one way |
 
@@ -5876,7 +5878,7 @@ A midweek return through the Lötschberg therefore adds CHF 56, and a Friday to 
 
 ## Which Swiss road rules catch visitors out?
 
-Speeding is the expensive one. ADAC lists fines from EUR 195 for 20 km/h over the limit. At more than 50 km/h over, fines are set in daily rates (Tagessätze) and start at 60 of them.
+Speeding is the expensive one. ADAC lists fines from EUR 195 for 20 km/h over the limit. At more than 50 km/h over, fines are set in daily rates (Tagessätze) and start at 60 of them. ADAC adds that serious offences can also bring prison, loss of your licence and confiscation of the car.
 
 Rule | In Switzerland |
 
@@ -5891,8 +5893,6 @@ Red light | ADAC lists EUR 270 |
 Lights | Dipped headlights or daytime running lights, all year |
 
 Mountain roads | The car going uphill has priority. Buses and trucks have priority over cars in both directions |
-
-Children | Child seat required, except for children over 12 who are also taller than 1.50 m |
 
 Speed camera apps | Devices that warn of speed checks are banned, and that includes a satnav with the function |
 
@@ -5925,7 +5925,7 @@ Summer tyres and a mountain route | Ask for another car, or for chains and a dem
 
 You are at the wrong side of the airport | Call the number on the voucher before the pick-up time passes, then follow the "French Sector" or "Rental Car" signs |
 
-Live in the EU and the car has Swiss plates | Say you plan to enter the EU and ask for EU plates. Do not drive across until you have an answer in writing |
+Live in the EU and the car has Swiss plates | Say you plan to enter the EU and ask for EU plates. Do not drive a Swiss-plated car across: get EU plates, or rent on the EU side |
 
 Closed pass on the way back | Use the tunnel or car train above, and call the company if you will be late |
 
@@ -5966,7 +5966,7 @@ Do not assume so. National charges a one-way fee when a Swiss car is returned to
 Every rule, fee and figure in this guide comes from these pages, all opened on 23 December 2026. We could not open the Swiss customs office or TCS pages this time, so check them for vignette sales and live pass status. Rental terms change: check the conditions of your own offer before you book.
 
 - [National Car Rental, Geneva Airport, Swiss side: location policies (age 21, young driver fee CHF 19.90 a day, CHF 1,000 or 1,500 deposit, excess, additional driver, cross-border, one-way), checked 23 December 2026](https://www.nationalcar.com/en/car-rental-locations/ch/geneva-airport-ksn9.html)
-- [National Car Rental, Geneva Airport, French side: location policies (age 18, daily fees, EUR 55 cross-border fee, deposit, cards, winter equipment, directions), checked 23 December 2026](https://www.nationalcar.com/en/car-rental-locations/fr/geneva-airport-french-side-f5lw.html)
+- [National Car Rental, Geneva Airport, French side: location policies (age 18, daily fees, EUR 55 cross-border fee, deposit, excess, cards, winter equipment, directions), checked 23 December 2026](https://www.nationalcar.com/en/car-rental-locations/fr/geneva-airport-french-side-f5lw.html)
 - [National Car Rental, Zurich Airport: location policies (same main terms as Geneva), checked 23 December 2026](https://www.nationalcar.com/en/car-rental-locations/ch/zurich-airport-ksn6.html)
 - [Europcar, Geneva Airport Ferney-Voltaire, French side (location, return by the customs road and P21, cross-border fee, vignette), checked 23 December 2026](https://www.europcar.co.uk/en-gb/places/car-hire-france/ferney-voltaire/geneva-airport-ferney-voltaire-french-side)
 - [Europcar, car hire in Switzerland (accepted cards), checked 23 December 2026](https://www.europcar.co.uk/en-gb/places/car-rental-switzerland)
@@ -5976,14 +5976,14 @@ Every rule, fee and figure in this guide comes from these pages, all opened on 2
 - [ADAC, Swiss e-vignette (plate, validity, Gotthard tunnel; in German), checked 23 December 2026](https://www.adac.de/fahrzeugwelt/maut-vignette/schweiz/)
 - [ADAC, questions on the Swiss vignette (CHF 200 fine, validity dates, plate changes; in German), checked 23 December 2026](https://www.adac.de/fahrzeugwelt/faq/faq-mautportal/faq-schweiz/)
 - [ADAC, toll rules for rental cars in Europe (plate known only at pick-up; in German), checked 23 December 2026](https://www.adac.de/fahrzeugwelt/magazin/reise-freizeit/mautregeln-mietwagen/)
-- [ADAC, driving in Switzerland (speed limits, tyres, chains, priority, parking zones; in German), checked 23 December 2026](https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/schweiz/fahrzeug/)
+- [ADAC, driving in Switzerland (speed limits, serious offences, tyres, chains, priority, parking zones; in German), checked 23 December 2026](https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/schweiz/fahrzeug/)
 - [ADAC, winter tyre rules abroad (Switzerland and France; in German), checked 23 December 2026](https://www.adac.de/verkehr/recht/verkehrsvorschriften-ausland/winterreifen-schneekette/)
 - [ADAC, winter closures of Alpine passes (passes open all year; in German), dated 31 March 2026, checked 23 December 2026](https://www.adac.de/news/reise-wintersperren-alpen/)
 - [ADAC, fines in Switzerland (fine table of April 2025; in German), checked 23 December 2026](https://www.adac.de/verkehr/recht/bussgeld-punkte/ausland/bussgeld-schweiz/)
 - [ADAC, fuel and charging in Switzerland (prices of 20 December 2026; in German), checked 23 December 2026](https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/schweiz/tanken-laden/)
 - [ADAC, good to know in Switzerland (exchange rate of 19 December 2026, breakdown advice, 112; in German), checked 23 December 2026](https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/schweiz/wissenswertes/)
 - [European Commission, Your Europe, car rental abroad (EU residents and Swiss rental cars), checked 23 December 2026](https://europa.eu/youreurope/citizens/travel/driving-abroad/car-rental-abroad/index_en.htm)
-- [European Commission, Your Europe, road rules in Switzerland (alcohol, child seats, triangle, phones), last checked by the Commission 18 September 2024, checked 23 December 2026](https://europa.eu/youreurope/citizens/travel/driving-abroad/road-rules-and-safety/switzerland/index_en.htm)
+- [European Commission, Your Europe, road rules in Switzerland (alcohol, triangle, phones), last checked by the Commission 18 September 2024, checked 23 December 2026](https://europa.eu/youreurope/citizens/travel/driving-abroad/road-rules-and-safety/switzerland/index_en.htm)
 - [UK Foreign, Commonwealth and Development Office, Switzerland travel advice, safety and security (licence, vignette, winter equipment), checked 23 December 2026](https://www.gov.uk/foreign-travel-advice/switzerland/safety-and-security)
 - [Wikipedia, Car shuttle train (Swiss routes and stations), checked 23 December 2026](https://en.wikipedia.org/wiki/Car_shuttle_train)
 - [Wikipedia, Lötschberg Tunnel (car train, about 20 minutes), checked 23 December 2026](https://en.wikipedia.org/wiki/L%C3%B6tschberg_Tunnel)

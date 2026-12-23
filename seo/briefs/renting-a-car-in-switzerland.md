@@ -1,7 +1,7 @@
 # Brief: Renting a car in Switzerland
 
 - URL: https://carrentalgrid.com/guides/renting-a-car-in-switzerland/
-- Date: 2026-12-23 (2026-12-23T15:01:00Z). Task: ORDER-20261223 (branch only; not deployed)
+- Date: 2026-12-23 (2026-12-23T15:13:36Z). Task: ORDER-20261223 (branch only; not deployed)
 - Primary query: renting a car in Switzerland. Secondary: Switzerland vignette rental car, Geneva airport French side or Swiss side car rental, winter tyres, mountain passes. Search volume: not_measured.
 - Added value: the same company's published terms at both Geneva Airport desks side by side, with a worked break-even (EUR 231 for a 23-year-old plus second driver, EUR 98 for one driver of 25 or over, 7 days, using Swiss motorways). The results seen describe the two sides only in general terms.
 
@@ -13,7 +13,7 @@ Swiss: (7 x 19.90 + 7 x 9.29) = CHF 204.33; x 1.081 VAT = CHF 220.88; / 0.9293 =
 
 ## Sources (all opened with WebFetch on 2026-12-23)
 1. National Car Rental, Geneva Airport, Swiss side: location policies (age 21, young driver fee CHF 19.90 a day, CHF 1,000 or 1,500 deposit, excess, additional driver, cross-border, one-way), checked 23 December 2026 - https://www.nationalcar.com/en/car-rental-locations/ch/geneva-airport-ksn9.html
-2. National Car Rental, Geneva Airport, French side: location policies (age 18, daily fees, EUR 55 cross-border fee, deposit, cards, winter equipment, directions), checked 23 December 2026 - https://www.nationalcar.com/en/car-rental-locations/fr/geneva-airport-french-side-f5lw.html
+2. National Car Rental, Geneva Airport, French side: location policies (age 18, daily fees, EUR 55 cross-border fee, deposit, excess, cards, winter equipment, directions), checked 23 December 2026 - https://www.nationalcar.com/en/car-rental-locations/fr/geneva-airport-french-side-f5lw.html
 3. National Car Rental, Zurich Airport: location policies (same main terms as Geneva), checked 23 December 2026 - https://www.nationalcar.com/en/car-rental-locations/ch/zurich-airport-ksn6.html
 4. Europcar, Geneva Airport Ferney-Voltaire, French side (location, return by the customs road and P21, cross-border fee, vignette), checked 23 December 2026 - https://www.europcar.co.uk/en-gb/places/car-hire-france/ferney-voltaire/geneva-airport-ferney-voltaire-french-side
 5. Europcar, car hire in Switzerland (accepted cards), checked 23 December 2026 - https://www.europcar.co.uk/en-gb/places/car-rental-switzerland
@@ -23,14 +23,14 @@ Swiss: (7 x 19.90 + 7 x 9.29) = CHF 204.33; x 1.081 VAT = CHF 220.88; / 0.9293 =
 9. ADAC, Swiss e-vignette (plate, validity, Gotthard tunnel; in German), checked 23 December 2026 - https://www.adac.de/fahrzeugwelt/maut-vignette/schweiz/
 10. ADAC, questions on the Swiss vignette (CHF 200 fine, validity dates, plate changes; in German), checked 23 December 2026 - https://www.adac.de/fahrzeugwelt/faq/faq-mautportal/faq-schweiz/
 11. ADAC, toll rules for rental cars in Europe (plate known only at pick-up; in German), checked 23 December 2026 - https://www.adac.de/fahrzeugwelt/magazin/reise-freizeit/mautregeln-mietwagen/
-12. ADAC, driving in Switzerland (speed limits, tyres, chains, priority, parking zones; in German), checked 23 December 2026 - https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/schweiz/fahrzeug/
+12. ADAC, driving in Switzerland (speed limits, serious offences, tyres, chains, priority, parking zones; in German), checked 23 December 2026 - https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/schweiz/fahrzeug/
 13. ADAC, winter tyre rules abroad (Switzerland and France; in German), checked 23 December 2026 - https://www.adac.de/verkehr/recht/verkehrsvorschriften-ausland/winterreifen-schneekette/
 14. ADAC, winter closures of Alpine passes (passes open all year; in German), dated 31 March 2026, checked 23 December 2026 - https://www.adac.de/news/reise-wintersperren-alpen/
 15. ADAC, fines in Switzerland (fine table of April 2025; in German), checked 23 December 2026 - https://www.adac.de/verkehr/recht/bussgeld-punkte/ausland/bussgeld-schweiz/
 16. ADAC, fuel and charging in Switzerland (prices of 20 December 2026; in German), checked 23 December 2026 - https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/schweiz/tanken-laden/
 17. ADAC, good to know in Switzerland (exchange rate of 19 December 2026, breakdown advice, 112; in German), checked 23 December 2026 - https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/schweiz/wissenswertes/
 18. European Commission, Your Europe, car rental abroad (EU residents and Swiss rental cars), checked 23 December 2026 - https://europa.eu/youreurope/citizens/travel/driving-abroad/car-rental-abroad/index_en.htm
-19. European Commission, Your Europe, road rules in Switzerland (alcohol, child seats, triangle, phones), last checked by the Commission 18 September 2024, checked 23 December 2026 - https://europa.eu/youreurope/citizens/travel/driving-abroad/road-rules-and-safety/switzerland/index_en.htm
+19. European Commission, Your Europe, road rules in Switzerland (alcohol, triangle, phones), last checked by the Commission 18 September 2024, checked 23 December 2026 - https://europa.eu/youreurope/citizens/travel/driving-abroad/road-rules-and-safety/switzerland/index_en.htm
 20. UK Foreign, Commonwealth and Development Office, Switzerland travel advice, safety and security (licence, vignette, winter equipment), checked 23 December 2026 - https://www.gov.uk/foreign-travel-advice/switzerland/safety-and-security
 21. Wikipedia, Car shuttle train (Swiss routes and stations), checked 23 December 2026 - https://en.wikipedia.org/wiki/Car_shuttle_train
 22. Wikipedia, Lötschberg Tunnel (car train, about 20 minutes), checked 23 December 2026 - https://en.wikipedia.org/wiki/L%C3%B6tschberg_Tunnel
