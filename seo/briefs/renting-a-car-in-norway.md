@@ -36,3 +36,6 @@ Not reachable: autopass.no, vegvesen.no, visitnorway.com, epass24.com, enterpris
 - `norwayferry`: Scenic Ferry Ride through Norway's Majestic Fjords, Lars H Knudsen, https://www.pexels.com/photo/scenic-ferry-ride-through-norway-s-majestic-fjords-35493454/, 5392x3297
 - `norwaysnowroad`: Scenic Winter Road in Snowy Norwegian Landscape, Raul Ling, https://www.pexels.com/photo/scenic-winter-road-in-snowy-norwegian-landscape-29823030/, 6700x3769
 - `trollstigen`: Scenic view of Trollstigen mountain pass in Norway, Rino Adamo, https://www.pexels.com/photo/scenic-view-of-trollstigen-mountain-pass-in-norway-34958216/, 5184x3456
+
+## Correction 2026-12-23 (YH-20261223-701 to 703)
+Toll, ferry, speed-limit and tyre rules moved from ADAC/Wikipedia to AutoPASS, AutoPASS for ferry and Statens vegvesen. Those sites could not be opened (network), so each statement was read in a WebSearch extract of the page listed in the guide's Sources. Wikipedia entries for Speed limits, AutoPASS and Atlantic Ocean Tunnel dropped.

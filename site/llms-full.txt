@@ -5122,7 +5122,7 @@ General guidance. Exact amounts, rules and exclusions are set by each rental com
 # Renting a car in Norway: what to know before you drive
 
 URL: https://carrentalgrid.com/guides/renting-a-car-in-norway/
-Last updated: 2026-12-22
+Last updated: 2026-12-23
 
 ## Can a visitor rent a car in Norway?
 
@@ -5150,7 +5150,7 @@ Under 19 | No rental category is listed |
 
 28 and over | All vehicles; no maximum age |
 
-National's Bergen and Tromsø airport pages show the same limits. Other companies differ: Discover Cars says some suppliers in Norway charge a young driver fee between 22 and 25 and a senior fee over 65, and that you need to have held your licence for at least two years. Put the real driver age into the search, and see our guide to [renting under 25](https://carrentalgrid.com/guides/renting-a-car-under-25/).
+National's Bergen and Tromsø airport pages show the same limits. Other companies differ: Discover Cars says some suppliers in Norway charge a young driver fee between 22 and 25 and a senior fee over 65, and that you need to have held your licence for at least two years, against one year at National. Check the licence rule of the supplier in your offer before you pay. Put the real driver age into the search, and see our guide to [renting under 25](https://carrentalgrid.com/guides/renting-a-car-under-25/).
 
 ## What deposit and card do you need?
 
@@ -5174,15 +5174,15 @@ You drive through and pay later. ADAC counts more than 400 toll stations, marked
 
 - Who gets the bill. The rental company, then you. Discover Cars says most rental cars carry an AutoPASS transponder, and that the company later charges your card or takes the tolls from your deposit.
 
-- Extra fees. Discover Cars says some companies charge for the transponder. Ask whether there is also an administration fee for tolls.
+- Extra fees. Discover Cars says some companies charge for the transponder. Ask whether there is also an administration fee for tolls. The tag itself is not a legal must for a car: AutoPASS says a vehicle without one is photographed and invoiced at the normal rate, with no penalty.
 
-- Several stations in one city. ADAC says a one-hour rule applies in city toll areas with several stations: you pay for one passage an hour.
+- Several stations in one city. In a city toll ring you pay for one passage an hour. The road authority, Statens vegvesen, says in its 2025 toll report that this has covered all vehicles, with or without an AutoPASS agreement, since autumn 2023.
 
 - Busy times. In Oslo, Bergen and Trondheim, ADAC says tolls are higher in the Monday to Friday rush hours. Oslo drops the rush-hour increase in July.
 
-Do you need to register with Epass24? Probably not. ADAC suggests registering a rental car that has no transponder, but the same page says Epass24 bills only vehicles with foreign plates. A car rented in Norway normally has Norwegian plates, so its tolls go to the rental company. Registration matters if you rent in Sweden, Denmark or Germany and drive in: ask that company whether it or you should register the plate.
+Do you need to register with Epass24? Probably not. ADAC suggests registering a rental car that has no transponder, but the same page says Epass24 bills only vehicles with foreign plates. A car rented in Norway normally has Norwegian plates, so its tolls go to the rental company. Registration matters if you rent in Sweden, Denmark or Germany and drive in. AutoPASS says the invoice for an unregistered rental car goes to the rental company, which may add an administration fee, and that you should register only for your rental dates. Ask that company whether it or you should register the plate.
 
-One piece of old advice to ignore. Some guides still say you must stop and pay at the Atlantic Ocean Tunnel near Kristiansund. According to Wikipedia, it has been free for all vehicles since 1 July 2020.
+One piece of old advice to ignore. Some guides still say you must stop and pay at the Atlantic Ocean Tunnel near Kristiansund. Statens vegvesen's 2020 toll report says toll collection there stopped on 1 July 2020.
 
 Before you leave the desk, ask three things: is there a transponder in the car, what is the fee on top of the tolls, and when will the charge reach your card? National's Oslo page does not mention tolls at all, so get the answer in writing. On remote private roads, ADAC adds, you may have to pay a separate road fee yourself, often online. Our guide to [rental car tolls](https://carrentalgrid.com/guides/rental-car-tolls/) covers how to check the charge afterwards.
 
@@ -5190,17 +5190,21 @@ Before you leave the desk, ask three things: is there a transponder in the car, 
 
 Usually yes, but check the agreement. National at Oslo, Bergen and Tromsø airports says ferry crossings with the car are permitted. On the west coast and in the north, a car ferry can be part of the road rather than a detour, so count the crossings on your route when you plan the day.
 
-- How you pay. Wikipedia says AutoPASS is accepted on more and more ferries, but that only a few crossings are fully automatic and most are still manual. Ask the desk whether fares will be charged through the car or whether you pay on board.
+- How you pay. On ferries in the AutoPASS for ferry scheme, the number plate or tag is read as you board. Without a tag or an agreement, the scheme says, the owner of the vehicle gets a full-price invoice. For a rental car that is the rental company, so ask how it passes the bill on and what it adds.
 
-- Discounts. The large ferry discount, 50 percent (40 for companies), belongs to people with their own prepaid AutoPASS ferry account. Wikipedia says customers cannot make their own AutoPASS contract for a Norwegian rental car, so budget for full fares unless the rental company tells you otherwise.
+- Paying with your own card. The scheme's FerryPay option charges your card the full fare, and you can add a car you do not own. One of its pages asks you to register at least two days before the crossing. First ask the desk whether the car already has a tag, so that you know who will be charged.
 
-- Electric cars. ADAC says electric cars get 50 percent off ferry fares, so mention it when you buy a ticket. It also warns that some shipping companies refuse electric, hybrid and hydrogen cars. Check before you rely on one crossing.
+- Discounts. A prepaid AutoPASS ferry agreement takes 50 percent off (40 percent for companies), and a tag without that agreement takes 10 percent off. Each tag is registered to one vehicle, so in a rental car budget for full fares unless the company tells you otherwise.
+
+- Electric cars. The ferry scheme says electric cars registered with it get a lower electric-car rate automatically; ADAC puts the reduction at 50 percent. Ask whether the rental car is registered that way. ADAC also warns that some shipping companies refuse electric, hybrid and hydrogen cars. Check before you rely on one crossing.
 
 ## Do you need winter tyres in Norway?
 
 In snow or ice, yes, in practice. For a normal car there is no fixed date on which winter tyres become compulsory; what counts is the road. The published advice does not match word for word:
 
 Source | What it says for cars up to 3.5 tonnes |
+
+Statens vegvesen, the road authority | At least 3 mm of tread from 1 November to the first Sunday after Easter Monday, and from 16 October to 30 April in Nordland, Troms and Finnmark; 1.6 mm in the rest of the year |
 
 UK government | You must use winter tyres with at least 3 mm of tread if snow or ice covers the road; you may also need studded tyres or chains |
 
@@ -5210,11 +5214,11 @@ European Commission | If snow or ice can be expected, the vehicle must carry cha
 
 The safe answer for a renter is simple: for a winter trip, book a car with winter tyres, check the tread at pick-up, and ask whether chains are supplied and how to fit them. Discover Cars says many companies in northern Norway provide winter tyres, and highly recommends studded ones there.
 
-Studded tyres have a season. The European Commission gives 1 November to the first Monday after Easter Monday, and 16 October to 30 April in Nordland, Troms and Finnmark. ADAC's dates differ by a day or so, and it adds that some cities charge a fee for studded tyres. You can [search for rentals with winter tyres](https://carrentalgrid.com/rental-options/winter-tires/) and check whether they are included or an extra.
+Studded tyres have a season. Statens vegvesen allows them from 1 November to the first Sunday after Easter Monday, and from 16 October to 30 April in Nordland, Troms and Finnmark. ADAC adds that some cities charge a fee for studded tyres. You can [search for rentals with winter tyres](https://carrentalgrid.com/rental-options/winter-tires/) and check whether they are included or an extra.
 
 ## Which mountain roads close in winter?
 
-Some of the best-known ones close for months. Do not plan a route from summer photos: check the road status with the Norwegian road authority, Statens vegvesen, on the day.
+Some of the best-known ones close for months. Do not plan a route from summer photos: check the live road status with the Norwegian road authority on the day, at [vegvesen.no/trafikk](https://www.vegvesen.no/trafikk) or by calling 175 (English spoken).
 
 Road | What to expect |
 
@@ -5238,9 +5242,9 @@ Rule | In Norway |
 
 Speed in towns | 50 km/h unless signs say otherwise |
 
-Speed outside towns | 80 km/h unless signs say otherwise |
+Speed outside towns | 80 km/h unless signs say otherwise; this is the default |
 
-Motorways | Follow the signs: ADAC gives 90 km/h unless a higher limit is signed, the European Commission 100 km/h, and some stretches are signed 110 km/h |
+Motorways | Follow the signs: 80, 90, 100 or 110 km/h, depending on the stretch |
 
 Alcohol | 0.2 g/l, a quarter of the limit in England; roadside checks are frequent |
 
@@ -5264,7 +5268,7 @@ It suits many trips in the south, and takes more planning in the far north. ADAC
 
 - Fuel prices. ADAC listed petrol at NOK 25.24 a litre and diesel at NOK 25.68 on 20 December 2026, so filling a 50-litre tank with petrol costs about NOK 1,262. Prices are often higher in remote areas.
 
-- Tolls. ADAC says electric cars pay reduced tolls once the vehicle is registered for them. In a rental car, ask whether the company passes that reduction on.
+- Tolls. AutoPASS says zero-emission cars can get 30 to 100 percent off with a valid agreement and tag, depending on the toll project. In a rental car, ask whether the company passes that reduction on.
 
 - Diesel warning. Never fill up from a pump marked avgiftsfri. That tax-free diesel is reserved for bus companies, and ADAC warns of heavy fines.
 
@@ -5336,7 +5340,7 @@ Not at every company. National at Oslo Airport does not accept debit cards, and 
 
 **Are winter tyres mandatory in Norway?**
 
-The UK government says you must use winter tyres with at least 3 mm of tread if snow or ice covers the road. ADAC says cars on summer tyres must have snow chains in those conditions. There is no fixed start date for cars up to 3.5 tonnes.
+The UK government says you must use winter tyres with at least 3 mm of tread if snow or ice covers the road. ADAC says cars on summer tyres must have snow chains in those conditions. No fixed date makes winter tyres compulsory on cars up to 3.5 tonnes, but the road authority requires at least 3 mm of tread from 1 November to the first Sunday after Easter Monday, and from 16 October to 30 April in the far north.
 
 **Can I take a rental car on a ferry in Norway?**
 
@@ -5348,8 +5352,18 @@ With the rental company's permission. National at Oslo Airport charges NOK 250 a
 
 ## Sources
 
-Every rule, fee and figure in this guide comes from these pages, all opened on 22 December 2026. We could not open the Norwegian road authority or AutoPASS sites this time, so check them for live road status and toll prices. Rental terms change: check the conditions of your own offer before you book.
+Every rule, fee and figure in this guide comes from these pages. The rental, ADAC, government and Wikipedia pages were opened on 22 December 2026. The Norwegian road authority, AutoPASS and AutoPASS ferry sites would not load for us, so we read those pages as quoted in search results on 23 December 2026. Check them for live road status and current toll and ferry prices. Rental terms change: check the conditions of your own offer before you book.
 
+- [AutoPASS, foreign vehicles (rented cars, Epass24 registration, invoice to the rental company), read in search results on 23 December 2026](https://www.autopass.no/visitors-payment)
+- [AutoPASS, foreign vehicles (cars without a tag, zero-emission discounts of 30 to 100 percent), read in search results on 23 December 2026](https://www.autopass.no/en/user/foreign-vehicles-2/)
+- [Statens vegvesen, toll report for 2025 (one-hour rule for all vehicles; in Norwegian), read in search results on 23 December 2026](https://www.autopass.no/siteassets/filer-og-vedlegg/10.-arsrapporter/2025-arsrapport-bompenger.pdf)
+- [Statens vegvesen, toll report for 2020 (end of tolls in the Atlantic Ocean Tunnel; in Norwegian), read in search results on 23 December 2026](https://www.autopass.no/siteassets/filer-og-vedlegg/10.-arsrapporter/2020-arsrapport-bompenger.pdf)
+- [AutoPASS for ferry, questions and answers (50, 40 and 10 percent discounts, electric cars, full-price invoice), read in search results on 23 December 2026](https://autopassferje.no/en/faq/)
+- [AutoPASS for ferry, FerryPay (own card, vehicles you do not own, full fare), read in search results on 23 December 2026](https://autopassferje.no/en/ferrypay-en/)
+- [Statens vegvesen, Motorcycling in Norway (general limits of 50 and 80 km/h, signed motorway limits), read in search results on 23 December 2026](https://www.vegvesen.no/en/traffic-information/traffic-safety/safety-for-motorcyclists/motorcycling-in-norway/)
+- [Statens vegvesen, Trucker's Guide 2025 (motorways signed 80, 90, 100 or 110 km/h), read in search results on 23 December 2026](https://www.vegvesen.no/globalassets/kjoretoy/yrkestransport/truckersguide/685_statens-vegvesen_truckers-guide-engelsk_korr01-ny.pdf?v=48e5bd)
+- [Statens vegvesen, tyre requirements (tread depth and studded tyre dates), read in search results on 23 December 2026](https://www.vegvesen.no/en/vehicles/own-and-maintain/tyre-requirements/)
+- [Statens vegvesen, traffic information (live road status, phone 175), read in search results on 23 December 2026](https://www.vegvesen.no/en/traffic-information/traffic-information/the-npras-traffic-app/)
 - [National Car Rental, Oslo Gardermoen Airport location policies (ages, NOK 100 young driver fee, IDP rule, accepted cards, NOK 10,000 deposit, excess, additional driver, after-hours, cross-border and ferry rules), checked 22 December 2026](https://www.nationalcar.com/en/car-rental-locations/no/oslo-gardermoen-airport-kn03.html)
 - [National Car Rental, Bergen Airport location policies (same age limits, ferry crossings permitted), checked 22 December 2026](https://www.nationalcar.com/en/car-rental-locations/no/bergen-airport-knnk.html)
 - [National Car Rental, Tromsø Langnes Airport location policies (same age limits, ferry crossings permitted), checked 22 December 2026](https://www.nationalcar.com/en/car-rental-locations/no/tromso-langnes-airport-knng.html)
@@ -5358,14 +5372,11 @@ Every rule, fee and figure in this guide comes from these pages, all opened on 2
 - [UK Foreign, Commonwealth and Development Office, Norway travel advice, safety and security (90 days on a UK photocard, winter tyres, headlights, alcohol, priority, on-the-spot fines), checked 22 December 2026](https://www.gov.uk/foreign-travel-advice/norway/safety-and-security)
 - [GOV.UK, international driving permits (Norway: 1968 IDP, not needed with a UK photocard licence), checked 22 December 2026](https://www.gov.uk/driving-abroad/international-driving-permit)
 - [UK Foreign, Commonwealth and Development Office, getting help in Norway (emergency numbers 110, 112 and 113), checked 22 December 2026](https://www.gov.uk/foreign-travel-advice/norway/getting-help)
-- [ADAC, tolls in Norway (more than 400 toll stations, city tolls, one-hour rule, rush-hour prices, Epass24, rental cars; in German), checked 22 December 2026](https://www.adac.de/reise-freizeit/maut-vignette/norwegen/)
-- [ADAC, driving in Norway (speed limits, tyres and chains, studs, vest rule for rental cars, convoy driving, wildlife accidents; in German), checked 22 December 2026](https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/norwegen/fahrzeug/)
+- [ADAC, tolls in Norway (more than 400 toll stations, city tolls, rush-hour prices, Epass24, rental cars; in German), checked 22 December 2026](https://www.adac.de/reise-freizeit/maut-vignette/norwegen/)
+- [ADAC, driving in Norway (tyres and chains, studs, vest rule for rental cars, convoy driving, wildlife accidents; in German), checked 22 December 2026](https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/norwegen/fahrzeug/)
 - [ADAC, fuel and charging in Norway (prices of 20 December 2026, charging network of February 2026, ferries and electric cars; in German), checked 22 December 2026](https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/norwegen/tanken-laden/)
 - [ADAC, good to know in Norway (NOK 10.7 to the euro, breakdown advice; in German), checked 22 December 2026](https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/norwegen/wissenswertes/)
-- [European Commission, Your Europe, road rules and safety in Norway (speed and alcohol limits, studded tyre season, chains, equipment), last checked by the Commission 18 September 2024, checked 22 December 2026](https://europa.eu/youreurope/citizens/travel/driving-abroad/road-rules-and-safety/norway/index_en.htm)
-- [Wikipedia, Speed limits in Norway (50 and 80 km/h general limits; 100 and 110 km/h on motorways), checked 22 December 2026](https://en.wikipedia.org/wiki/Speed_limits_in_Norway)
-- [Wikipedia, AutoPASS (no customer contracts for Norwegian rental cars, ferry payment and discounts), checked 22 December 2026](https://en.wikipedia.org/wiki/AutoPASS)
-- [Wikipedia, Atlantic Ocean Tunnel (toll-free since 1 July 2020), checked 22 December 2026](https://en.wikipedia.org/wiki/Atlantic_Ocean_Tunnel)
+- [European Commission, Your Europe, road rules and safety in Norway (alcohol limit, chains, equipment), last checked by the Commission 18 September 2024, checked 22 December 2026](https://europa.eu/youreurope/citizens/travel/driving-abroad/road-rules-and-safety/norway/index_en.htm)
 - [Wikipedia, Trollstigen (normal season, eleven hairpin bends, opening dates for 2026 and 2027), checked 22 December 2026](https://en.wikipedia.org/wiki/Trollstigen)
 - [Wikipedia, National Tourist Routes in Norway (winter closures of Sognefjellsvegen, Valdresflye and Gamle Strynefjellsvegen), checked 22 December 2026](https://en.wikipedia.org/wiki/National_Tourist_Routes_in_Norway)
 - [Wikipedia, Norwegian National Road 7 (winter storm closures on Hardangervidda), checked 22 December 2026](https://en.wikipedia.org/wiki/Norwegian_National_Road_7)
@@ -5746,7 +5757,7 @@ Excess | CHF 2,500 to CHF 4,000 by car class, if damage and theft cover is in yo
 Trips abroad | No fee and no authorisation for most European countries |
 
 - Licence. The UK government says a UK photocard licence is enough to drive in Switzerland. National asks for an international driving permit (IDP) if your licence is not in Latin script, on top of the licence itself. Our [IDP guide](https://carrentalgrid.com/guides/international-driving-permit-car-rental/) explains which permit to get.
-- Debit cards. Do not rely on one. Europcar's Switzerland page says it accepts neither debit nor prepaid cards. See [how to rent without a credit card](https://carrentalgrid.com/guides/how-to-rent-without-a-credit-card/).
+- Debit cards. Do not rely on one. National's Geneva and Zurich airport desks list credit cards only, and Europcar's Switzerland page says it accepts neither debit nor prepaid cards. Discover Cars says most suppliers require a credit card in the main driver's name. See [how to rent without a credit card](https://carrentalgrid.com/guides/how-to-rent-without-a-credit-card/).
 - Years of driving. Discover Cars, our booking partner, says you need to have held your licence for one or two years, depending on the company.
 
 The deposit and the excess are different things. Our guides to [rental deposits](https://carrentalgrid.com/guides/how-car-rental-deposits-work/) and the [excess](https://carrentalgrid.com/insurance/rental-car-excess/) explain when each one costs you money.
@@ -5755,27 +5766,27 @@ The deposit and the excess are different things. Our guides to [rental deposits]
 
 It should be. Discover Cars says a car rented in Switzerland should already have the vignette when you receive it, while a car rented in France, Italy, Germany or Austria needs one bought on the way in. Check for the sticker on the inside of the windscreen, or ask the desk to confirm a digital one, before you drive off.
 
-Vignette question | Answer from ADAC, the German automobile club |
+Vignette question | Answer from the Swiss authorities |
 
-Price | CHF 40 (EUR 45 when bought from ADAC). There is no day, week or month version |
+Price | CHF 40, sticker or digital. There is no cheaper version for a shorter stay |
 
-Where you need it | Motorways and motorway-like main roads |
+Where you need it | Motorways and motorway-like main roads (ADAC) |
 
 How long it lasts | 14 months: the 2026 vignette runs until 31 January 2027, the 2027 one from 1 December 2026 to 31 January 2028 |
 
-Sticker or digital | Both are valid. The digital one is tied to one number plate and cannot move to another car |
+Sticker or digital | Both are valid. The digital one is tied to the number plate and works as soon as you buy it; the sticker is tied to the car |
 
-Driving without one | CHF 200 fine plus the CHF 40 vignette, so CHF 240 |
+Driving without one | CHF 200 fine, and you must buy the CHF 40 vignette as well |
 
 Collecting a car in January? A 2026 sticker is still good until the 31st. If you return the car later than that, it needs the 2027 one.
 
-Bringing a rental car in from abroad? You often learn the plate number only at pick-up, so you cannot safely buy a digital vignette before then. ADAC says it must be registered before you use the motorway and is valid at once, but that the plate generally cannot be changed afterwards. The UK government says stickers are sold at most border crossings, petrol stations and post offices.
+Bringing a rental car in from abroad? You often learn the plate number only at pick-up, so you cannot safely buy a digital vignette before then. ADAC says it must be registered before you use the motorway and is valid at once, but that the plate generally cannot be changed afterwards. You can also buy a vignette from customs at the border; the UK government says stickers are sold at most border crossings, petrol stations and post offices. The customs office (BAZG) sells the digital one at [its own portal](https://www.bazg.admin.ch/en/electronic-vignette-via-portal-purchase) for exactly CHF 40, while other sellers may add a fee. The same portal can show whether a plate already has one, but only if the buyer made it publicly viewable.
 
 The vignette also covers the Gotthard motorway tunnel. Two tunnels charge separately, and so do the car trains: see the [pass and tunnel table](#passes-and-car-trains) below. For other countries, see [rental car tolls](https://carrentalgrid.com/guides/rental-car-tolls/).
 
 ## Geneva Airport: should you rent on the Swiss or the French side?
 
-Choose the Swiss side if most of your driving is in Switzerland or if you are 21 to 24. Consider the French side if you stay in France, if you live in the EU, if you are 18 to 20, or if you only have a debit card. National has a desk on each side of the same airport, and the published terms are not the same:
+Choose the Swiss side if most of your driving is in Switzerland or if you are 21 to 24. Consider the French side if you stay in France, if you live in the EU, if you are 18 to 20, or if you only have a debit card, which National's French desk accepts. National has a desk on each side of the same airport, and the published terms are not the same:
 
 National at Geneva Airport | Swiss side | French side |
 
@@ -5789,7 +5800,7 @@ Deposit | CHF 1,000 or CHF 1,500 | EUR 300 to EUR 2,000 by vehicle |
 
 Excess, if damage cover is included | CHF 2,500 to CHF 4,000 | EUR 2,000 to EUR 4,000 for cars |
 
-Cards | Credit cards | Credit or debit cards; no prepaid cards |
+Cards | Credit cards | Credit or debit cards; no prepaid cards (National's rule, not every company's) |
 
 Driving into the other country | No fee, no authorisation | EUR 55, and you must ask the branch first |
 
@@ -5858,15 +5869,15 @@ The French column matters if your ski trip from Geneva ends at a French resort. 
 
 ## Which Swiss passes close in winter, and what can you use instead?
 
-Many high passes close from about October or November to April or May, depending on snow. ADAC names four that are normally kept open all year: Julier, Lukmanier, Simplon and Bernina. There is no general winter tyre duty in Switzerland, but ADAC says winter equipment is required on these four passes in winter, and chains too, depending on the snow.
+Many high passes close for months. The TCS motoring club gives the usual winter closure as November to May for the Gotthard and November to June for the Furka and the Grimsel, but snow decides the real dates. Check the live status on the day: [TCS pass portal](https://www.tcs.ch/de/tools/verkehrsinfo-verkehrslage/paesse-in-der-schweiz.php) (in German) or [alpen-paesse.ch](https://www.alpen-paesse.ch/en/home/) (in English). ADAC names four that are normally kept open all year: Julier, Lukmanier, Simplon and Bernina. There is no general winter tyre duty in Switzerland, but ADAC says winter equipment is required on these four passes in winter, and chains too, depending on the snow.
 
 Pass or route | What you can use instead | Price for a car, one way |
 
-Gotthard Pass (closed in winter) | Gotthard road tunnel on the motorway | Covered by the vignette |
+Gotthard Pass (usually closed November to May) | Gotthard road tunnel on the motorway | Covered by the vignette |
 
-Furka Pass (seasonal road) | Car train, Oberwald to Realp | CHF 33 |
+Furka Pass (usually closed November to June) | Car train, Oberwald to Realp | CHF 33 |
 
-Great St Bernard Pass (normally closed October to May) | Toll tunnel to the Aosta Valley, designed to stay open all year | CHF 32, or CHF 51 return within 30 days |
+Great St Bernard Pass (closed in winter) | Toll tunnel to the Aosta Valley, designed to stay open all year | CHF 32, or CHF 51 return within 30 days |
 
 Flüela Pass (may close in winter) | Vereina car train, Klosters to Sagliains | CHF 39 December to April, CHF 34 May to November |
 
@@ -5874,21 +5885,37 @@ Bernese Oberland to Valais | Lötschberg car train, Kandersteg to Goppenstein, a
 
 Zernez to Livigno (Italy) | Munt la Schera tunnel, one lane with traffic lights | CHF 25 in winter, CHF 17 in summer; more on winter Saturdays |
 
-A midweek return through the Lötschberg therefore adds CHF 56, and a Friday to Sunday return CHF 62. The vignette does not cover these trains. Prices are from ADAC. We could not open the live Swiss road pages, so check the pass status on the day with the TCS motoring club before you set off, and ask the rental company whether its terms allow car trains.
+A midweek return through the Lötschberg therefore adds CHF 56, and a Friday to Sunday return CHF 62. The vignette does not cover these trains. Prices are from ADAC. Before you set off, ask the rental company whether its terms allow car trains.
 
 ## Which Swiss road rules catch visitors out?
 
-Speeding is the expensive one. ADAC lists fines from EUR 195 for 20 km/h over the limit. At more than 50 km/h over, fines are set in daily rates (Tagessätze) and start at 60 of them. ADAC adds that serious offences can also bring prison, loss of your licence and confiscation of the car.
+Speeding is the expensive one. Small excesses carry a fixed fine in Swiss francs, set by the federal ordinance on fixed fines:
+
+Km/h over the limit | In towns | Outside towns, expressways | Motorways |
+
+1 to 5 | CHF 40 | CHF 40 | CHF 20 |
+
+6 to 10 | CHF 120 | CHF 100 | CHF 60 |
+
+11 to 15 | CHF 250 | CHF 160 | CHF 120 |
+
+16 to 20 | No fixed fine | CHF 240 | CHF 180 |
+
+21 to 25 | No fixed fine | No fixed fine | CHF 260 |
+
+More than 25 | No fixed fine | No fixed fine | No fixed fine |
+
+Where the table shows no fixed fine, the case goes to the prosecutor. The government site ch.ch says you can then usually expect a fine of at least CHF 400, possibly with costs, and much more for serious speeding, where your income counts. It says that 40 km/h or more over the limit in towns, 60 outside towns or 80 on motorways brings a very high monetary penalty and one to four years in prison. ADAC adds that serious offences can also cost you your licence and the car.
 
 Rule | In Switzerland |
 
 Speed limits | 50 km/h in towns, 80 outside towns, 100 on expressways, 120 on motorways, unless signs say otherwise |
 
-Alcohol | 0.5 g/l; 0.1 g/l for new drivers. Fines from EUR 645 |
+Alcohol | 0.5 g/l; 0.1 g/l for new drivers. There is no fixed fine. ch.ch gives around CHF 600 to 800 for 0.5 to 0.79 g/l; from 0.8 g/l you face a driving ban of at least three months, a heavy fine linked to your income and a suspended monetary penalty |
 
-Phone | Hands-free only. ADAC lists EUR 110 |
+Phone | Hands-free only. Fixed fine of CHF 100 |
 
-Red light | ADAC lists EUR 270 |
+Red light | Fixed fine of CHF 250; prosecution if you endanger someone |
 
 Lights | Dipped headlights or daytime running lights, all year |
 
@@ -5898,7 +5925,7 @@ Speed camera apps | Devices that warn of speed checks are banned, and that inclu
 
 Equipment | Warning triangle required; ADAC strongly recommends reflective vests |
 
-ADAC's fine table is dated April 2025 and in euros, so treat the amounts as a guide. A ticket follows the car: the rental company can pass on your details and may add its own fee. See [what happens if you get a speeding ticket](https://carrentalgrid.com/guides/what-happens-if-you-get-a-speeding-ticket/).
+A ticket follows the car: the rental company can pass on your details and may add its own fee. See [what happens if you get a speeding ticket](https://carrentalgrid.com/guides/what-happens-if-you-get-a-speeding-ticket/).
 
 ## How do parking and fuel work, and can you drive to Zermatt?
 
@@ -5963,8 +5990,18 @@ Do not assume so. National charges a one-way fee when a Swiss car is returned to
 
 ## Sources
 
-Every rule, fee and figure in this guide comes from these pages, all opened on 23 December 2026. We could not open the Swiss customs office or TCS pages this time, so check them for vignette sales and live pass status. Rental terms change: check the conditions of your own offer before you book.
+Every rule, fee and figure in this guide comes from these pages. The rental, ADAC, UK, EU and Wikipedia pages were opened on 23 December 2026. The Swiss federal sites, ch.ch, the TCS and alpen-paesse.ch would not load for us, so we read those pages as quoted in search results on the same day. Check them for current fines, vignette sales and live pass status. Rental terms change: check the conditions of your own offer before you book.
 
+- [Swiss Confederation, ordinance on fixed fines, SR 314.11, annex 1 (speeding 303, red light 309.1, phone 311; in Italian), read in search results on 23 December 2026](https://www.fedlex.admin.ch/eli/cc/2019/93/it)
+- [ch.ch, speeding in Switzerland (table of fixed fines; in Romansh), read in search results on 23 December 2026](https://www.ch.ch/rm/surpassaments-sveltezza)
+- [ch.ch, driving over the speed limit (fine of at least CHF 400 after a summons, excessive speeding), read in search results on 23 December 2026](https://www.ch.ch/en/travel-and-emigrate/holidays-in-switzerland/how-to-behave-in-road-traffic/driving-over-the-speed-limit/)
+- [ch.ch, alcohol in road traffic (limits and penalties), read in search results on 23 December 2026](https://www.ch.ch/en/travel-and-emigrate/holidays-in-switzerland/how-to-behave-in-road-traffic/alcohol-in-road-traffic-and-navigation/)
+- [TCS, driving through a red light (CHF 250, when it is prosecuted; in German), read in search results on 23 December 2026](https://www.tcs.ch/de/testberichte-ratgeber/ratgeber/der-tcs-experte/rotlicht-ueberfahren.php)
+- [ch.ch, motorway vignette 2027 (price, validity, CHF 200 fine, points of sale), read in search results on 23 December 2026](https://www.ch.ch/en/travel-and-emigrate/holidays-in-switzerland/how-to-behave-in-road-traffic/motorway-vignette/)
+- [Federal Office for Customs and Border Security (BAZG), vignette questions (CHF 40, sticker or digital, plate check), read in search results on 23 December 2026](https://www.bazg.admin.ch/en/faq-vignette-and-e-vignette-purchase)
+- [TCS, pass portal (live status and usual winter closures; in German), read in search results on 23 December 2026](https://www.tcs.ch/de/tools/verkehrsinfo-verkehrslage/paesse-in-der-schweiz.php)
+- [alpen-paesse.ch, Alpine passes (live status), read in search results on 23 December 2026](https://www.alpen-paesse.ch/en/home/)
+- [Discover Cars help centre, accepted payment cards (most suppliers require a credit card in the main driver's name), read in search results on 23 December 2026](https://help.discovercars.com/hc/en-us/articles/5478974271377-Is-my-payment-card-accepted)
 - [National Car Rental, Geneva Airport, Swiss side: location policies (age 21, young driver fee CHF 19.90 a day, CHF 1,000 or 1,500 deposit, excess, additional driver, cross-border, one-way), checked 23 December 2026](https://www.nationalcar.com/en/car-rental-locations/ch/geneva-airport-ksn9.html)
 - [National Car Rental, Geneva Airport, French side: location policies (age 18, daily fees, EUR 55 cross-border fee, deposit, excess, cards, winter equipment, directions), checked 23 December 2026](https://www.nationalcar.com/en/car-rental-locations/fr/geneva-airport-french-side-f5lw.html)
 - [National Car Rental, Zurich Airport: location policies (same main terms as Geneva), checked 23 December 2026](https://www.nationalcar.com/en/car-rental-locations/ch/zurich-airport-ksn6.html)
@@ -5972,14 +6009,13 @@ Every rule, fee and figure in this guide comes from these pages, all opened on 2
 - [Europcar, car hire in Switzerland (accepted cards), checked 23 December 2026](https://www.europcar.co.uk/en-gb/places/car-rental-switzerland)
 - [Discover Cars, car rental in Geneva (vignette on Swiss cars, cars from neighbouring countries, EU residents); Discover Cars is our booking partner, checked 23 December 2026](https://www.discovercars.com/switzerland/geneva)
 - [Discover Cars, car rental in Switzerland (licence held for one or two years, EU and non-EU residents), checked 23 December 2026](https://www.discovercars.com/switzerland)
-- [ADAC, vignette and tolls in Switzerland (price, validity, tunnels, car trains; in German), checked 23 December 2026](https://www.adac.de/reise-freizeit/maut-vignette/schweiz/)
+- [ADAC, vignette and tolls in Switzerland (where the vignette applies, tunnels, car trains; in German), checked 23 December 2026](https://www.adac.de/reise-freizeit/maut-vignette/schweiz/)
 - [ADAC, Swiss e-vignette (plate, validity, Gotthard tunnel; in German), checked 23 December 2026](https://www.adac.de/fahrzeugwelt/maut-vignette/schweiz/)
-- [ADAC, questions on the Swiss vignette (CHF 200 fine, validity dates, plate changes; in German), checked 23 December 2026](https://www.adac.de/fahrzeugwelt/faq/faq-mautportal/faq-schweiz/)
+- [ADAC, questions on the Swiss vignette (plate changes; in German), checked 23 December 2026](https://www.adac.de/fahrzeugwelt/faq/faq-mautportal/faq-schweiz/)
 - [ADAC, toll rules for rental cars in Europe (plate known only at pick-up; in German), checked 23 December 2026](https://www.adac.de/fahrzeugwelt/magazin/reise-freizeit/mautregeln-mietwagen/)
 - [ADAC, driving in Switzerland (speed limits, serious offences, tyres, chains, priority, parking zones; in German), checked 23 December 2026](https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/schweiz/fahrzeug/)
 - [ADAC, winter tyre rules abroad (Switzerland and France; in German), checked 23 December 2026](https://www.adac.de/verkehr/recht/verkehrsvorschriften-ausland/winterreifen-schneekette/)
 - [ADAC, winter closures of Alpine passes (passes open all year; in German), dated 31 March 2026, checked 23 December 2026](https://www.adac.de/news/reise-wintersperren-alpen/)
-- [ADAC, fines in Switzerland (fine table of April 2025; in German), checked 23 December 2026](https://www.adac.de/verkehr/recht/bussgeld-punkte/ausland/bussgeld-schweiz/)
 - [ADAC, fuel and charging in Switzerland (prices of 20 December 2026; in German), checked 23 December 2026](https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/schweiz/tanken-laden/)
 - [ADAC, good to know in Switzerland (exchange rate of 19 December 2026, breakdown advice, 112; in German), checked 23 December 2026](https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/schweiz/wissenswertes/)
 - [European Commission, Your Europe, car rental abroad (EU residents and Swiss rental cars), checked 23 December 2026](https://europa.eu/youreurope/citizens/travel/driving-abroad/car-rental-abroad/index_en.htm)
@@ -5987,9 +6023,7 @@ Every rule, fee and figure in this guide comes from these pages, all opened on 2
 - [UK Foreign, Commonwealth and Development Office, Switzerland travel advice, safety and security (licence, vignette, winter equipment), checked 23 December 2026](https://www.gov.uk/foreign-travel-advice/switzerland/safety-and-security)
 - [Wikipedia, Car shuttle train (Swiss routes and stations), checked 23 December 2026](https://en.wikipedia.org/wiki/Car_shuttle_train)
 - [Wikipedia, Lötschberg Tunnel (car train, about 20 minutes), checked 23 December 2026](https://en.wikipedia.org/wiki/L%C3%B6tschberg_Tunnel)
-- [Wikipedia, Great St Bernard Tunnel (pass normally closed October to May), checked 23 December 2026](https://en.wikipedia.org/wiki/Great_St_Bernard_Tunnel)
-- [Wikipedia, Gotthard Pass (closed in winter, road tunnel), checked 23 December 2026](https://en.wikipedia.org/wiki/Gotthard_Pass)
-- [Wikipedia, Furka Pass (seasonal road), checked 23 December 2026](https://en.wikipedia.org/wiki/Furka_Pass)
+- [Wikipedia, Great St Bernard Tunnel (toll tunnel; pass closed in winter), checked 23 December 2026](https://en.wikipedia.org/wiki/Great_St_Bernard_Tunnel)
 - [Wikipedia, Flüela Pass (may close in winter, Vereina car trains), checked 23 December 2026](https://en.wikipedia.org/wiki/Fl%C3%BCela_Pass)
 - [Wikipedia, Zermatt (car-free village), checked 23 December 2026](https://en.wikipedia.org/wiki/Zermatt)
 - [Wikipedia, Täsch (parking and shuttle train), checked 23 December 2026](https://en.wikipedia.org/wiki/T%C3%A4sch)

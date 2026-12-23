@@ -51,3 +51,6 @@ Not reachable: bazg.admin.ch, ch.ch, tcs.ch, avis.com, autoeurope.co.uk, service
 - `julierpass`: Vehicles on the Julier Pass road, Markus Gempeler, Unsplash licence, https://unsplash.com/photos/aerial-photography-of-vehicles-on-road-surrounded-with-snow-during-daytime-63p47XdyEdM
 
 Number plates were blurred on swissvalleyroad (and its share crops) and swisssnowroad; both are cropped. Nothing else was retouched.
+
+## Correction 2026-12-23 (YH-20261223-704 to 706)
+Fines now in CHF from SR 314.11 annex 1 (fedlex) and ch.ch; vignette from ch.ch and BAZG; pass closures and live status from TCS and alpen-paesse.ch. Those sites could not be opened (network), so each statement was read in a WebSearch extract of the page listed in the guide's Sources. The ADAC fines page and the Wikipedia Gotthard and Furka entries dropped.
