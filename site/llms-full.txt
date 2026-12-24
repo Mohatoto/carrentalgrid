@@ -3669,7 +3669,7 @@ Rule | In Austria |
 
 Speed limits | [50 km/h in towns, 100 outside, 130 on motorways](https://europa.eu/youreurope/citizens/travel/driving-abroad/road-rules-and-safety/austria/index_en.htm), unless signs say otherwise |
 
-Night limit | [110 km/h from 22:00 to 5:00](https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/oesterreich/fahrzeug/) on four motorways named by ADAC |
+Night limit | [110 km/h from 22:00 to 5:00](https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/oesterreich/fahrzeug/) on parts of the A10, A12, A13 and A14, according to ADAC |
 
 "IG-L" signs | Air-quality speed limits. They apply to all cars with a combustion engine, hybrids included |
 
