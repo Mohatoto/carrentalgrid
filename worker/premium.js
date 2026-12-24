@@ -101,7 +101,7 @@ const CARD_EXTRA = { '/car-types/': 'carconvertible' };
 // pages record (4848x3232, 5205x3578, 4435x3269); wheelhand is the size of the file the Worker serves. All four were
 // measured on the live files on 2026-12-22. With it the injected thumbnail states its width and height;
 // the 4:3 box and object-fit in the stylesheet still size the picture. A key not listed here gets no size.
-const CARD_SIZES = { tollplaza: [500, 333], stelvio: [500, 344], snowcar: [500, 369], wheelhand: [500, 333], swissvalleyroad: [500, 333], peagesign: [500, 281] };
+const CARD_SIZES = { tollplaza: [500, 333], stelvio: [500, 344], snowcar: [500, 369], wheelhand: [500, 333], swissvalleyroad: [500, 333], austriamotorway: [500, 333], peagesign: [500, 281] };
 const cardMedia = (key) => {
   const sz = CARD_SIZES[key];
   return '<span class="card-media" aria-hidden="true"><img src="/img/' + key + '-500.jpg" srcset="/img/' + key + '-500.jpg 500w, /img/' + key + '-960.jpg 960w" sizes="(min-width:1024px) 380px, (min-width:640px) 45vw, 92vw"' + (sz ? ' width="' + sz[0] + '" height="' + sz[1] + '"' : '') + ' alt="" loading="lazy" decoding="async"></span>';
