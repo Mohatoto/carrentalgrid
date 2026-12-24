@@ -5,7 +5,7 @@
    - EEA, UK and Switzerland: no analytics cookies. Advertising features are off everywhere.
    - Pages whose address carries anything other than campaign tags (a search, typed figures, an invitation link) are not measured,
      so those details never reach Google.
-   - Clicks on partner offers are counted as affiliate_click, with the partner's name only.
+   - Clicks on /go/dc offers are counted as affiliate_click; direct links to the partner are counted by Analytics itself as outbound clicks.
    - The Google script loads on the first interaction or 5 s after load, so it never delays the page. */
 (function () {
   var ID = 'G-FNWHYXT5HS', HOST = 'carrentalgrid.com', KEY = 'ga_internal';
@@ -45,7 +45,7 @@
   gtag('config', ID, { allow_google_signals: false, allow_ad_personalization_signals: false });
   addEventListener('click', function (e) {
     var a = e.target && e.target.closest && e.target.closest('a[href]');
-    if (a && /^https:\/\/carrentalgrid\.com\/go\/dc|discovercars\.com\//.test(a.href)) gtag('event', 'affiliate_click', { partner: 'Discover Cars' });
+    if (a && /^https:\/\/carrentalgrid\.com\/go\/dc/.test(a.href)) gtag('event', 'affiliate_click', { partner: 'Discover Cars' });
   }, true);
   var done = false, events = ['pointerdown', 'keydown', 'touchstart', 'scroll'];
   function load() {
