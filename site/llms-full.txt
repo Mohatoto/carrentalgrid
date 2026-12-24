@@ -3591,9 +3591,9 @@ Renting in Munich or another city outside Austria? ADAC says you [usually learn 
 
 ## What do you need at an Austrian rental desk?
 
-National publishes the same main terms for [Vienna](https://www.nationalcar.com/en/car-rental-locations/at/vienna-international-airport-z6n2.html), [Salzburg](https://www.nationalcar.com/en/car-rental-locations/at/salzburg-airport-w-a-mozart-z6n4.html) and [Innsbruck](https://www.nationalcar.com/en/car-rental-locations/at/innsbruck-kranebitten-airport-z6i2.html) airports. It says the fees include VAT. A 1 percent contract tax is added when the rental charges pass EUR 150.
+Each company sets its own terms. As an example, National publishes the same main terms for [Vienna](https://www.nationalcar.com/en/car-rental-locations/at/vienna-international-airport-z6n2.html), [Salzburg](https://www.nationalcar.com/en/car-rental-locations/at/salzburg-airport-w-a-mozart-z6n4.html) and [Innsbruck](https://www.nationalcar.com/en/car-rental-locations/at/innsbruck-kranebitten-airport-z6i2.html) airports. It says the fees include VAT. A 1 percent contract tax is added when the rental charges pass EUR 150.
 
-Term | National at the three airports |
+Term | Example: National at the three airports |
 
 Minimum age | 21 up to Intermediate, 25 for Standard and larger |
 
@@ -3657,7 +3657,7 @@ The rental car | It goes back to its owner only, not to you ([§ 99d, paragraph 
 
 You | At the higher levels given below the table, the authority bans you from driving that car and enters the ban in the licence register (§ 99d, paragraph 2). Breaking it costs EUR 700 to EUR 2,200 ([§ 99, paragraph 2g](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011336)) | The ban goes with § 99d. The database showed no replacement on 24 December 2026 |
 
-The change follows a ruling of Austria's Constitutional Court. Losing a car for good ([§ 99c](https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011336&Paragraf=99c)) takes more than 80 km/h over the limit in town or 90 km/h outside. It takes 60 or 70 km/h if the driver's licence was withdrawn for certain serious offences in the past four years. It is not automatic: the authority must find it necessary to keep the driver from doing it again.
+The change comes from Austria's Constitutional Court. Its [decision of 17 March 2026](https://www.ris.bka.gv.at/Dokumente/Vfgh/JFT_20260317_25G00030_00/JFT_20260317_25G00030_00.html) struck out § 99d and part of § 99b with effect from the end of 30 September 2027. The right-hand column assumes that parliament passes no new rule before then. Losing a car for good ([§ 99c](https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011336&Paragraf=99c)) takes more than 80 km/h over the limit in town or 90 km/h outside. It takes 60 or 70 km/h if the driver's licence was withdrawn for certain serious offences in the past four years. It is not automatic: the authority must find it necessary to keep the driver from doing it again.
 
 A low temporary limit brings the roadside seizure closer than it sounds. ADAC gives the limit in the [Luegbrücke works zone](https://www.adac.de/news/reise-brennerautobahn-luegbruecke/) on the Brenner motorway as 60 km/h, so 131 km/h there is already more than 70 over. For an ordinary camera fine, our guide to [speeding tickets in a rental car](https://carrentalgrid.com/guides/what-happens-if-you-get-a-speeding-ticket/) explains how the company passes on your details. This section is general information, not legal advice.
 
@@ -3767,6 +3767,7 @@ Every rule, fee and figure in this guide comes from these pages. The rental, ADA
 - [RIS, § 99b StVO, version valid from 1 October 2027 (in German), checked 24 December 2026](https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011336&Paragraf=99b&FassungVom=2027-10-01)
 - [RIS, § 99c StVO, forfeiture (in German), checked 24 December 2026](https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011336&Paragraf=99c)
 - [RIS, § 99d StVO, return of seized vehicles and driving ban, repealed from 1 October 2027 (in German), checked 24 December 2026](https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011336&Paragraf=99d)
+- [RIS, Constitutional Court (VfGH), decision G 30/2025 of 17 March 2026 on §§ 99b and 99d StVO (in German), checked 24 December 2026](https://www.ris.bka.gv.at/Dokumente/Vfgh/JFT_20260317_25G00030_00/JFT_20260317_25G00030_00.html)
 - [ASFINAG, vignette help page (2026 annual vignette valid until 31 January 2027), read in search results on 24 December 2026](https://help.asfinag.at/en/vignette-and-section-tolls/vignette/)
 - [ADAC Maps, Salzburg to Innsbruck (in German), read in search results on 24 December 2026](https://maps.adac.de/routenplaner/route-von-salzburg-nach-innsbruck)
 - [ADAC Maps, Salzburg to Zell am See (in German), read in search results on 24 December 2026](https://maps.adac.de/routenplaner/route-von-salzburg-nach-zell-am-see)
