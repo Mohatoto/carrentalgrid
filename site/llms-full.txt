@@ -3546,7 +3546,7 @@ So staying in Austria saves about EUR 37 on a return trip and costs a little ove
 
 How we worked it out. This is our own estimate, not a published price. Distances and times are ADAC route planner figures without traffic; for the Austrian route we added Salzburg to Zell am See and Zell am See to Innsbruck. The extra 110 km is priced at 7 litres per 100 km and EUR 1.64 a litre, the [average Austrian petrol price ADAC showed on 20 December 2026](https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/oesterreich/tanken-laden/). At 5 to 9 litres, the extra fuel is EUR 9.00 to EUR 16.20.
 
-Other companies set their own fee, or none. Ask one question before you book: "Does driving from Salzburg to Tyrol through Germany count as a border crossing?" Our [cross-border rental guide](https://carrentalgrid.com/guides/cross-border-car-rental/) covers permission for longer trips.
+Other companies set their own fee, or none. [Sixt's Austrian terms](https://www.sixt.pt/shared/t-c/sixt_AT_en.pdf), version of 3 November 2026, say a charge is made for journeys to a neighbouring country. They leave the amount to its separate rental information. Ask one question before you book: "Does driving from Salzburg to Tyrol through Germany count as a border crossing?" Our [cross-border rental guide](https://carrentalgrid.com/guides/cross-border-car-rental/) covers permission for longer trips.
 
 ## Which Austrian drives cost extra on top of the vignette?
 
@@ -3592,6 +3592,8 @@ Renting in Munich or another city outside Austria? ADAC says you [usually learn 
 ## What do you need at an Austrian rental desk?
 
 Each company sets its own terms. As an example, National publishes the same main terms for [Vienna](https://www.nationalcar.com/en/car-rental-locations/at/vienna-international-airport-z6n2.html), [Salzburg](https://www.nationalcar.com/en/car-rental-locations/at/salzburg-airport-w-a-mozart-z6n4.html) and [Innsbruck](https://www.nationalcar.com/en/car-rental-locations/at/innsbruck-kranebitten-airport-z6i2.html) airports. It says the fees include VAT. A 1 percent contract tax is added when the rental charges pass EUR 150.
+
+[Sixt's Austrian terms](https://www.sixt.pt/shared/t-c/sixt_AT_en.pdf), version of 3 November 2026, also charge extra for drivers under 25 and restrict some vehicle groups by age or by how long you have held your licence. They give no figures, so read those in the offer.
 
 Term | Example: National at the three airports |
 
@@ -3727,7 +3729,7 @@ Bring one if your licence is not from the EU. National's Salzburg and Vienna air
 
 **How old do you have to be to rent a car in Austria?**
 
-It depends on the company. National rents small to Intermediate cars from 21 at Vienna, Salzburg and Innsbruck airports, with a fee of EUR 9 a day until 25. Larger cars start at 25.
+It depends on the company. National rents small to Intermediate cars from 21 at Vienna, Salzburg and Innsbruck airports, with a fee of EUR 9 a day until 25. Larger cars start at 25. Sixt also charges extra under 25; its terms give no amount.
 
 **Is there an extra toll on the Brenner motorway?**
 
@@ -3740,6 +3742,7 @@ Every rule, fee and figure in this guide comes from these pages. The rental, ADA
 - [National Car Rental, Salzburg Airport: location policies (age, fees, deposit, excess, cards, licences, cross-border fee), checked 24 December 2026](https://www.nationalcar.com/en/car-rental-locations/at/salzburg-airport-w-a-mozart-z6n4.html)
 - [National Car Rental, Innsbruck Airport: location policies, checked 24 December 2026](https://www.nationalcar.com/en/car-rental-locations/at/innsbruck-kranebitten-airport-z6i2.html)
 - [National Car Rental, Vienna Airport: location policies, checked 24 December 2026](https://www.nationalcar.com/en/car-rental-locations/at/vienna-international-airport-z6n2.html)
+- [Sixt Austria: general rental terms, version of 3 November 2026 (PDF), checked 24 December 2026](https://www.sixt.pt/shared/t-c/sixt_AT_en.pdf)
 - [ADAC, tolls and vignette in Austria (2026 and 2027 prices, section tolls, mountain roads, free sections; in German), checked 24 December 2026](https://www.adac.de/reise-freizeit/maut-vignette/oesterreich/)
 - [ADAC, tolls and vignette in Slovenia (Karawanken tunnel, 7-day vignette; in German), checked 24 December 2026](https://www.adac.de/reise-freizeit/maut-vignette/slowenien/)
 - [ADAC, digital section toll (where no vignette is needed, Karawanken southbound only), checked 24 December 2026](https://www.adac.de/fahrzeugwelt/toll-and-vignettes/austria/buy-toll-austria/digital-section-toll-a10-tauern)
