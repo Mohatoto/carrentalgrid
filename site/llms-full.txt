@@ -3584,7 +3584,7 @@ Often, but check. Discover Cars, our booking partner, says [many rental cars in 
 
 - Check the plate yourself. ADAC says you can look up a number plate at evidenz.asfinag.at. Do it before you leave the car park.
 - Look at the dates. An old 2026 annual sticker is valid [until 31 January 2027](https://help.asfinag.at/en/vignette-and-section-tolls/vignette/). If you collect a car in January and return it in February, ask whether a 2027 digital vignette is registered.
-- Buy one if it is missing. The one-day (EUR 9.80) and ten-day (EUR 13) vignettes work at once, even when bought online. The two-month and annual ones have an 18-day wait online.
+- Buy one if it is missing. From 1 January 2027, [ADAC lists](https://www.adac.de/reise-freizeit/maut-vignette/oesterreich/) EUR 9.80 for one day, EUR 13 for ten days, EUR 32.60 for two months and EUR 108.90 for the year. The one-day and ten-day vignettes work at once, even when bought online. The two-month and annual ones have an 18-day wait online.
 - Type the plate slowly. ADAC says two swapped digits lead to a EUR 200 charge, and that ASFINAG, the motorway operator, makes no exceptions.
 
 Renting in Munich or another city outside Austria? ADAC says you [usually learn the plate only at pick-up](https://www.adac.de/fahrzeugwelt/magazin/reise-freizeit/mautregeln-mietwagen/), so buy the vignette then. Three border sections are free for cars: the A1 from Walserberg to Salzburg-Nord, the A12 from Kiefersfelden to Kufstein-Süd, and the A14 from Hörbranz to Hohenems. Our [Germany guide](https://carrentalgrid.com/guides/renting-a-car-in-germany/) has the fees on that side.
@@ -3651,13 +3651,13 @@ It can stop your trip already, and from October 2027 the car itself can be at ri
 
 | Until 30 September 2027 | From 1 October 2027 |
 
-On the road | Police must take the car provisionally when a device shows more than 60 km/h over the limit in town, or more than 70 km/h outside ([§ 99a](https://www.jusline.at/gesetz/stvo/paragraf/99a)) | We found no change announced to this step |
+On the road | Police must take the car provisionally when a device shows more than 60 km/h over the limit in town, or more than 70 km/h outside ([§ 99a](https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011336&Paragraf=99a)) | The same: the law database shows no end date for § 99a |
 
-The rental car | It goes back to its owner only, not to you ([§ 99d, paragraph 1](https://www.jusline.at/gesetz/stvo/paragraf/99d)) | Rental cars [can be seized and auctioned too](https://www.adac.de/verkehr/recht/verkehrsvorschriften-ausland/auto-beschlagnahmt/), says ADAC |
+The rental car | It goes back to its owner only, not to you ([§ 99d, paragraph 1](https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011336&Paragraf=99d)). The authority must lift a seizure once someone other than the driver proves a right in the car, such as ownership ([§ 99b, paragraph 2](https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011336&Paragraf=99b)) | § 99d and [that protection in § 99b](https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011336&Paragraf=99b&FassungVom=2027-10-01) are repealed. Rental cars [can be seized and auctioned too](https://www.adac.de/verkehr/recht/verkehrsvorschriften-ausland/auto-beschlagnahmt/), says ADAC |
 
-You | At the higher levels given below the table, the authority bans you from driving that car and enters the ban in the licence register (§ 99d, paragraph 2). Breaking it costs EUR 700 to EUR 2,200 ([§ 99, paragraph 2g](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011336)) | We found no published replacement for § 99d yet |
+You | At the higher levels given below the table, the authority bans you from driving that car and enters the ban in the licence register (§ 99d, paragraph 2). Breaking it costs EUR 700 to EUR 2,200 ([§ 99, paragraph 2g](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011336)) | The ban goes with § 99d. The database showed no replacement on 24 December 2026 |
 
-The change follows a ruling of Austria's Constitutional Court. ADAC gives the levels for losing a car for good as more than 80 km/h over the limit in town and 90 km/h outside, or 60 and 70 km/h for repeat offenders.
+The change follows a ruling of Austria's Constitutional Court. Losing a car for good ([§ 99c](https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011336&Paragraf=99c)) takes more than 80 km/h over the limit in town or 90 km/h outside. It takes 60 or 70 km/h if the driver's licence was withdrawn for certain serious offences in the past four years. It is not automatic: the authority must find it necessary to keep the driver from doing it again.
 
 A low temporary limit brings the roadside seizure closer than it sounds. ADAC gives the limit in the [Luegbrücke works zone](https://www.adac.de/news/reise-brennerautobahn-luegbruecke/) on the Brenner motorway as 60 km/h, so 131 km/h there is already more than 70 over. For an ordinary camera fine, our guide to [speeding tickets in a rental car](https://carrentalgrid.com/guides/what-happens-if-you-get-a-speeding-ticket/) explains how the company passes on your details. This section is general information, not legal advice.
 
@@ -3735,7 +3735,7 @@ Yes. ADAC lists EUR 13 one way from Innsbruck to the Brenner Pass in 2027. You d
 
 ## Sources
 
-Every rule, fee and figure in this guide comes from these pages. The rental, ADAC, UK, EU and Wikipedia pages were opened on 24 December 2026. The Austrian legal database, Jusline, ASFINAG and the ADAC route planner would not load for us, so we read those as quoted in search results on the same day: check them for the current text. We did not drive these routes. Rental terms change, so check the conditions of your own offer before you book.
+Every rule, fee and figure in this guide comes from these pages. The rental, ADAC, UK, EU and Wikipedia pages were opened on 24 December 2026. The Austrian legal database was opened the same day. ASFINAG and the ADAC route planner would not load for us, so we read those as quoted in search results on the same day: check them for the current text. We did not drive these routes. Rental terms change, so check the conditions of your own offer before you book.
 
 - [National Car Rental, Salzburg Airport: location policies (age, fees, deposit, excess, cards, licences, cross-border fee), checked 24 December 2026](https://www.nationalcar.com/en/car-rental-locations/at/salzburg-airport-w-a-mozart-z6n4.html)
 - [National Car Rental, Innsbruck Airport: location policies, checked 24 December 2026](https://www.nationalcar.com/en/car-rental-locations/at/innsbruck-kranebitten-airport-z6i2.html)
@@ -3761,9 +3761,12 @@ Every rule, fee and figure in this guide comes from these pages. The rental, ADA
 - [Wikipedia, Deutsches Eck (road links between Salzburg and Tyrol), checked 24 December 2026](https://en.wikipedia.org/wiki/Deutsches_Eck_(transport_link))
 - [Wikipedia, Arlberg Road Tunnel (St. Anton to Langen), checked 24 December 2026](https://en.wikipedia.org/wiki/Arlberg_Road_Tunnel)
 - [Wikipedia, Kitzbühel (about 100 km from Innsbruck), checked 24 December 2026](https://en.wikipedia.org/wiki/Kitzb%C3%BChel)
-- [Austrian legal information system (RIS), road traffic act StVO 1960, § 99, § 99a and § 99d (in German), read in search results on 24 December 2026](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011336)
-- [Jusline, § 99a StVO, provisional seizure (in German), read in search results on 24 December 2026](https://www.jusline.at/gesetz/stvo/paragraf/99a)
-- [Jusline, § 99d StVO, return of seized vehicles and driving ban (in German), read in search results on 24 December 2026](https://www.jusline.at/gesetz/stvo/paragraf/99d)
+- [Austrian legal information system (RIS), road traffic act StVO 1960, § 99 (in German), checked 24 December 2026](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011336)
+- [RIS, § 99a StVO, provisional seizure (in German), checked 24 December 2026](https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011336&Paragraf=99a)
+- [RIS, § 99b StVO, seizure, version valid until 30 September 2027 (in German), checked 24 December 2026](https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011336&Paragraf=99b)
+- [RIS, § 99b StVO, version valid from 1 October 2027 (in German), checked 24 December 2026](https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011336&Paragraf=99b&FassungVom=2027-10-01)
+- [RIS, § 99c StVO, forfeiture (in German), checked 24 December 2026](https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011336&Paragraf=99c)
+- [RIS, § 99d StVO, return of seized vehicles and driving ban, repealed from 1 October 2027 (in German), checked 24 December 2026](https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011336&Paragraf=99d)
 - [ASFINAG, vignette help page (2026 annual vignette valid until 31 January 2027), read in search results on 24 December 2026](https://help.asfinag.at/en/vignette-and-section-tolls/vignette/)
 - [ADAC Maps, Salzburg to Innsbruck (in German), read in search results on 24 December 2026](https://maps.adac.de/routenplaner/route-von-salzburg-nach-innsbruck)
 - [ADAC Maps, Salzburg to Zell am See (in German), read in search results on 24 December 2026](https://maps.adac.de/routenplaner/route-von-salzburg-nach-zell-am-see)

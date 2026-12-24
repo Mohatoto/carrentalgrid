@@ -45,7 +45,8 @@ Inside Austria: 97 + 143 = 240 km against 185 = 55 km more each way, 110 km retu
 31. ADAC Maps, Zell am See to Innsbruck (in German), read in search results on 24 December 2026 - https://maps.adac.de/routenplaner/route-von-zell-am-see-nach-innsbruck
 32. ADAC Maps, Salzburg to Kitzbühel (in German), read in search results on 24 December 2026 - https://maps.adac.de/routenplaner/route-von-salzburg-nach-kitzbuehel
 
-Not reachable: ris.bka.gv.at, jusline.at, asfinag.at, oesterreich.gv.at, tirol.gv.at, maps.adac.de, sixt.com (403).
+Update 2026-12-24 (audit fixes): ris.bka.gv.at opened; entries 25 to 27 replaced by RIS pages for §§ 99, 99a, 99b (both versions), 99c and 99d.
+Not reachable: jusline.at, asfinag.at, oesterreich.gv.at, tirol.gv.at, maps.adac.de, sixt.com (403).
 
 ## Images (files in media/, Worker `gh:` keys)
 - `austriamotorway`: Highway among Mountains, Michael Kabus, Pexels licence, https://www.pexels.com/photo/highway-among-mountains-12960273/ (cropped, number plates blurred)
