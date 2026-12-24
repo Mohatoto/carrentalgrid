@@ -3532,25 +3532,25 @@ You can stay in Austria by taking the A10 to Bischofshofen, then the main roads 
 
 Route | A8, A93, A12 | A10, B311, B164, B178, A12 |
 
-Distance, one way | [185 km](https://maps.adac.de/routenplaner/route-von-salzburg-nach-innsbruck) | About 218 km ([49](https://maps.adac.de/routenplaner/route-von-salzburg-nach-bischofshofen) + [169](https://maps.adac.de/routenplaner/route-von-innsbruck-nach-bischofshofen)) |
+Distance, one way | [185 km](https://maps.adac.de/routenplaner/route-von-salzburg-nach-innsbruck) | About 240 km ([97](https://maps.adac.de/routenplaner/route-von-salzburg-nach-zell-am-see) + [143](https://maps.adac.de/routenplaner/route-von-zell-am-see-nach-innsbruck)) |
 
-Time without traffic | 2 h 23 min | 2 h 43 min to 3 h 15 min |
+Time without traffic | 2 h 23 min | About 3 h 28 min |
 
 National border fee, out and back on different days | EUR 49.14 | EUR 0 |
 
-Extra fuel, out and back | EUR 0 | About EUR 7.60 |
+Extra fuel, out and back | EUR 0 | About EUR 12.60 |
 
 Special section toll | None | None |
 
-So staying in Austria saves about EUR 42 on a return trip and costs roughly 20 to 50 minutes more each way in good conditions. For most people the German road is worth the fee. The Austrian one makes sense if you want to stop at Zell am See anyway. In snow, expect the mountain roads to take longer.
+So staying in Austria saves about EUR 37 on a return trip and costs a little over an hour more each way in good conditions. For most people the German road is worth the fee. The Austrian one makes sense if you want to stop at Zell am See anyway. In snow, expect the mountain roads to take longer.
 
-How we worked it out. This is our own estimate, not a published price. Distances and times are ADAC route planner figures; the longer range exists because ADAC shows both 2 h 2 min and 2 h 34 min for Bischofshofen to Innsbruck. The extra 66 km is priced at 7 litres per 100 km and EUR 1.64 a litre, the [average Austrian petrol price ADAC showed on 20 December 2026](https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/oesterreich/tanken-laden/). At 5 to 9 litres, the extra fuel is EUR 5.40 to EUR 9.70.
+How we worked it out. This is our own estimate, not a published price. Distances and times are ADAC route planner figures without traffic; for the Austrian route we added Salzburg to Zell am See and Zell am See to Innsbruck. The extra 110 km is priced at 7 litres per 100 km and EUR 1.64 a litre, the [average Austrian petrol price ADAC showed on 20 December 2026](https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/oesterreich/tanken-laden/). At 5 to 9 litres, the extra fuel is EUR 9.00 to EUR 16.20.
 
 Other companies set their own fee, or none. Ask one question before you book: "Does driving from Salzburg to Tyrol through Germany count as a border crossing?" Our [cross-border rental guide](https://carrentalgrid.com/guides/cross-border-car-rental/) covers permission for longer trips.
 
 ## Which Austrian drives cost extra on top of the vignette?
 
-Five motorway sections have their own toll, and so do some mountain roads. The prices below are the [2027 car prices listed by ADAC](https://www.adac.de/reise-freizeit/maut-vignette/oesterreich/). The last column adds National's airport border fee where the drive leaves Austria.
+Five motorway sections have their own toll, and so do some mountain roads. The prices below are the [2027 car prices listed by ADAC](https://www.adac.de/reise-freizeit/maut-vignette/oesterreich/). The last column adds National's airport border fee where the drive leaves Austria, assuming you go and return on different days.
 
 Drive | What you pay for | Return cost |
 
@@ -3570,7 +3570,7 @@ Graz towards Linz, A9 | Gleinalm tunnel EUR 12.50 and Bosruck tunnel EUR 7.50 | 
 
 Mittersill to Lienz | Felbertauern tunnel, EUR 14 each way | EUR 28 |
 
-Villach to Slovenia, A11 | Karawanken tunnel, EUR 9.30. The Austrian toll is charged southbound only | EUR 9.30 plus the border fee |
+Villach to Slovenia, A11 | Karawanken tunnel, [EUR 9.30 each way](https://www.adac.de/reise-freizeit/maut-vignette/slowenien/): paid to Austria southbound and in Slovenia northbound | EUR 18.60, plus the border fee and a Slovenian vignette (EUR 16 for 7 days when we checked) |
 
 You do not need a vignette [on the tolled sections themselves](https://www.adac.de/fahrzeugwelt/toll-and-vignettes/austria/buy-toll-austria/digital-section-toll-a10-tauern), but you do on the motorways that lead to them. The Arlberg Pass road is on [ADAC's list of passes open all year](https://www.adac.de/news/reise-wintersperren-alpen/), so it can replace the tunnel when conditions are good.
 
@@ -3582,7 +3582,7 @@ Some scenic roads are not a winter option. ADAC does not include the Grossglockn
 
 Often, but check. Discover Cars, our booking partner, says [many rental cars in Austria already have one](https://www.discovercars.com/austria/salzburg) and tells you to confirm it with the company. The check has changed this winter: vignettes are now [sold only in digital form](https://www.adac.de/news/reise-fallen-oesterreich-digitale-vignette/), so a car can be covered with nothing on the windscreen.
 
-- Check the plate yourself. ADAC says you can look up a number plate at evidence.asfinag.at. Do it before you leave the car park.
+- Check the plate yourself. ADAC says you can look up a number plate at evidenz.asfinag.at. Do it before you leave the car park.
 - Look at the dates. An old 2026 annual sticker is valid [until 31 January 2027](https://help.asfinag.at/en/vignette-and-section-tolls/vignette/). If you collect a car in January and return it in February, ask whether a 2027 digital vignette is registered.
 - Buy one if it is missing. The one-day (EUR 9.80) and ten-day (EUR 13) vignettes work at once, even when bought online. The two-month and annual ones have an 18-day wait online.
 - Type the plate slowly. ADAC says two swapped digits lead to a EUR 200 charge, and that ASFINAG, the motorway operator, makes no exceptions.
@@ -3609,7 +3609,7 @@ Excess with damage cover (CDW) | EUR 960 for Mini and Economy, EUR 1,200 for Com
 
 Cards | Debit or credit card in the renter's name. No phone wallets, prepaid cards or cash |
 
-Bring an international driving permit if your licence is not from the EU. National's Salzburg page asks for one in its branch notes, then elsewhere asks only if the licence uses different characters. A permit settles the point at the desk. The UK government says a [UK photocard licence is enough to drive](https://www.gov.uk/foreign-travel-advice/austria/safety-and-security) in Austria, but the rental company can still ask for more. See our [IDP guide](https://carrentalgrid.com/guides/international-driving-permit-car-rental/).
+Bring an international driving permit if your licence is not from the EU. National's Salzburg and Vienna pages ask for one in their branch notes, then elsewhere ask only if the licence uses a different language or characters. A permit settles the point at the desk. The UK government says a [UK photocard licence is enough to drive](https://www.gov.uk/foreign-travel-advice/austria/safety-and-security) in Austria, but the rental company can still ask for more. See our [IDP guide](https://carrentalgrid.com/guides/international-driving-permit-car-rental/).
 
 Check that your licence is accepted at all. National lists dozens of countries whose licences it says are not recognised in Austria, among them Colombia, Costa Rica, Indonesia, Nepal, Panama and Tanzania. The list can change, so read it on the branch page before you pay.
 
@@ -3655,11 +3655,11 @@ On the road | Police must take the car provisionally when a device shows more th
 
 The rental car | It goes back to its owner only, not to you ([§ 99d, paragraph 1](https://www.jusline.at/gesetz/stvo/paragraf/99d)) | Rental cars [can be seized and auctioned too](https://www.adac.de/verkehr/recht/verkehrsvorschriften-ausland/auto-beschlagnahmt/), says ADAC |
 
-You | You are banned from driving that car, and the ban is entered in the licence register (§ 99d, paragraph 2). Breaking it costs EUR 700 to EUR 2,200 ([§ 99, paragraph 2g](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011336)) | We found no published replacement for § 99d yet |
+You | At the higher levels given below the table, the authority bans you from driving that car and enters the ban in the licence register (§ 99d, paragraph 2). Breaking it costs EUR 700 to EUR 2,200 ([§ 99, paragraph 2g](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011336)) | We found no published replacement for § 99d yet |
 
 The change follows a ruling of Austria's Constitutional Court. ADAC gives the levels for losing a car for good as more than 80 km/h over the limit in town and 90 km/h outside, or 60 and 70 km/h for repeat offenders.
 
-A low temporary limit brings that closer than it sounds. ADAC gives the limit in the [Luegbrücke works zone](https://www.adac.de/news/reise-brennerautobahn-luegbruecke/) on the Brenner motorway as 60 km/h, so 131 km/h there is already more than 70 over. For an ordinary camera fine, our guide to [speeding tickets in a rental car](https://carrentalgrid.com/guides/what-happens-if-you-get-a-speeding-ticket/) explains how the company passes on your details. This section is general information, not legal advice.
+A low temporary limit brings the roadside seizure closer than it sounds. ADAC gives the limit in the [Luegbrücke works zone](https://www.adac.de/news/reise-brennerautobahn-luegbruecke/) on the Brenner motorway as 60 km/h, so 131 km/h there is already more than 70 over. For an ordinary camera fine, our guide to [speeding tickets in a rental car](https://carrentalgrid.com/guides/what-happens-if-you-get-a-speeding-ticket/) explains how the company passes on your details. This section is general information, not legal advice.
 
 ## Which road rules should you know before setting off?
 
@@ -3711,7 +3711,7 @@ Collecting in one city and leaving the car in another adds a separate charge: se
 
 **Do rental cars in Austria include the vignette?**
 
-Many do, says Discover Cars, but confirm it with the company. Vignettes are now sold only in digital form and are tied to the number plate, so you can check the plate at evidence.asfinag.at.
+Many do, says Discover Cars, but confirm it with the company. Vignettes are now sold only in digital form and are tied to the number plate, so you can check the plate at evidenz.asfinag.at.
 
 **Do I pay a cross-border fee to drive from Salzburg to Innsbruck?**
 
@@ -3723,7 +3723,7 @@ Yes, on wintry roads from 1 November to 15 April. They need at least 4 mm of tre
 
 **Do I need an international driving permit to rent a car in Austria?**
 
-Bring one if your licence is not from the EU. National's Salzburg Airport page asks for it in its branch notes, although another part of the page asks only when the licence uses different characters.
+Bring one if your licence is not from the EU. National's Salzburg and Vienna airport pages ask for it in their branch notes, although another part of each page is less strict.
 
 **How old do you have to be to rent a car in Austria?**
 
@@ -3741,6 +3741,7 @@ Every rule, fee and figure in this guide comes from these pages. The rental, ADA
 - [National Car Rental, Innsbruck Airport: location policies, checked 24 December 2026](https://www.nationalcar.com/en/car-rental-locations/at/innsbruck-kranebitten-airport-z6i2.html)
 - [National Car Rental, Vienna Airport: location policies, checked 24 December 2026](https://www.nationalcar.com/en/car-rental-locations/at/vienna-international-airport-z6n2.html)
 - [ADAC, tolls and vignette in Austria (2026 and 2027 prices, section tolls, mountain roads, free sections; in German), checked 24 December 2026](https://www.adac.de/reise-freizeit/maut-vignette/oesterreich/)
+- [ADAC, tolls and vignette in Slovenia (Karawanken tunnel, 7-day vignette; in German), checked 24 December 2026](https://www.adac.de/reise-freizeit/maut-vignette/slowenien/)
 - [ADAC, digital section toll (where no vignette is needed, Karawanken southbound only), checked 24 December 2026](https://www.adac.de/fahrzeugwelt/toll-and-vignettes/austria/buy-toll-austria/digital-section-toll-a10-tauern)
 - [ADAC, Austria's digital vignette (EUR 200 charge, waiting period, plate check; in German), dated 8 December 2026, checked 24 December 2026](https://www.adac.de/news/reise-fallen-oesterreich-digitale-vignette/)
 - [ADAC, toll rules for rental cars in Europe (in German), checked 24 December 2026](https://www.adac.de/fahrzeugwelt/magazin/reise-freizeit/mautregeln-mietwagen/)
@@ -3765,8 +3766,8 @@ Every rule, fee and figure in this guide comes from these pages. The rental, ADA
 - [Jusline, § 99d StVO, return of seized vehicles and driving ban (in German), read in search results on 24 December 2026](https://www.jusline.at/gesetz/stvo/paragraf/99d)
 - [ASFINAG, vignette help page (2026 annual vignette valid until 31 January 2027), read in search results on 24 December 2026](https://help.asfinag.at/en/vignette-and-section-tolls/vignette/)
 - [ADAC Maps, Salzburg to Innsbruck (in German), read in search results on 24 December 2026](https://maps.adac.de/routenplaner/route-von-salzburg-nach-innsbruck)
-- [ADAC Maps, Salzburg to Bischofshofen (in German), read in search results on 24 December 2026](https://maps.adac.de/routenplaner/route-von-salzburg-nach-bischofshofen)
-- [ADAC Maps, Innsbruck to Bischofshofen (in German), read in search results on 24 December 2026](https://maps.adac.de/routenplaner/route-von-innsbruck-nach-bischofshofen)
+- [ADAC Maps, Salzburg to Zell am See (in German), read in search results on 24 December 2026](https://maps.adac.de/routenplaner/route-von-salzburg-nach-zell-am-see)
+- [ADAC Maps, Zell am See to Innsbruck (in German), read in search results on 24 December 2026](https://maps.adac.de/routenplaner/route-von-zell-am-see-nach-innsbruck)
 - [ADAC Maps, Salzburg to Kitzbühel (in German), read in search results on 24 December 2026](https://maps.adac.de/routenplaner/route-von-salzburg-nach-kitzbuehel)
 
 ## Good for
