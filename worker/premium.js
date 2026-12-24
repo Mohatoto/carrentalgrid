@@ -262,7 +262,7 @@ export function premiumize(res, loadCss, path) {
         if (swapCaption && t.text.includes('Illustration of the typical body shape.')) t.replace(t.text.replace('Illustration of the typical body shape.', 'A typical example.'));
       },
     })
-    .on('head', { element(el) { el.append(FONT_PRELOAD + '<style id="crg-premium">' + PREMIUM_CSS + '</style>' + HEAD_SCRIPT + MOTION_SCRIPT, { html: true }); } })
+    .on('head', { element(el) { el.append(FONT_PRELOAD + '<style id="crg-premium">' + PREMIUM_CSS + '</style>' + HEAD_SCRIPT + MOTION_SCRIPT + '<script defer src="/ga.js"></script>', { html: true }); } })
     // Home hero: the second line of the headline set in the italic cut, and a quiet kicker above it.
     .on('main > section:first-child h1.display', {
       element(el) {
