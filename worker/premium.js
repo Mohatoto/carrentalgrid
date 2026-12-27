@@ -5,7 +5,7 @@
 // Remove the premiumize() call in worker.js to switch it all off.
 
 import PREMIUM_CSS_TEXT from './premium.css';
-import { MESH_PHOTOS, CARD_PHOTOS, READ_MIN } from './premium-data.js';
+import { MESH_PHOTOS, PLACE_PHOTOS, CARD_PHOTOS, READ_MIN } from './premium-data.js';
 import PREMIUM_V6_CSS from './premium-v6.css';
 import PREMIUM_V10_CSS from './premium-v10.css';
 import PREMIUM_V12_CSS from './premium-v12.css';
@@ -172,6 +172,10 @@ export function premiumize(res, loadCss, path) {
   let ogSwap = null;
   let ld = null;
   let mark = null;
+  // Airport pages: the city guide card's own link picks its photo. Its letters are only the start of the city
+  // name, which several cities share (San José, Santiago, Santorini). No photo of the place: a plain road photo.
+  const airportPage = /^\/airport-car-rental\/[^/]+\/$/.test(path || '');
+  let placeHref = null;
   let card = null;
   let ogKey = null;
   let ogOrig = null;
@@ -198,6 +202,7 @@ export function premiumize(res, loadCss, path) {
       },
     })
     // Letter-code placeholders (".mesh" with a ".pc-mark" like "FR" or "CDG") get a real photo of that place.
+    .on('a.photo-card[href]', { element(el) { if (airportPage) placeHref = el.getAttribute('href'); } })
     .on('.mesh .pc-mark', {
       element() { mark = ''; },
       // Content tokens are only valid inside their own handler, so the photo replaces the code text itself.
@@ -205,7 +210,7 @@ export function premiumize(res, loadCss, path) {
         if (mark === null) return;
         mark += t.text;
         if (!t.lastInTextNode) { t.remove(); return; }
-        const ph = MESH_PHOTOS[mark.trim()];
+        const ph = airportPage ? { key: PLACE_PHOTOS[placeHref] || 'eveningdrive' } : MESH_PHOTOS[mark.trim()];
         const pk = ph && rk(ph.key);
         if (ph) t.replace('<img class="mesh-img" src="/img/' + pk + '-960.jpg" srcset="/img/' + pk + '-500.jpg 500w, /img/' + pk + '-960.jpg 960w, /img/' + pk + '-1280.jpg 1280w" sizes="(min-width:1024px) 400px, 60vw" alt="" loading="lazy" decoding="async">', { html: true });
         else t.replace(mark);
