@@ -89,6 +89,20 @@ export const PHOTO_RENAMES = {
 const PLACE_RENAMES = {
   agpairport: { key: 'gatedusk', src: '8/8f/Airport_in_the_evening_%28Unsplash%29.jpg', alt: 'An airliner at a terminal gate under an evening sky', keepOn: /^\/(airport-car-rental\/agp|car-rental\/spain\/malaga)\// },
 };
+// Place cards whose airport or letter code stands for a photo of another place (Marbella had the Granada photo of
+// AGP, Cannes the Nice airport, Heraklion the harbour of Chania). A photo of the place if there is one, else a plain road photo.
+const CARD_PLACE_PHOTOS = {
+  '/car-rental/spain/costa-del-sol/': 'malaga',
+  '/car-rental/spain/marbella/': 'dashhighway',
+  '/car-rental/france/cannes/': 'eveningdrive',
+  '/car-rental/italy/catania/': 'mercedeswheel',
+  '/car-rental/greece/heraklion/': 'dashhighway',
+  '/airport-car-rental/her/': 'dashhighway',
+  '/car-rental/indonesia/denpasar/': 'eveningdrive',
+  '/car-rental/mexico/tulum/': 'mercedeswheel',
+  '/car-rental/costa-rica/san-jose/': 'eveningdrive',
+  '/car-rental/aruba/oranjestad/': 'eveningdrive',
+};
 const CREDITS_PATH = '/photo-credits/';
 const ALL_RENAMES = { ...PHOTO_RENAMES, ...PLACE_RENAMES };
 const renamesFor = (path) => {
@@ -202,7 +216,7 @@ export function premiumize(res, loadCss, path) {
       },
     })
     // Letter-code placeholders (".mesh" with a ".pc-mark" like "FR" or "CDG") get a real photo of that place.
-    .on('a.photo-card[href]', { element(el) { if (airportPage) placeHref = el.getAttribute('href'); } })
+    .on('a.photo-card[href]', { element(el) { placeHref = el.getAttribute('href'); el.onEndTag(() => { placeHref = null; }); } })
     .on('.mesh .pc-mark', {
       element() { mark = ''; },
       // Content tokens are only valid inside their own handler, so the photo replaces the code text itself.
@@ -210,8 +224,9 @@ export function premiumize(res, loadCss, path) {
         if (mark === null) return;
         mark += t.text;
         if (!t.lastInTextNode) { t.remove(); return; }
-        const ph = airportPage ? { key: PLACE_PHOTOS[placeHref] || 'eveningdrive' } : MESH_PHOTOS[mark.trim()];
-        const pk = ph && rk(ph.key);
+        const own = CARD_PLACE_PHOTOS[placeHref] || (airportPage ? PLACE_PHOTOS[placeHref] || 'eveningdrive' : null);
+        const ph = own ? { key: own } : MESH_PHOTOS[mark.trim()];
+        const pk = own || (ph && rk(ph.key));
         if (ph) t.replace('<img class="mesh-img" src="/img/' + pk + '-960.jpg" srcset="/img/' + pk + '-500.jpg 500w, /img/' + pk + '-960.jpg 960w, /img/' + pk + '-1280.jpg 1280w" sizes="(min-width:1024px) 400px, 60vw" alt="" loading="lazy" decoding="async">', { html: true });
         else t.replace(mark);
         mark = null;
