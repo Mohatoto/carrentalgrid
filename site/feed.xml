@@ -5,9 +5,17 @@
   <link href="https://carrentalgrid.com/feed.xml" rel="self"/>
   <link href="https://carrentalgrid.com/guides/"/>
   <id>https://carrentalgrid.com/feed.xml</id>
-  <updated>2026-12-25T11:38:00Z</updated>
+  <updated>2026-12-27T00:00:00Z</updated>
   <author><name>CarRentalGrid</name></author>
   <icon>https://carrentalgrid.com/brand/icon-192.png</icon>
+  <entry>
+    <title>Rental car windshield crack: who pays and what to do</title>
+    <link href="https://carrentalgrid.com/guides/rental-car-windshield-crack/"/>
+    <id>https://carrentalgrid.com/guides/rental-car-windshield-crack/</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>A cracked rental car windshield is usually your bill if you declined the damage waiver. What Avis, Sixt and National say, and what to do next.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/share/rental-car-windshield-crack-16x9.jpg"/>
+  </entry>
   <entry>
     <title>Renting a car in Austria: what to know before you drive</title>
     <link href="https://carrentalgrid.com/guides/renting-a-car-in-austria/"/>

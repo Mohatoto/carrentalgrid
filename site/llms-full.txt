@@ -3050,6 +3050,191 @@ General guidance. Exact amounts, rules and exclusions are set by each rental com
 
 ---
 
+# Rental car windshield crack: who pays and what to do
+
+URL: https://carrentalgrid.com/guides/rental-car-windshield-crack/
+Last updated: 2026-12-27
+
+This guide covers rentals in the United States first, then what changes abroad. Company terms were read on 27 December 2026. Your own rental agreement decides, so check it against what follows. We read California’s rental law but not that of every other state, so treat this as general information and not legal or insurance advice.
+
+A “windshield” is a windscreen, and a US “deductible” is what European companies call the excess: the part of a bill you still pay yourself.
+
+## Who pays for a cracked windshield on a rental car?
+
+The renter pays first, unless a waiver applies. Fault matters much less than people expect, because the rental contract, not the traffic, makes you responsible for the car.
+
+Avis puts it plainly in its [United States terms](https://docs.abgcarrental.com/location/avis/US/US/en), updated 17 August 2026. If you do not accept its loss damage waiver (LDW), you are financially responsible for the full value of accident damage, glass damage, vandalism and theft. Glass has its own line. The same terms list state exceptions: in Wisconsin, for example, a renter who declined is responsible for damage from an accident or from reckless or wanton behaviour.
+
+What you have | Who pays for the glass | What can still reach you |
+
+Full LDW, rules followed | Usually the rental company | Any glass exclusion or fee in your agreement (California limits these) |
+
+Waiver with a deductible | You, up to the deductible | The same exclusions and fees |
+
+No waiver, own auto policy that covers rentals | You first, then your insurer above your deductible | Loss of use and administration fees |
+
+No waiver, credit card cover | You first, then the card's insurer if you qualify | Whatever the card's terms leave out |
+
+No waiver, no other cover | You, in full | Repair, loss of use and administration fee, except where state law limits them |
+
+## Does the damage waiver cover a windshield crack?
+
+Often in the United States, but do not assume it. [Which?](https://www.which.co.uk/reviews/car-hire/article/car-hire-advice/best-car-hire-insurance-usa-and-canada-aBWDe7N4VPd5), the UK consumer group, still lists windshields, tyres and administration charges as possible gaps in North American waivers. Three companies' published pages show what to look for.
+
+Company (US) | What its page says | What to check at the desk |
+
+Avis | Declining LDW leaves you responsible for the car’s full value, glass damage included | That your agreement shows LDW as accepted, and what cancels it |
+
+Sixt | Sells [three levels](https://www.sixt.com/help-center/articles/what-does-my-sixt-protection-package-actually-cover/): full LDW with no deductible, LDW with a $1,000 deductible, and a partial waiver covering the first $500. Not every level is sold in every state | Which level you hold, and whether glass is included in it |
+
+National | [LDW](https://www.nationalcar.com/en/support/car-rental-faqs/insurance-and-coverage-products/loss-damage-waiver.html) waives your responsibility for "all or part" of the damage cost, and does not apply in Mexico | Whether yours is the "all" or the "part" |
+
+Sixt gives a useful warning about its own small print. For its Sixt+ car subscription, a different product from a normal rental, it says accidental glass and tyre damage is [only included in the LDW with minimum financial responsibility](https://www.sixt.com/plus/help-center/articles/protection-options/). Its rental page does not mention glass at all. So ask the question in writing: "Is the windshield included in the waiver on this agreement?"
+
+Roadside add-ons are not the answer. National's [Roadside Plus](https://www.nationalcar.com/en/support/car-rental-faqs/insurance-and-coverage-products/roadside-assistance.html) lists keys, flat tyres, lockouts, jump-starts and fuel. Glass is not on the list.
+
+### What can cancel the waiver?
+
+Breaking the rental rules, even if you paid for full cover. The [Avis terms](https://www.avis.com/en/terms-conditions) make you responsible for damage that results directly or indirectly from a breach. The breaches most likely to matter for a windshield are:
+
+- driving on an unpaved road, where loose stones hit the glass
+- letting someone drive who is not authorised on the agreement
+- driving recklessly, under the influence of alcohol or while using a hand-held phone
+- failing to report the damage promptly
+- taking the car into Mexico without written permission
+
+National also says that certain actions invalidate its waiver, and lists them on the rental agreement. Before you take a gravel road to a trailhead or a cabin, look for the words “unpaved” or “off-road” in yours.
+
+### What is different in California?
+
+State law limits what you can be charged on a rental there. [Section 1939.09](https://california.public.law/codes/civil_code_section_1939.09) of the Civil Code says a damage waiver must cover damage and loss of use, and makes any exclusion void unless it is on a short legal list. Glass is not on that list. Reckless or drunk driving, an unauthorised driver, and damage caused by an unpaved road are.
+
+If you declined the waiver, [section 1939.03](https://california.public.law/codes/civil_code_section_1939.03) lists everything you can be made to pay, and loss of use is not there. [Section 1939.05](https://california.public.law/codes/civil_code_section_1939.05) also caps the administrative charge:
+
+Parts and labour | Most the company can add |
+
+Up to $100 | $0 |
+
+Over $100, up to $500 | $50 |
+
+Over $500, up to $1,500 | $100 |
+
+Over $1,500 | $150 |
+
+One point is open. The law makes you responsible for damage “resulting from collision”, and we did not find out whether a stone strike counts as one. If you are billed in California, ask the company which part of the section it relies on.
+
+## How much would each option leave you paying?
+
+The partial waiver beats the $1,000 deductible for any bill under $1,500. Above that, the deductible version is better, before you count the daily price of each. This is our own calculation from Sixt's published levels, assuming glass is included. The bills are examples, not quotes.
+
+Repair bill (example) | Declined | Partial waiver, first $500 covered | LDW with $1,000 deductible | Full LDW |
+
+$300 | $300 | $0 | $300 | $0 |
+
+$900 | $900 | $400 | $900 | $0 |
+
+$1,500 | $1,500 | $1,000 | $1,000 | $0 |
+
+$2,000 | $2,000 | $1,500 | $1,000 | $0 |
+
+The second row is the trap. On a $900 windshield, a waiver with a $1,000 deductible pays nothing.
+
+What is a windshield likely to cost? We did not find a price published by a US rental company. For cars in general, [AAA](https://www.aaa.com/autorepair/articles/how-much-does-windshield-repair-or-replacement-cost) puts a chip or small crack repair at $50 to $150 and a full replacement at $250 to $1,500 or more. The price depends partly on whether driver-assistance systems must be recalibrated, which it says typically costs $360.
+
+Rental companies may charge less or more. AutoSlash, a car rental booking site, [reports](https://blog.autoslash.com/damage-a-rental-car-with-hertz-a-cheap-resolution-might-be-available/) that Hertz can settle small damage at the return counter, outside New York, for about $15 a chip and $150 to $200 a windshield. That is a second-hand report, not a Hertz price list, so ask for the figure when you report the crack. In Europe, [Which?](https://www.which.co.uk/reviews/car-hire/article/car-hire-advice/car-hire-insurance-aqd1p9P5n1Rs) says rental companies charge up to about €900 for a replacement.
+
+Two more lines can follow the repair. Sixt says a [damage claim](https://www.sixt.com/help-center/articles/how-does-sixt-handle-a-damage-claim-on-my-rental-car/) may include the repair cost, an administrative fee and loss of use, which is a charge for the days the car cannot be rented. Which? puts administration fees in the US and Canada at around $20 to $300, even on a waiver with no deductible. Consumer Reports used an average rental rate of $86 a day in [its 2024 article](https://www.consumerreports.org/money/car-rentals/should-you-buy-car-rental-insurance-a5775468749/) to show how that adds up. At that rate, two days off the road would add $172.
+
+## Will your own insurance or credit card pay?
+
+Possibly, but check three things: that the policy extends to rental cars, what your deductible is, and whether loss of use is covered. Consumer Reports says loss-of-use and administrative costs often are not covered by a traditional auto policy, and that many credit cards only pay after your own insurance has.
+
+To use a card's cover you generally have to pay for the whole rental with that card and decline the rental company's waiver. If you buy the waiver, do not expect the card's cover to apply as well. Our page on [credit card rental cover](https://carrentalgrid.com/insurance/credit-card-rental-insurance/) explains what to ask the card company.
+
+Two state rules are worth knowing if your own policy was issued there:
+
+- Florida. [State law](https://www.flsenate.gov/Laws/Statutes/2026/627.7288) says the deductible in a policy with comprehensive coverage does not apply to windshield damage on a vehicle covered under that policy. Ask your insurer whether it treats your rental as a covered vehicle.
+- New York. [State insurance rules](https://www.law.cornell.edu/regulations/new-york/11-NYCRR-60-1.5) require most personal auto policies to cover damage to a rental car, including loss of use and regardless of fault. The cover applies to rentals of 30 days or less in the United States and Canada. If your insurer charged extra for it, you may have been able to turn it down, so check that you still have it.
+
+These rules follow your insurance policy, not the state where you rent the car.
+
+## What should you do when the windshield cracks?
+
+- Stop if you cannot see clearly. Pull over somewhere safe. If the crack is in your line of sight, is spreading or the glass is sagging, do not drive on. Ask for a tow or a different car.
+- Photograph it. Take one wide shot showing the number plate, one close shot with a coin for scale, and one from the driver's seat. Note the time, the road and what hit the glass.
+- Call the rental company. Use the number on your agreement and write down the name and reference. Do it the same day, even for a small mark.
+- Ask whether you need a police report. Sixt's US help pages say one is required in all cases. If an officer will not attend for a stone chip, ask how to file a report online or at a station, and tell the company what you were told.
+- Do not book a repair yourself. Sixt says unauthorised repairs are not reimbursed and may void your protection. A cheap resin repair could cost you the waiver.
+- Tell your insurer or card company the same day if you declined the waiver.
+
+## What if the crack was already there, or appears after you return the car?
+
+A chip you missed at pickup is hard to argue about later, so look at the glass before you leave. Sit in the driver's seat, look through the windshield against the sky, and have any mark written on the agreement. If the car park is dark, take the photos under a light.
+
+At return, hand the car to a person if you can. [Consumer Reports](https://www.consumerreports.org/travel/avoid-being-unfairly-charged-for-rental-car-damage/) advises having an employee inspect it and getting written confirmation that nothing is wrong. After hours, photograph the whole windshield in the parking space.
+
+If a bill arrives anyway, ask for four things before you pay: dated photos of the crack, the pickup and return condition reports, the repair invoice, and the dates used for loss of use. Then compare them with your own photos. Our guide to [disputing car rental charges](https://carrentalgrid.com/guides/how-to-dispute-car-rental-charges/) covers the next steps, and [what happens if you damage a rental car](https://carrentalgrid.com/guides/what-happens-if-you-damage-a-rental-car/) explains the claim itself.
+
+## Is glass covered on rentals outside the United States?
+
+Often not. The UK's Competition and Markets Authority, in [guidance from 2016](https://www.gov.uk/government/publications/renting-a-car-advice-for-consumers/hiring-a-car-what-to-watch-out-for), says the standard collision damage waiver will often exclude damage to tyres or glass. Discover Cars is our booking partner, and we may earn a commission if you book through our links, at no extra cost to you. It [says the same](https://www.discovercars.com/blog/collision-damage-waiver) of waivers in general, and adds loss of use to the usual exclusions.
+
+A US waiver may also stop at the border. Avis says its US loss damage waiver does not extend to Canada, and National says its waiver does not apply to damage in Mexico. If you are renting in Europe, compare [tyre and glass protection](https://carrentalgrid.com/insurance/tire-and-glass-protection/) with a [separate excess policy](https://carrentalgrid.com/guides/is-rental-car-excess-insurance-worth-it/) before you travel.
+
+## Is it worth buying the waiver just for the glass?
+
+Rarely for the glass alone. National lists its LDW in California from $10.99 to $500 a day depending on the vehicle, so a week costs at least $76.93 and can cost far more. Use the price quoted for your car. Most of it buys protection against theft and collision. The better question is what a whole-car claim would cost you.
+
+- Buy the full waiver if you have no auto policy or card that covers rentals, or if you could not pay a large bill while waiting for a refund.
+- Skip it if your insurer and card have confirmed in writing that they cover rentals, glass and loss of use, and you can live with the deductible.
+- Do not count on a deductible waiver for glass. With a $1,000 deductible, any bill below that is all yours.
+
+## Frequently asked questions
+
+**Can I return a rental car with a chipped windshield without saying anything?**
+
+Do not. The company can find the chip at inspection and contact you later, and a late report weakens your position. Report it and keep the reference number.
+
+**Is a small stone chip normal wear and tear?**
+
+Sometimes, and it depends on the company. Sixt's subscription service treats minor stone chips without rust as normal wear, but counts a crack, or too many chips in the windshield, as damage. Your rental agreement may be stricter.
+
+**Do I have to pay if another vehicle threw up the stone?**
+
+Usually yes, if you declined the waiver. You could try to recover the money from the other driver, but proving which vehicle threw the stone is difficult.
+
+**Can I drive a rental car with a cracked windshield?**
+
+Only if the rental company agrees and your view is clear. Call first. If the crack crosses the driver's view, ask for a replacement car.
+
+## Sources
+
+All pages were opened on 27 December 2026.
+
+- [Avis, location specific conditions for the United States, updated 17 August 2026](https://docs.abgcarrental.com/location/avis/US/US/en)
+- [Avis, rental terms and conditions](https://www.avis.com/en/terms-conditions)
+- California Civil Code, sections [1939.03](https://california.public.law/codes/civil_code_section_1939.03), [1939.05](https://california.public.law/codes/civil_code_section_1939.05) and [1939.09](https://california.public.law/codes/civil_code_section_1939.09), copy verified by California.Public.Law on 14 December 2026
+- [Sixt US, what a protection package covers](https://www.sixt.com/help-center/articles/what-does-my-sixt-protection-package-actually-cover/)
+- [Sixt US, how a damage claim is handled, police reports and repairs](https://www.sixt.com/help-center/articles/how-does-sixt-handle-a-damage-claim-on-my-rental-car/)
+- [Sixt+, protection options for glass and tyres](https://www.sixt.com/plus/help-center/articles/protection-options/)
+- [Sixt+, normal wear and damage at return](https://www.sixt.com/plus/help-center/articles/return-process/)
+- [National, Loss Damage Waiver](https://www.nationalcar.com/en/support/car-rental-faqs/insurance-and-coverage-products/loss-damage-waiver.html)
+- [National, Roadside Plus](https://www.nationalcar.com/en/support/car-rental-faqs/insurance-and-coverage-products/roadside-assistance.html)
+- [Florida Statutes 2026, section 627.7288](https://www.flsenate.gov/Laws/Statutes/2026/627.7288)
+- [New York insurance regulation 11 NYCRR 60-1.5](https://www.law.cornell.edu/regulations/new-york/11-NYCRR-60-1.5)
+- [AAA, windshield repair and replacement cost](https://www.aaa.com/autorepair/articles/how-much-does-windshield-repair-or-replacement-cost)
+- [AutoSlash, Hertz damage claims settled at the counter, updated 22 August 2026](https://blog.autoslash.com/damage-a-rental-car-with-hertz-a-cheap-resolution-might-be-available/)
+- [Consumer Reports, Should You Buy Car Rental Insurance?, 29 July 2024](https://www.consumerreports.org/money/car-rentals/should-you-buy-car-rental-insurance-a5775468749/)
+- [Consumer Reports, avoiding unfair damage charges](https://www.consumerreports.org/travel/avoid-being-unfairly-charged-for-rental-car-damage/)
+- [Which?, car hire insurance for the USA and Canada, March 2026](https://www.which.co.uk/reviews/car-hire/article/car-hire-advice/best-car-hire-insurance-usa-and-canada-aBWDe7N4VPd5)
+- [Which?, car hire excess insurance](https://www.which.co.uk/reviews/car-hire/article/car-hire-advice/car-hire-insurance-aqd1p9P5n1Rs)
+- [Competition and Markets Authority, Renting a car: what to look out for, 23 March 2016](https://www.gov.uk/government/publications/renting-a-car-advice-for-consumers/hiring-a-car-what-to-watch-out-for)
+- [Discover Cars, What is a Collision Damage Waiver?, 5 August 2024](https://www.discovercars.com/blog/collision-damage-waiver)
+
+General guidance. Exact amounts, rules and exclusions are set by each rental company and shown in the terms of the offer you choose.
+
+---
+
 # Driving a rental car abroad
 
 URL: https://carrentalgrid.com/guides/renting-a-car-abroad/
