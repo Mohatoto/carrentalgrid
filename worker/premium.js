@@ -89,8 +89,11 @@ export const PHOTO_RENAMES = {
 const PLACE_RENAMES = {
   agpairport: { key: 'gatedusk', src: '8/8f/Airport_in_the_evening_%28Unsplash%29.jpg', alt: 'An airliner at a terminal gate under an evening sky', keepOn: /^\/(airport-car-rental\/agp|car-rental\/spain\/malaga)\// },
 };
+const CREDITS_PATH = '/photo-credits/';
 const ALL_RENAMES = { ...PHOTO_RENAMES, ...PLACE_RENAMES };
 const renamesFor = (path) => {
+  // The credits page names the author of each stored photo, so its pictures are never renamed.
+  if (path === CREDITS_PATH) return {};
   const R = { ...PHOTO_RENAMES };
   for (const [k, v] of Object.entries(PLACE_RENAMES)) if (!(path && v.keepOn.test(path))) R[k] = v;
   return R;
@@ -163,7 +166,7 @@ export function premiumize(res, loadCss, path) {
   const type = res.headers.get('content-type') || '';
   if (!type.includes('text/html')) return res;
   const R = renamesFor(path);
-  const RENAME_RE = new RegExp('/img/(' + Object.keys(R).join('|') + ')-(\\d+)\\.jpg', 'g');
+  const RENAME_RE = new RegExp('/img/(' + (Object.keys(R).join('|') || '(?!)') + ')-(\\d+)\\.jpg', 'g');
   const renameUrls = (s) => s.replace(RENAME_RE, (_, k, w) => '/img/' + R[k].key + '-' + w + '.jpg');
   const rk = (k) => (R[k] ? R[k].key : k);
   let ogSwap = null;
@@ -334,7 +337,7 @@ export function premiumize(res, loadCss, path) {
         if (t.lastInTextNode) {
           let s = ld.buf;
           // A swapped photo's ImageObject still carries the old Wikimedia credit: keep the object, drop the credit.
-          const sm = s.startsWith('{"@context":"https://schema.org","@type":"ImageObject"') && s.match(SWAP_URL_RE);
+          const sm = path !== CREDITS_PATH && s.startsWith('{"@context":"https://schema.org","@type":"ImageObject"') && s.match(SWAP_URL_RE);
           const rm = !sm && s.includes('/img/') && s.match(RENAME_RE);
           if (rm) {
             let o = null;
