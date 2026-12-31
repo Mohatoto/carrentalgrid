@@ -5,9 +5,17 @@
   <link href="https://carrentalgrid.com/feed.xml" rel="self"/>
   <link href="https://carrentalgrid.com/guides/"/>
   <id>https://carrentalgrid.com/feed.xml</id>
-  <updated>2026-12-27T00:00:00Z</updated>
+  <updated>2026-12-31T14:48:47Z</updated>
   <author><name>CarRentalGrid</name></author>
   <icon>https://carrentalgrid.com/brand/icon-192.png</icon>
+  <entry>
+    <title>Rental car cleaning fee: how much, when and how to avoid it</title>
+    <link href="https://carrentalgrid.com/guides/rental-car-cleaning-fee/"/>
+    <id>https://carrentalgrid.com/guides/rental-car-cleaning-fee/</id>
+    <updated>2026-12-31T14:48:47Z</updated>
+    <summary>What US rental companies say they charge for dirt, smoke or pet hair, from $50 to $750, and how to avoid the cleaning fee or question the bill.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://carrentalgrid.com/share/rental-car-cleaning-fee-16x9.jpg"/>
+  </entry>
   <entry>
     <title>Rental car windshield crack: who pays and what to do</title>
     <link href="https://carrentalgrid.com/guides/rental-car-windshield-crack/"/>

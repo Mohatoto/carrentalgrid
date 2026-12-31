@@ -713,7 +713,7 @@ Our guide to [car rental fuel policies](https://carrentalgrid.com/guides/car-ren
 
 ## Do you need to clean the car and empty it?
 
-You do not need to wash it, but return it free of sand, rubbish, smoke smells and your belongings. Which? says there is no need to clean a hire car unless you have made it exceptionally dirty, but it has seen cleaning charges of up to EUR 242, often for water marks on seats and sand. Hertz UK lists a GBP 35 extra cleaning charge when a car needs more than its standard cleaning, and GBP 100 if it smells of smoke or vaping.
+You do not need to wash it, but return it free of sand, rubbish, smoke smells and your belongings. Which? says there is no need to clean a hire car unless you have made it exceptionally dirty, but it has seen cleaning charges of up to EUR 242, often for water marks on seats and sand. Hertz UK lists a GBP 35 extra cleaning charge when a car needs more than its standard cleaning, and GBP 100 if it smells of smoke or vaping. For rentals in the United States, see our guide to the [rental car cleaning fee](https://carrentalgrid.com/guides/rental-car-cleaning-fee/).
 
 - Shake out the mats and brush out sand after beach days.
 - Check the glovebox, door pockets, seat-back pockets, under the seats and the boot. Europcar UK's terms say belongings left in the car are your responsibility and unclaimed items are disposed of after two months.
@@ -1447,7 +1447,7 @@ Which? found grace periods can be as short as 29 minutes and warns that some com
 
 Record the car's condition before you drive away and again when you return it, and get any existing damage written on the paperwork. The CMA recommends allowing time to inspect the car, taking photos or video, reporting every defect while you are still at the rental company's premises, and making sure all defects are on the pre-rental inspection form, signed by the company and by you, with a copy for you.
 
-Which? adds two habits for the return: ask for the car to be inspected and photograph the signed damage report, and if you are charged later, ask to see evidence of the damage and how the repair cost was calculated. For cleaning, it says there is no need to clean a hire car unless you made it exceptionally dirty, but brush out sand and ask for photographic evidence of any stain you are billed for.
+Which? adds two habits for the return: ask for the car to be inspected and photograph the signed damage report, and if you are charged later, ask to see evidence of the damage and how the repair cost was calculated. For cleaning, it says there is no need to clean a hire car unless you made it exceptionally dirty, but brush out sand and ask for photographic evidence of any stain you are billed for. Our guide to the [rental car cleaning fee](https://carrentalgrid.com/guides/rental-car-cleaning-fee/) covers the amounts US companies publish.
 
 ## Which extras get added at the desk?
 
@@ -2905,6 +2905,114 @@ Every rule, fee and figure in this guide comes from these pages. Rental terms ch
 - [Hertz UK, rental terms for London Heathrow: one-way rentals, checked 10 December 2026](https://www.hertz.co.uk/rentacar/reservation/reviewmodifycancel/templates/rentalTerms.jsp?EOAG=LHRT50&KEYWORD=ONEWAY)
 - [Hertz UK, Driving in Europe from 1 January 2021, checked 10 December 2026](https://www.hertz.co.uk/p/driving-in-the-eu)
 - [Europcar UK, terms and conditions of hire and tariff guide (updated 11 January 2024), checked 10 December 2026](https://www.europcar.com/files/live/sites/Europcar/files/Conf_email_attachment/CGL_EN_GB.pdf)
+
+General guidance. Exact amounts, rules and exclusions are set by each rental company and shown in the terms of the offer you choose.
+
+---
+
+# Rental car cleaning fee: how much, when and how to avoid it
+
+URL: https://carrentalgrid.com/guides/rental-car-cleaning-fee/
+Last updated: 2026-12-31
+
+You do not have to return the car spotless. Your best protection is photos at pick-up, a quick clear-out before you return it, and photos again at the end. After sand or a dog, allow extra time for a vacuum.
+
+This guide covers rentals in the United States. We read the company pages on 31 December 2026. Your own rental agreement comes first, and prices can differ by location.
+
+## How much is a rental car cleaning fee?
+
+It depends on the company and on what it finds. These are the amounts we could confirm on the companies' own pages.
+
+Company | Smoking | Dirt, stains or pet hair |
+
+[Avis](https://www.avis.com/en/help/usa-faqs/smoking-policy) | Up to $450, vaping included | No amount found; ask the desk |
+
+[Budget](https://www.budget.com/en/help/usa-faqs/smoking-policy) | Up to $750, vaping included | Up to $750 for a car returned dirty or stained |
+
+[Hertz](https://www.hertz.com/rentacar/reservation/reviewmodifycancel/templates/rentalTerms.jsp?KEYWORD=SMOKING&EOAG=LAX), Los Angeles airport terms | Up to $400; vaping not mentioned | No amount found; ask the desk |
+
+[Thrifty](https://www.thrifty.com/travelcenter/traveltools/rentalpolicies.aspx) | $400 | $50 to $250 for pet hair, soiling or damage by animals |
+
+Two more confirm a fee without giving an amount: [Sixt](https://www.sixt.com/help-center/app/articles/smoking/) for smoking and [Enterprise](https://www.enterprise.com/en/car-rental-faqs/us-general/car-rental-pet-friendly-policy.html) for pet hair.
+
+"Up to" is a ceiling, not the usual bill, and none of these pages says what a typical renter pays. The car rental site [AutoSlash](https://blog.autoslash.com/watch-out-for-this-car-rental-money-grab/) reports a few single cases, all at Budget: $450 for sand or dirt, the same charge cut to $150 for another renter, and $125 for pet hair to someone who says they had no pet. They show that a bill can be questioned, not what yours will be.
+
+Thrifty's page carries no date for its amounts, so confirm them before you rely on them.
+
+If a company gives no figure, ask at the counter: "What do you charge for extra cleaning, and who decides?" Note the answer and the name on your agreement.
+
+## What counts as too dirty?
+
+There is no measured limit. Budget's [rental terms](https://www.budget.com/en/help/rentalTnC) allow a "reasonable fee" for what the company decides, "in our sole discretion", are excessive stains, trash, dirt, odours or pet hair, inside or outside the car.
+
+Our booking partner gives a more useful guide. We may earn a commission if you book through our links, at no extra cost to you. This table follows the UK help page of that booking site, [Discover Cars](https://www.discovercars.com/uk/help/articles/after-your-rental/charges-fees-and-refunds/i-was-charged-a-cleaning-fee-can-i-claim-it-back).
+
+Should not trigger a fee | Can trigger a fee |
+
+Light dust | Smoke or other strong smells |
+
+A few footprints | Pet hair |
+
+Minor dirt on the outside | Stains on seats or carpet |
+
+| A lot of sand or mud |
+
+| A lot of trash left behind |
+
+That is one booking site's view, not a rule the rental company has to follow.
+
+## Does vaping count as smoking?
+
+Yes at Avis and Budget, whose policies name vaping as well as smoking. Thrifty says evidence of smoke or e-cigarette odour can take a car out of service for up to 24 hours, and that it may put the renter on its Do Not Rent list.
+
+## Will a dog mean a cleaning fee?
+
+Not if the car comes back free of hair and soiling. Enterprise allows pets but requires them to be crated, and wants the car back clean and free of pet hair to avoid a fee. [Budget](https://www.budget.com/en/customer-care/faqs/global/cars) has no pet surcharge, but charges for special cleaning after shedding or accidents.
+
+Cover the seat or cargo area with a sheet under the carrier. At the end, go over the fabric with a lint roller, then vacuum the seats and the carpet.
+
+Service animals are treated differently. Budget says it will generally waive the fee when the mess is mainly the animal's hair, though a manager can still charge for more than a "tolerable amount".
+
+## How do you avoid the fee?
+
+Start at pick-up. Return photos cannot show that a stain was there before you. Before you drive off, photograph the seats, carpet and trunk (boot), and check for smells. Ask the desk to write any stain, dirt, pet hair or smoke smell on your agreement, or ask for a different car. Avis and Budget both tell renters to look for dirt and smoke, and say they will swap the car at no charge if another is available. If you notice a problem after leaving, send the company a dated photo straight away, or call the number on your agreement about a smell and ask for it to be noted. Our guide to [inspecting a rental car](https://carrentalgrid.com/guides/how-to-inspect-a-rental-car/) covers the other checks.
+
+Before you return it, do this while you still have time to stop.
+
+- Empty the car. Check the door pockets, glovebox, seat pockets, trunk and under the seats. Take the trash with you.
+- Shake out the mats and brush out sand. After a beach or a dirt road, stop at a gas station with a vacuum. Do the trunk and the gap between the seats.
+- Blot a fresh spill with a clean, dry cloth. Do not try strong cleaner on a stain that will not lift. You could swap a cleaning fee for a damage claim, so photograph it and point it out instead. If you caused a smell or a set stain and still have time, call the company before you pay for a professional clean. Ask whether it would avoid the fee, and keep the receipt.
+- Rinse off thick mud. A normal film of road dirt is fine.
+- Photograph the inside in daylight. Take the front seats, back seats, floor, trunk and roof lining, with the doors open. If you return after dark, do it under a lamp.
+- Hand the car to a person if you can. Ask, "Is there anything to note about the cleanliness?" and get the closed receipt before you leave.
+
+An after-hours key drop is riskier. For smoking fees, both Avis and Budget say that if the car can only be inspected after you have gone, you are told by mail that your card has been charged. Keep your photos until the deposit is back and the final bill has not changed. Our [return checklist](https://carrentalgrid.com/guides/car-rental-return-checklist/) covers fuel, keys and the rest of the handover.
+
+## What should you do if you are charged?
+
+Ask for the evidence before you argue about the amount. For smoking, Avis says its return agent takes photos and a manager checks the finding. Budget also has a manager check it, but promises photos only "if possible".
+
+- Write to the rental company and quote your agreement number. Ask for dated photos, the reason for the charge and what cleaning was done.
+- Send your own photos from pick-up and return, with the return time and the receipt if you have it.
+- Say exactly what you dispute. If you did leave a stain, ask for a lower charge and an invoice instead of denying it.
+- If you used a booking site, tell it too. Discover Cars asks for your photos and the invoice through its help chat. It says the chances of getting the money back are often good when the supplier has no photos. Do not expect cover to pay, though: its own Full Coverage excludes cleaning fees and smoking charges.
+
+If the company will not answer, or its photos do not show your car, our guide to [disputing car rental charges](https://carrentalgrid.com/guides/how-to-dispute-car-rental-charges/) explains the next steps. If the company calls a stain or a burn damage and not dirt, see [what happens if you damage a rental car](https://carrentalgrid.com/guides/what-happens-if-you-damage-a-rental-car/), because that is a different claim.
+
+## Sources
+
+All pages were opened on 31 December 2026.
+
+- Avis US, smoking policy: [https://www.avis.com/en/help/usa-faqs/smoking-policy](https://www.avis.com/en/help/usa-faqs/smoking-policy)
+- Budget US, smoking policy and cleaning fee: [https://www.budget.com/en/help/usa-faqs/smoking-policy](https://www.budget.com/en/help/usa-faqs/smoking-policy)
+- Budget US, rental terms, paragraphs 1.3 and 2.6(c): [https://www.budget.com/en/help/rentalTnC](https://www.budget.com/en/help/rentalTnC)
+- Budget, questions about pets, service animals and cleaning: [https://www.budget.com/en/customer-care/faqs/global/cars](https://www.budget.com/en/customer-care/faqs/global/cars)
+- Hertz US, smoking terms for Los Angeles airport: [https://www.hertz.com/rentacar/reservation/reviewmodifycancel/templates/rentalTerms.jsp?KEYWORD=SMOKING&EOAG=LAX](https://www.hertz.com/rentacar/reservation/reviewmodifycancel/templates/rentalTerms.jsp?KEYWORD=SMOKING&EOAG=LAX)
+- Thrifty US, smoking and pet policies: [https://www.thrifty.com/travelcenter/traveltools/rentalpolicies.aspx](https://www.thrifty.com/travelcenter/traveltools/rentalpolicies.aspx)
+- Sixt US, smoking: [https://www.sixt.com/help-center/app/articles/smoking/](https://www.sixt.com/help-center/app/articles/smoking/)
+- Enterprise US, pet policy: [https://www.enterprise.com/en/car-rental-faqs/us-general/car-rental-pet-friendly-policy.html](https://www.enterprise.com/en/car-rental-faqs/us-general/car-rental-pet-friendly-policy.html)
+- AutoSlash, reported cleaning charges, updated 7 February 2026: [https://blog.autoslash.com/watch-out-for-this-car-rental-money-grab/](https://blog.autoslash.com/watch-out-for-this-car-rental-money-grab/)
+- Discover Cars, cleaning fee help page: [https://www.discovercars.com/uk/help/articles/after-your-rental/charges-fees-and-refunds/i-was-charged-a-cleaning-fee-can-i-claim-it-back](https://www.discovercars.com/uk/help/articles/after-your-rental/charges-fees-and-refunds/i-was-charged-a-cleaning-fee-can-i-claim-it-back)
 
 General guidance. Exact amounts, rules and exclusions are set by each rental company and shown in the terms of the offer you choose.
 
